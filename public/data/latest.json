@@ -1,7 +1,7 @@
 {
   "version": 3,
   "mode": "auto",
-  "generated_at": "2026-11-28T03:18:25.856868Z",
+  "generated_at": "2026-11-29T02:03:20.657127Z",
   "scores": {
     "argentina": {
       "label": "Argentina",
@@ -31,28 +31,13 @@
   },
   "today": [
     {
-      "title": "Milei approval / 2027",
-      "detail": "Approval Tracker: Argentina's President Javier Milei - AS/COA",
-      "signal": "neutral"
-    },
-    {
-      "title": "BCRA reserves",
-      "detail": "Official BCRA international reserves.",
-      "signal": "neutral"
-    },
-    {
-      "title": "Primary fiscal balance",
-      "detail": "Milei’s economic policy dealt fresh blow as Argentina enters recession - Argentina Reports",
-      "signal": "positive"
-    },
-    {
       "title": "Vaca Muerta oil",
-      "detail": "Argentina approves $50.75 billion LNG export project to tap Vaca Muerta reserves - DatamarNews",
+      "detail": "Argentina looks to export its shale expertise beyond Vaca Muerta - Oil & Gas 360",
       "signal": "positive"
     },
     {
-      "title": "RIGI approved investment",
-      "detail": "Argentina approves $51bn LNG project under RIGI investment scheme - Offshore Technology",
+      "title": "Big Money",
+      "detail": "Can Chevron's $13.8B Vaca Muerta Bet Fuel Long-Term Growth? - Yahoo Finance",
       "signal": "positive"
     }
   ],
@@ -201,10 +186,10 @@
         "url": "https://www.argentina.gob.ar/noticias/la-produccion-de-petroleo-registro-otro-mes-de-crecimiento-en-julio"
       },
       "latest_event": {
-        "title": "Argentina approves $50.75 billion LNG export project to tap Vaca Muerta reserves - DatamarNews",
-        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQSnZzb3RjZGxFaEZyR0p4TVQ0MGRtM29sZm96MTZuRmZLM1JnSlc0Y2dRUGtMR1ZEZC04dFc2VlI0S1B0OFN3czkzMERrN1QtRDNCc0FaQi1lSWZXOXN3ZnFUbzAtY2RzMl9fV0hOWU40WTZLTjdQNFpfaVRPUzl4czQ3cC1xLTlpcVFpckdUV0lEd09uS3B3ZmFxMUtmMF9hRG1QWEk5MWF2VW9PaGRBc3V2QQ?oc=5",
-        "published": "2026-11-27",
-        "source": "DatamarNews",
+        "title": "Argentina looks to export its shale expertise beyond Vaca Muerta - Oil & Gas 360",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQWmdkTFVUZUpmOHRMLXgzMHExUFI4eXVMRlV6M1VYb21yZkQ5MGxBQ1NuU1BmNlBwaU5HNlBOTkduR2JZQlVLS21zbXRvdXp2X2psTHBKTXRvX1lXQ2kyT3ZsQ0w0YzR3dlkyZzgxS29IOWZkUC15WFM3cWw2cTJ2cmlKY0NGWXJWUEhtS1pzX1lfcDZOb2M3dW9n?oc=5",
+        "published": "2026-11-25",
+        "source": "Oil & Gas 360",
         "topic": "vaca_muerta_oil",
         "entities": []
       }
@@ -265,7 +250,7 @@
     {
       "title": "Tech Companies Look to Argentina’s Windswept Patagonia to Build Massive Data Centers - EnergyNow.com",
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQR01EeGRueUx0VWdidmo2NFNNRGs5WkQ1LVdxcGo2VGxwdE1CTFBnU3gzR3lhMExfaEJZMUFNN1NFeU1Tc2pwSE9rMndCRkh4em92dDl2aUtiMlZtNmJvbTFjUUdGZzZXM1N2M051aHZHV0xHcHdEYy1hRHduVi13WGVuWWsxMm9OZEptR2dmbTNZMVVBcUlOd2FidjRnUHNscExnYXA0RENwSmxzTElqTHJQRjI?oc=5",
-      "published": "2026-11-25",
+      "published": "2026-11-27",
       "source": "EnergyNow.com",
       "topic": "company_news",
       "entities": [
@@ -287,6 +272,16 @@
       "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxObUxIbi1CaWFFcTh2Z2wtb2c4aWdVMVhSeVRIX3pqVDZrOHJ2azBWcE9abVNNRlVOUG1zd3hhMkFLX1I1ZWZMZ2RDWjZyT2gxOE43MkQ1bHljREtFQWxjMDJ4SmtfdFlwM25TT3lpSV83ejZocEhoOUVEMHVXRVU1R0JlXzZJcVBwajlFdkZKX1JUQUlmNDZPNDJtLUpxanJzelZ2aXNqdFQyTFNzbzZWQUVPQ1cyLTIxR01vdkktVEdqLTdIeDJ3ZDRPYjHSAeABQVVfeXFMTXFpSExyWUFRS3Z1Nm5HbUZ6UkZoTG1qZy1HZ2tPTGViU1lTdjVFeFlpQ19hZWs2M3d3UWdWQjAwaWJuTnpqd1M5UC1zTGQyUWRkUkM4a2RNVFpodnZiWnN1Y0NyMkl6R3g4S1duZkx2bDVSVzZMUTl2WjBfS0VNZmlyc0lMMUlyR0VzQVhpWjBJV0ppenh0bmdIQjBHUGhreDU3OExyZXQxbHczNFRjZk56Z21kWVdxaGpuVldYZGJReVE0VTBmUThlUEhIT2hRTS1UcXFnMEJudk5wYmVXbUM?oc=5",
       "published": "2026-11-19",
       "source": "EL PAÍS English",
+      "topic": "company_news",
+      "entities": [
+        "VIST"
+      ]
+    },
+    {
+      "title": "Thiel Doubles Down on Vaca Muerta as Trump Calls Venezuela an \"Acquisition\" - Crude Oil Prices Today | OilPrice.com",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQWGJCaVVNR3RXUWVWaUw1NmplYWR2ZmwzRlg3a1VZNFpONnFTRzc4aHJtdjZTZEdJU2xBam5aVDFHQUVQWk1PY2Q4SUVXY1JMS1BKczhtelg5cW5nVXdWMXhYSjZnb1QyM05ybFpOZkxEdTFESzlTN0V4YjhyM0syZlpjbFZJaUd3VVJ2LWEzN2tNWjBEVFpKdUZRNURqLVBVM0lyc3E5MDR0TWpuUWZzc0VMS3piRXRzTjZtZW16WXYxaDRQdXVsd9IBzgFBVV95cUxOdi1KLUg0YTdVUEhKM2VyazhRU2dJd0VqY2FfNTJzbS1aVzJjbksySHJTVzR4Z2Y0eElFWl9taUNITHdHN2UzNEJUZXdwZVpmeDNvTmxjNVYzVTdwbllVUlNoNF9kc1BHZ0twY1hCcFM1YnVNUHdUUHV6a0FzSWJ3S3VFMFpfd29HUHRnLUpjRHpURjloTVpMR2NrNFpPdlNyTkxueUtGaFZyY0xGRFVxLVdiZGpCQnpzN3RyM1ZHZ1N6OVZoTmtWQ1NucXd0Zw?oc=5",
+      "published": "2026-11-18",
+      "source": "Crude Oil Prices Today | OilPrice.com",
       "topic": "company_news",
       "entities": [
         "VIST"
@@ -380,16 +375,6 @@
       "topic": "company_news",
       "entities": [
         "TGS"
-      ]
-    },
-    {
-      "title": "Vista Energy says launch of US$5.8bn RIGI Vaca Muerta oil project possible in 2027 - BNamericas",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQYWgwSGtBUkkzYTRQeFJScjVpQXlaamhGZk1jd2swQURacjU4RmhxOVQ1aExpWktpUmR4UjdCQ3ByVkxsWUNTdFNuRHVMa2lhUDdSNUxiNG1vUHNpcTRHQjZ6Q2gtX2hfTmY0cTRMeXRZMUNWNk1MRVo1MXVEXzJEeEpGZllveW9EdklOaVNBYjUtMVhYZUctQndQN2U4Mlh1REhZcVJBQjE3bDJBLUFuYWRIaDdvZw?oc=5",
-      "published": "2026-10-29",
-      "source": "BNamericas",
-      "topic": "company_news",
-      "entities": [
-        "VIST"
       ]
     },
     {
