@@ -1,7 +1,7 @@
 {
   "version": 3,
   "mode": "auto",
-  "generated_at": "2026-11-29T02:03:20.657127Z",
+  "generated_at": "2026-11-30T02:42:48.775487Z",
   "scores": {
     "argentina": {
       "label": "Argentina",
@@ -31,13 +31,13 @@
   },
   "today": [
     {
-      "title": "Vaca Muerta oil",
-      "detail": "Argentina looks to export its shale expertise beyond Vaca Muerta - Oil & Gas 360",
-      "signal": "positive"
+      "title": "Power demand / reform",
+      "detail": "Argentina's latest power market rule changes – key pillars and what happens now - BNamericas",
+      "signal": "neutral"
     },
     {
       "title": "Big Money",
-      "detail": "Can Chevron's $13.8B Vaca Muerta Bet Fuel Long-Term Growth? - Yahoo Finance",
+      "detail": "Hamm’s Continental to Buy 50% of Mercuria Argentina Oil Firm - EnergyNow.com",
       "signal": "positive"
     }
   ],
@@ -237,10 +237,10 @@
         "url": "https://cammesaweb.cammesa.com/informe-sintesis-mensual/"
       },
       "latest_event": {
-        "title": "YPF Luz, Power Generation Company in Argentina, Files for NYSE IPO - TradingView",
-        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxON25EcDhYOHM4ZkFzenpmSkVLXzF6aTRJQW1Xd2FvNWxBXzlPTFVVMDhoMkhUWmxRM0ZZR0M3SEhmd3JnRXBkc0lsLUNaLVdmaU9URzZoeFpiRVoyeVl0RzFVcUJpS0wtY01jM2hjOEU3MkRNZllMekh0SUVYSDdtODN6VXRuR0dTNlJURTlaU3BfdVZocUxuTXhWWmJ2UjhjMF96UjVQVkE4aV9JYU1xNURBMmlfMjhxS3dDbktLOFhNM1k4?oc=5",
-        "published": "2026-07-13",
-        "source": "TradingView",
+        "title": "Argentina's latest power market rule changes – key pillars and what happens now - BNamericas",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNLUZhb0tpd1JTTDZzMWVzME1YTllNb3ExbTlDcDJJcHNpMWI4dFVVaDVkRHJqOTB1RUpnblJWUGRULTRnRnd2NkpmSi1fc2VyaTdwZks3NlBaMThqV3lkdXlORFFENW1HWW9mbjgxdmNMSlc1ekNWdFgwamo1Qkl6MmxBakVuaEZJOEtobWk2V2Zad0NUXzVMZlJDSlVvdnZIeWhyQ1ZBdm1NQ3Jla3NuMzE3VkYxLUZDX0E?oc=5",
+        "published": "2025-07-17",
+        "source": "BNamericas",
         "topic": "electricity",
         "entities": []
       }
@@ -255,6 +255,26 @@
       "topic": "company_news",
       "entities": [
         "PAM"
+      ]
+    },
+    {
+      "title": "Hamm’s Continental to Buy 50% of Mercuria Argentina Oil Firm - EnergyNow.com",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQUHZsTmtUc0RFWmtWN25iX1M5MU5yWjRMa2N3QThQdWFQLVZ5dXBpemZFYVFrcFAySnNNZGJ3Nk0wZm5RbHJiQUN3dmNHOHRMUHBmZ045dzFZaTJLcUdrU3lGQmdFUWVFaHVyeWpqZjQwVlhRQzhMRkJEc21iSGNtSVFMS0JoY3BFakdnUWJpSFRkUlU?oc=5",
+      "published": "2026-11-27",
+      "source": "EnergyNow.com",
+      "topic": "big_money",
+      "entities": [
+        "Mercuria"
+      ]
+    },
+    {
+      "title": "Central Puerto S.A. (CEPU) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE56bkZwYW5COTh6YzM4anB2dWwyZDdaSENqNE9XX3pHbmlFNXFhQUhnZThUelhRNGZ5eUZmdmk0VUx2a2pTeTRBU0t4ZjFidks0Unc?oc=5",
+      "published": "2026-11-25",
+      "source": "Yahoo! Finance Canada",
+      "topic": "company_news",
+      "entities": [
+        "CEPU"
       ]
     },
     {
@@ -308,16 +328,6 @@
       ]
     },
     {
-      "title": "Can Chevron's $13.8B Vaca Muerta Bet Fuel Long-Term Growth? - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNOWI2V3F0TFViSW9UcDV2ZzFQamVJLXpJQ0VLNml2WlJGajZRVzZjQmd0U1JNWTFBQmVSeHQ5MGtnZWwxNmlSOGxzaHc5ZGJOUTFmLWJaVGhCZjNWTG9OQ0RPR1RjcFVtT0hTRjU5anVQQUdTYVA5QTFROXhjN1dyTzc4aGNqNHVmR0xF?oc=5",
-      "published": "2026-11-10",
-      "source": "Yahoo Finance",
-      "topic": "vaca_muerta_oil",
-      "entities": [
-        "Chevron"
-      ]
-    },
-    {
       "title": "Vista lets drilling contract for Vaca Muerta development - Oil & Gas Journal",
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNMjZ2a2tuamUyWHJhOGpnYVp5WF9LN0ViU003dnZlcXpyazhXaFRTdERYTGVHWUNxN3d1RGp0TzVQQk44dUJSY2dPLUVYbzg3eW9ZV2IxTUtPQmpEa0FDV2xsRTNqdFdDdW9PVzd5NHN1c3o3bm5aQ1ZuSUpHWEw5QnZ6dFBXLUFQNlluT3BGMFRHWnhTVTNhZ2RqNA?oc=5",
       "published": "2026-11-06",
@@ -345,16 +355,6 @@
       "topic": "company_news",
       "entities": [
         "PAM"
-      ]
-    },
-    {
-      "title": "CATL opens Argentina office, supplies 1,025 MWh of batteries - ESS News",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOZkcxYzYtUTZLeXhmU2RPel9RWTdleWdGWGFYbnhiRzJ5R1BIVWtIR2dzZ3Q2eno0MTFvQkdDUGdGaUJtUzY3MlpZMlFaR3hzRHI1R0RYVTR5TTJxMl9BUmhhUWRHWGVKQUkzbG55S241U3FIUnZTN1pFaDhuYUZFWGxrYlVZT3lWWWhBNl9jRTI0M1BWRVdneUdERQ?oc=5",
-      "published": "2026-11-03",
-      "source": "ESS News",
-      "topic": "company_news",
-      "entities": [
-        "CEPU"
       ]
     },
     {
@@ -392,16 +392,6 @@
       "source": "Yahoo Finance",
       "topic": "big_money",
       "entities": []
-    },
-    {
-      "title": "Continental to Buy 50 Pct of Mercuria Argentina Oil Firm - Rigzone",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPQzVsSlhGNEJBZ2ZSanlxbHIwVDR6dEJqdEhJam1zMDBSdWRIQ2xQWGNqcV90VWszTFlSbF9udHVlUWxXWnFvZVdnSlpwYVFRVm1yVnRnTWFRSm1KaTliNk05WndVQVA2WWVuZk1TMTVpb3k0TnpMRDd2UGVqLXJYLXdmQlVmY0xuVEZjMkNjU2JBVnRsQk5EaktDNzRKbGcwR1QyZkQxSGlwUVJqM3k0blRCWEhVWmNlakE?oc=5",
-      "published": "2026-08-20",
-      "source": "Rigzone",
-      "topic": "big_money",
-      "entities": [
-        "Mercuria"
-      ]
     },
     {
       "title": "Harold Hamm launches multibillion-dollar plan to drill Argentine shale - Financial Times",
@@ -477,8 +467,8 @@
     },
     {
       "name": "News: vaca_muerta_oil",
-      "ok": true,
-      "note": "6 items"
+      "ok": false,
+      "note": "HTTP Error 429: Too Many Requests"
     },
     {
       "name": "News: rigi_investment",
