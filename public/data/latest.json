@@ -1,39 +1,49 @@
 {
   "version": 3,
   "mode": "auto",
-  "generated_at": "2026-11-30T02:42:48.775487Z",
+  "generated_at": "2026-12-01T09:55:45.899191Z",
   "scores": {
     "argentina": {
       "label": "Argentina",
-      "score": 69.0,
+      "score": 66.0,
       "confidence": 1.0
     },
     "vist": {
       "label": "VIST",
-      "score": 75.8,
+      "score": 75.0,
       "confidence": 1.0
     },
     "cepu": {
       "label": "CEPU",
-      "score": 63.0,
+      "score": 62.5,
       "confidence": 1.0
     },
     "pam": {
       "label": "PAM",
-      "score": 73.0,
+      "score": 72.2,
       "confidence": 1.0
     },
     "tgs": {
       "label": "TGS",
-      "score": 79.0,
+      "score": 78.5,
       "confidence": 1.0
     }
   },
   "today": [
     {
-      "title": "Power demand / reform",
-      "detail": "Argentina's latest power market rule changes – key pillars and what happens now - BNamericas",
-      "signal": "neutral"
+      "title": "BCRA reserves",
+      "detail": "Official BCRA international reserves.",
+      "signal": "negative"
+    },
+    {
+      "title": "Vaca Muerta oil",
+      "detail": "Chilean ports seek to attract Vaca Muerta cargo through rail and road corridor - DatamarNews",
+      "signal": "positive"
+    },
+    {
+      "title": "RIGI approved investment",
+      "detail": "No primaries, RIGI at stake: Argentine mining eyes the polls - BNamericas",
+      "signal": "positive"
     },
     {
       "title": "Big Money",
@@ -97,13 +107,13 @@
       "id": "international_reserves",
       "theme": "MACRO · 15%",
       "label": "BCRA reserves",
-      "value": 48.75,
+      "value": 48.73,
       "unit": "USD bn",
-      "period": "2026-11-25",
-      "previous": 49.13,
-      "change": -0.78,
+      "period": "2026-11-26",
+      "previous": 49.32,
+      "change": -1.2,
       "change_unit": "% ~30d",
-      "thesis_signal": "neutral",
+      "thesis_signal": "negative",
       "status": "fresh",
       "detail": "Official BCRA international reserves.",
       "source": {
@@ -111,7 +121,6 @@
         "url": "https://api.bcra.gob.ar/estadisticas/v4.0/Monetarias/1"
       },
       "series": [
-        49.32,
         49.71,
         49.84,
         49.72,
@@ -140,7 +149,8 @@
         49.44,
         49.37,
         48.82,
-        48.75
+        48.75,
+        48.73
       ]
     },
     {
@@ -186,10 +196,10 @@
         "url": "https://www.argentina.gob.ar/noticias/la-produccion-de-petroleo-registro-otro-mes-de-crecimiento-en-julio"
       },
       "latest_event": {
-        "title": "Argentina looks to export its shale expertise beyond Vaca Muerta - Oil & Gas 360",
-        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQWmdkTFVUZUpmOHRMLXgzMHExUFI4eXVMRlV6M1VYb21yZkQ5MGxBQ1NuU1BmNlBwaU5HNlBOTkduR2JZQlVLS21zbXRvdXp2X2psTHBKTXRvX1lXQ2kyT3ZsQ0w0YzR3dlkyZzgxS29IOWZkUC15WFM3cWw2cTJ2cmlKY0NGWXJWUEhtS1pzX1lfcDZOb2M3dW9n?oc=5",
-        "published": "2026-11-25",
-        "source": "Oil & Gas 360",
+        "title": "Chilean ports seek to attract Vaca Muerta cargo through rail and road corridor - DatamarNews",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPWkdyS1VhellWaXkxMWQ1V21SVVlNNXExcS1LeDVEdkpnTmNWUHpDblYyc0pLUGFmdkhSdldYRVkzN1pfNUlOQVJuOFRLWHUyek5jV25rV0NWLVNJOF9KVFM5dHJPaVF5VjctRVFHX0hRelhRSEVOZW91VXBnV21sWVNVY0ZxU2lEMjhMUGdHR0tXSmFuUjFpUTJJSG1hMDhOUFlJUFNwWmZVUFdoN25ybnJB?oc=5",
+        "published": "2026-11-30",
+        "source": "DatamarNews",
         "topic": "vaca_muerta_oil",
         "entities": []
       }
@@ -212,10 +222,10 @@
       },
       "project_count": 16,
       "latest_event": {
-        "title": "Argentina approves $51bn LNG project under RIGI investment scheme - Offshore Technology",
-        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPMXVVX0xHOWdKSW9KMHNsNWN3S2otaXBaTXdJb1d6Z1lUZjFHQVFOVk43VTNOYUtHbjI4WkVzdE9LbHpHMnJwaU81SDNBWTFCenl4b2FnWWNxTld0SGpKd0FsWmtnejRYMGlfcm1BZWNJVURkT3hWal9nS1VmRy1FWFZId1V4M1dTNUE?oc=5",
-        "published": "2026-11-23",
-        "source": "Offshore Technology",
+        "title": "No primaries, RIGI at stake: Argentine mining eyes the polls - BNamericas",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNbnkzQ0tnejZBU0k3QWxFVW93cldFMFdJQXBFUHJuV3A5Vmxway05SnJqRVpEMm5HcHpFakhydlA4MlYwZnBlVWk4X21NbEo5Tk1IUnFrQ1NPTHdsc3lPRC1RN2lkQVNGdVZiLVQ2LUxKNlp0ZGU3eGZKRTAyY25yTmgwUXdvaTBmYTVQc1Y0US01a0Y5YTlaSTc1cDZFZw?oc=5",
+        "published": "2026-11-30",
+        "source": "BNamericas",
         "topic": "rigi_investment",
         "entities": []
       }
@@ -250,7 +260,7 @@
     {
       "title": "Tech Companies Look to Argentina’s Windswept Patagonia to Build Massive Data Centers - EnergyNow.com",
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQR01EeGRueUx0VWdidmo2NFNNRGs5WkQ1LVdxcGo2VGxwdE1CTFBnU3gzR3lhMExfaEJZMUFNN1NFeU1Tc2pwSE9rMndCRkh4em92dDl2aUtiMlZtNmJvbTFjUUdGZzZXM1N2M051aHZHV0xHcHdEYy1hRHduVi13WGVuWWsxMm9OZEptR2dmbTNZMVVBcUlOd2FidjRnUHNscExnYXA0RENwSmxzTElqTHJQRjI?oc=5",
-      "published": "2026-11-27",
+      "published": "2026-11-28",
       "source": "EnergyNow.com",
       "topic": "company_news",
       "entities": [
@@ -260,21 +270,11 @@
     {
       "title": "Hamm’s Continental to Buy 50% of Mercuria Argentina Oil Firm - EnergyNow.com",
       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQUHZsTmtUc0RFWmtWN25iX1M5MU5yWjRMa2N3QThQdWFQLVZ5dXBpemZFYVFrcFAySnNNZGJ3Nk0wZm5RbHJiQUN3dmNHOHRMUHBmZ045dzFZaTJLcUdrU3lGQmdFUWVFaHVyeWpqZjQwVlhRQzhMRkJEc21iSGNtSVFMS0JoY3BFakdnUWJpSFRkUlU?oc=5",
-      "published": "2026-11-27",
+      "published": "2026-11-28",
       "source": "EnergyNow.com",
       "topic": "big_money",
       "entities": [
         "Mercuria"
-      ]
-    },
-    {
-      "title": "Central Puerto S.A. (CEPU) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE56bkZwYW5COTh6YzM4anB2dWwyZDdaSENqNE9XX3pHbmlFNXFhQUhnZThUelhRNGZ5eUZmdmk0VUx2a2pTeTRBU0t4ZjFidks0Unc?oc=5",
-      "published": "2026-11-25",
-      "source": "Yahoo! Finance Canada",
-      "topic": "company_news",
-      "entities": [
-        "CEPU"
       ]
     },
     {
@@ -355,6 +355,16 @@
       "topic": "company_news",
       "entities": [
         "PAM"
+      ]
+    },
+    {
+      "title": "Central Puerto Acquires 120,000 Treasury Shares for AR$207.8 Million - The Globe and Mail",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNWkE4aHV4azdoR29XcUZ6RWFfZ2hJZ29uX3FGbnZrNVRWd2N4RVU5WVFEakdJOUx4Y1VKeGVVSnhrRGNvSTRCbEhQaDNrMEs5TGY0QWNFSk5TNlRMMFFHZEU4eVZlV2g4UksyRFU1ODFQdHEwRFQ5UEdTNWhoN0xaenM1N0F0dDk3dWxNUHh3V0pweUI1YS1RRFNGV2hiNTNKbUd4bHByRXA4WWpqLWlRVGRFZHQwVzFtOVpVY0VDenkxM0NEYl92eDhKVjJWR1BaRzZQcGNremM2Nzl6NXlDa0gwenlBSnh0cVE?oc=5",
+      "published": "2026-11-03",
+      "source": "The Globe and Mail",
+      "topic": "company_news",
+      "entities": [
+        "CEPU"
       ]
     },
     {
@@ -467,8 +477,8 @@
     },
     {
       "name": "News: vaca_muerta_oil",
-      "ok": false,
-      "note": "HTTP Error 429: Too Many Requests"
+      "ok": true,
+      "note": "6 items"
     },
     {
       "name": "News: rigi_investment",
