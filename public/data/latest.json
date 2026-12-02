@@ -1,7 +1,7 @@
 {
   "version": 3,
   "mode": "auto",
-  "generated_at": "2026-12-01T09:55:45.899191Z",
+  "generated_at": "2026-12-02T16:48:15.294296Z",
   "scores": {
     "argentina": {
       "label": "Argentina",
@@ -36,19 +36,19 @@
       "signal": "negative"
     },
     {
-      "title": "Vaca Muerta oil",
-      "detail": "Chilean ports seek to attract Vaca Muerta cargo through rail and road corridor - DatamarNews",
+      "title": "Primary fiscal balance",
+      "detail": "Official SPN primary balance: ARS 1,931,156 million.",
       "signal": "positive"
     },
     {
       "title": "RIGI approved investment",
-      "detail": "No primaries, RIGI at stake: Argentine mining eyes the polls - BNamericas",
+      "detail": "16 approved RIGI projects; official committed investment total.",
       "signal": "positive"
     },
     {
-      "title": "Big Money",
-      "detail": "Hamm’s Continental to Buy 50% of Mercuria Argentina Oil Firm - EnergyNow.com",
-      "signal": "positive"
+      "title": "Power demand / reform",
+      "detail": "CAMMESA monthly system report published for 2026-10; live MW endpoint unavailable this run.",
+      "signal": "neutral"
     }
   ],
   "metrics": [
@@ -107,11 +107,11 @@
       "id": "international_reserves",
       "theme": "MACRO · 15%",
       "label": "BCRA reserves",
-      "value": 48.73,
+      "value": 48.71,
       "unit": "USD bn",
-      "period": "2026-11-26",
-      "previous": 49.32,
-      "change": -1.2,
+      "period": "2026-11-27",
+      "previous": 49.71,
+      "change": -2.02,
       "change_unit": "% ~30d",
       "thesis_signal": "negative",
       "status": "fresh",
@@ -121,7 +121,6 @@
         "url": "https://api.bcra.gob.ar/estadisticas/v4.0/Monetarias/1"
       },
       "series": [
-        49.71,
         49.84,
         49.72,
         50.04,
@@ -150,7 +149,8 @@
         49.37,
         48.82,
         48.75,
-        48.73
+        48.73,
+        48.71
       ]
     },
     {
@@ -168,14 +168,6 @@
       "source": {
         "name": "Ministerio de Economía · Política Fiscal",
         "url": "https://www.argentina.gob.ar/economia/politicafiscal"
-      },
-      "latest_event": {
-        "title": "Milei’s economic policy dealt fresh blow as Argentina enters recession - Argentina Reports",
-        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOYnpVbGhGV2hCeVhHQm11TDR0bHZncnUzZ256TG9CMnZQOGhscWVxVTlDYTViRHhCS3VGQTUzZUNTbUJPTGFuTjUtSEg4M0JVU2FQVDAyamVQSjQ5M01yc0ZLRUFOaU52X012NTN6TnZRRDhFQlhtTEdhZHlHZzV2SUw4WlZQS3FJRlRYcGRPQ2VieXcyd1IxM0JieUpaa1Q3ZDlLTmpVNA?oc=5",
-        "published": "2026-11-27",
-        "source": "Argentina Reports",
-        "topic": "fiscal_balance",
-        "entities": []
       }
     },
     {
@@ -220,15 +212,7 @@
         "name": "Ministerio de Economía · RIGI",
         "url": "https://www.argentina.gob.ar/noticias/el-ministerio-de-economia-lanzo-una-web-oficial-con-la-informacion-de-los-proyectos-del"
       },
-      "project_count": 16,
-      "latest_event": {
-        "title": "No primaries, RIGI at stake: Argentine mining eyes the polls - BNamericas",
-        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNbnkzQ0tnejZBU0k3QWxFVW93cldFMFdJQXBFUHJuV3A5Vmxway05SnJqRVpEMm5HcHpFakhydlA4MlYwZnBlVWk4X21NbEo5Tk1IUnFrQ1NPTHdsc3lPRC1RN2lkQVNGdVZiLVQ2LUxKNlp0ZGU3eGZKRTAyY25yTmgwUXdvaTBmYTVQc1Y0US01a0Y5YTlaSTc1cDZFZw?oc=5",
-        "published": "2026-11-30",
-        "source": "BNamericas",
-        "topic": "rigi_investment",
-        "entities": []
-      }
+      "project_count": 16
     },
     {
       "id": "electricity",
@@ -245,14 +229,6 @@
       "source": {
         "name": "CAMMESA monthly report",
         "url": "https://cammesaweb.cammesa.com/informe-sintesis-mensual/"
-      },
-      "latest_event": {
-        "title": "Argentina's latest power market rule changes – key pillars and what happens now - BNamericas",
-        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNLUZhb0tpd1JTTDZzMWVzME1YTllNb3ExbTlDcDJJcHNpMWI4dFVVaDVkRHJqOTB1RUpnblJWUGRULTRnRnd2NkpmSi1fc2VyaTdwZks3NlBaMThqV3lkdXlORFFENW1HWW9mbjgxdmNMSlc1ekNWdFgwamo1Qkl6MmxBakVuaEZJOEtobWk2V2Zad0NUXzVMZlJDSlVvdnZIeWhyQ1ZBdm1NQ3Jla3NuMzE3VkYxLUZDX0E?oc=5",
-        "published": "2025-07-17",
-        "source": "BNamericas",
-        "topic": "electricity",
-        "entities": []
       }
     }
   ],
@@ -467,53 +443,53 @@
     },
     {
       "name": "News: politics",
-      "ok": true,
-      "note": "6 items"
+      "ok": false,
+      "note": "HTTP Error 503: Service Unavailable"
     },
     {
       "name": "News: fiscal_balance",
-      "ok": true,
-      "note": "6 items"
+      "ok": false,
+      "note": "HTTP Error 503: Service Unavailable"
     },
     {
       "name": "News: vaca_muerta_oil",
-      "ok": true,
-      "note": "6 items"
+      "ok": false,
+      "note": "HTTP Error 503: Service Unavailable"
     },
     {
       "name": "News: rigi_investment",
-      "ok": true,
-      "note": "6 items"
+      "ok": false,
+      "note": "HTTP Error 503: Service Unavailable"
     },
     {
       "name": "News: electricity",
-      "ok": true,
-      "note": "6 items"
+      "ok": false,
+      "note": "HTTP Error 503: Service Unavailable"
     },
     {
       "name": "News: big_money",
-      "ok": true,
-      "note": "6 items"
+      "ok": false,
+      "note": "HTTP Error 503: Service Unavailable"
     },
     {
       "name": "Stock news: VIST",
-      "ok": true,
-      "note": "3 items"
+      "ok": false,
+      "note": "HTTP Error 503: Service Unavailable"
     },
     {
       "name": "Stock news: PAM",
-      "ok": true,
-      "note": "3 items"
+      "ok": false,
+      "note": "HTTP Error 503: Service Unavailable"
     },
     {
       "name": "Stock news: CEPU",
-      "ok": true,
-      "note": "3 items"
+      "ok": false,
+      "note": "HTTP Error 503: Service Unavailable"
     },
     {
       "name": "Stock news: TGS",
-      "ok": true,
-      "note": "3 items"
+      "ok": false,
+      "note": "HTTP Error 503: Service Unavailable"
     }
   ],
   "stock_watch": [
