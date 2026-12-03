@@ -1,7 +1,7 @@
 {
   "version": 3,
   "mode": "auto",
-  "generated_at": "2026-12-02T16:48:15.294296Z",
+  "generated_at": "2026-12-03T20:59:21.686909Z",
   "scores": {
     "argentina": {
       "label": "Argentina",
@@ -37,17 +37,22 @@
     },
     {
       "title": "Primary fiscal balance",
-      "detail": "Official SPN primary balance: ARS 1,931,156 million.",
+      "detail": "Milei and Argentina’s Two-Speed Economy - Americas Quarterly",
+      "signal": "positive"
+    },
+    {
+      "title": "Vaca Muerta oil",
+      "detail": "Argentina's Oil Production Soars as Vaca Muerta Breaks New Records - Crude Oil Prices Today | OilPrice.com",
       "signal": "positive"
     },
     {
       "title": "RIGI approved investment",
-      "detail": "16 approved RIGI projects; official committed investment total.",
+      "detail": "No primaries, RIGI at stake: Argentine mining eyes the polls - BNamericas",
       "signal": "positive"
     },
     {
       "title": "Power demand / reform",
-      "detail": "CAMMESA monthly system report published for 2026-10; live MW endpoint unavailable this run.",
+      "detail": "Argentina unveils power market reform, advan... - BNamericas",
       "signal": "neutral"
     }
   ],
@@ -107,11 +112,11 @@
       "id": "international_reserves",
       "theme": "MACRO · 15%",
       "label": "BCRA reserves",
-      "value": 48.71,
+      "value": 47.43,
       "unit": "USD bn",
-      "period": "2026-11-27",
-      "previous": 49.71,
-      "change": -2.02,
+      "period": "2026-11-30",
+      "previous": 49.84,
+      "change": -4.84,
       "change_unit": "% ~30d",
       "thesis_signal": "negative",
       "status": "fresh",
@@ -121,7 +126,6 @@
         "url": "https://api.bcra.gob.ar/estadisticas/v4.0/Monetarias/1"
       },
       "series": [
-        49.84,
         49.72,
         50.04,
         50.24,
@@ -150,7 +154,8 @@
         48.82,
         48.75,
         48.73,
-        48.71
+        48.71,
+        47.43
       ]
     },
     {
@@ -168,6 +173,14 @@
       "source": {
         "name": "Ministerio de Economía · Política Fiscal",
         "url": "https://www.argentina.gob.ar/economia/politicafiscal"
+      },
+      "latest_event": {
+        "title": "Milei and Argentina’s Two-Speed Economy - Americas Quarterly",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNUUtubEpaYlFpSGVsVmEtSlZ6UmdMSWpwblVmVEtrSGtLc1JEOC1fQlNJdEhoVHZBR1B6YVBGS3NxSFRvRmFSb25fZmJJS052LXY0d3NKZVdheXB0TFNodzVsOVU5N2VhUGVRamFGaXEwS21zc1g4UWR0RkxBXzJ2TjdKM21GQ1hW?oc=5",
+        "published": "2026-07-13",
+        "source": "Americas Quarterly",
+        "topic": "fiscal_balance",
+        "entities": []
       }
     },
     {
@@ -188,10 +201,10 @@
         "url": "https://www.argentina.gob.ar/noticias/la-produccion-de-petroleo-registro-otro-mes-de-crecimiento-en-julio"
       },
       "latest_event": {
-        "title": "Chilean ports seek to attract Vaca Muerta cargo through rail and road corridor - DatamarNews",
-        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPWkdyS1VhellWaXkxMWQ1V21SVVlNNXExcS1LeDVEdkpnTmNWUHpDblYyc0pLUGFmdkhSdldYRVkzN1pfNUlOQVJuOFRLWHUyek5jV25rV0NWLVNJOF9KVFM5dHJPaVF5VjctRVFHX0hRelhRSEVOZW91VXBnV21sWVNVY0ZxU2lEMjhMUGdHR0tXSmFuUjFpUTJJSG1hMDhOUFlJUFNwWmZVUFdoN25ybnJB?oc=5",
-        "published": "2026-11-30",
-        "source": "DatamarNews",
+        "title": "Argentina's Oil Production Soars as Vaca Muerta Breaks New Records - Crude Oil Prices Today | OilPrice.com",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNT0docWpQVUw2ajU2MTJ5eXhKVnJwcU94SGJUOWJHWGQycGxwZVVZOW5Rc1MzWUYycUh3Yk82UkpTdTM3SE80ZzZjUlo1RlUzTGxmWVZNZlBDMnFJU1pRdU5KQmp6Y2V1Wm41eXpoNXF6UWY1V3o1cFB1OGJMNUNtVkNiclYtOXc5UXR5d3VQZl8xSTNtV2RIWU0xRy1Yb2JFN1JEUTJ4NXFYMk1CRkNudmlfRdIBuAFBVV95cUxOV19oeGNJQUVTSEpna1ZfeGp0NGhrTG1ldW9uSlFfZmZwS1pzNVJ2SlFvNnV1dTRpVVlLNldiU1VicVpGSFJUalp3aVg0cFdRVzhzMl9DbTNneVhkX191RGRCbklod0pVMFdZcEpxMHpDNUZlRXk3aEY4US1GdmdQN3plRWlzYjVhNUU3MWJmVkw0M2gtc1NlV3FyRVJ4OFBUQV9ybkx0R0I2VmNONFZtNkRUbW9HQmN4?oc=5",
+        "published": "2026-07-26",
+        "source": "Crude Oil Prices Today | OilPrice.com",
         "topic": "vaca_muerta_oil",
         "entities": []
       }
@@ -212,7 +225,15 @@
         "name": "Ministerio de Economía · RIGI",
         "url": "https://www.argentina.gob.ar/noticias/el-ministerio-de-economia-lanzo-una-web-oficial-con-la-informacion-de-los-proyectos-del"
       },
-      "project_count": 16
+      "project_count": 16,
+      "latest_event": {
+        "title": "No primaries, RIGI at stake: Argentine mining eyes the polls - BNamericas",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNbnkzQ0tnejZBU0k3QWxFVW93cldFMFdJQXBFUHJuV3A5Vmxway05SnJqRVpEMm5HcHpFakhydlA4MlYwZnBlVWk4X21NbEo5Tk1IUnFrQ1NPTHdsc3lPRC1RN2lkQVNGdVZiLVQ2LUxKNlp0ZGU3eGZKRTAyY25yTmgwUXdvaTBmYTVQc1Y0US01a0Y5YTlaSTc1cDZFZw?oc=5",
+        "published": "2026-11-30",
+        "source": "BNamericas",
+        "topic": "rigi_investment",
+        "entities": []
+      }
     },
     {
       "id": "electricity",
@@ -229,6 +250,14 @@
       "source": {
         "name": "CAMMESA monthly report",
         "url": "https://cammesaweb.cammesa.com/informe-sintesis-mensual/"
+      },
+      "latest_event": {
+        "title": "Argentina unveils power market reform, advan... - BNamericas",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOa21fbTdpUzBoUlFjZF9wTnRXQ2JuNi1JdE1obS1ENEF1Z25lSGJyRnZfVVNCd2piVUVSc1FvOWcydDZHUFNXRjB6WmZ3VzJmeEV2a29Rak5CMkZQeHlEUHBhdGJDR0swcmJqZWNoRWpoWGgzcnVIcDdLVEZlc1NDZElfRjVscDVfSkVNR1NiX3BJenFtd2s1bThpN1FJQmdxb3pGaGNxY1RRY2hIa2lz?oc=5",
+        "published": "2025-07-08",
+        "source": "BNamericas",
+        "topic": "electricity",
+        "entities": []
       }
     }
   ],
@@ -236,7 +265,7 @@
     {
       "title": "Tech Companies Look to Argentina’s Windswept Patagonia to Build Massive Data Centers - EnergyNow.com",
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQR01EeGRueUx0VWdidmo2NFNNRGs5WkQ1LVdxcGo2VGxwdE1CTFBnU3gzR3lhMExfaEJZMUFNN1NFeU1Tc2pwSE9rMndCRkh4em92dDl2aUtiMlZtNmJvbTFjUUdGZzZXM1N2M051aHZHV0xHcHdEYy1hRHduVi13WGVuWWsxMm9OZEptR2dmbTNZMVVBcUlOd2FidjRnUHNscExnYXA0RENwSmxzTElqTHJQRjI?oc=5",
-      "published": "2026-11-28",
+      "published": "2026-12-02",
       "source": "EnergyNow.com",
       "topic": "company_news",
       "entities": [
@@ -246,7 +275,7 @@
     {
       "title": "Hamm’s Continental to Buy 50% of Mercuria Argentina Oil Firm - EnergyNow.com",
       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQUHZsTmtUc0RFWmtWN25iX1M5MU5yWjRMa2N3QThQdWFQLVZ5dXBpemZFYVFrcFAySnNNZGJ3Nk0wZm5RbHJiQUN3dmNHOHRMUHBmZ045dzFZaTJLcUdrU3lGQmdFUWVFaHVyeWpqZjQwVlhRQzhMRkJEc21iSGNtSVFMS0JoY3BFakdnUWJpSFRkUlU?oc=5",
-      "published": "2026-11-28",
+      "published": "2026-12-02",
       "source": "EnergyNow.com",
       "topic": "big_money",
       "entities": [
@@ -274,10 +303,10 @@
       ]
     },
     {
-      "title": "Thiel Doubles Down on Vaca Muerta as Trump Calls Venezuela an \"Acquisition\" - Crude Oil Prices Today | OilPrice.com",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQWGJCaVVNR3RXUWVWaUw1NmplYWR2ZmwzRlg3a1VZNFpONnFTRzc4aHJtdjZTZEdJU2xBam5aVDFHQUVQWk1PY2Q4SUVXY1JMS1BKczhtelg5cW5nVXdWMXhYSjZnb1QyM05ybFpOZkxEdTFESzlTN0V4YjhyM0syZlpjbFZJaUd3VVJ2LWEzN2tNWjBEVFpKdUZRNURqLVBVM0lyc3E5MDR0TWpuUWZzc0VMS3piRXRzTjZtZW16WXYxaDRQdXVsd9IBzgFBVV95cUxOdi1KLUg0YTdVUEhKM2VyazhRU2dJd0VqY2FfNTJzbS1aVzJjbksySHJTVzR4Z2Y0eElFWl9taUNITHdHN2UzNEJUZXdwZVpmeDNvTmxjNVYzVTdwbllVUlNoNF9kc1BHZ0twY1hCcFM1YnVNUHdUUHV6a0FzSWJ3S3VFMFpfd29HUHRnLUpjRHpURjloTVpMR2NrNFpPdlNyTkxueUtGaFZyY0xGRFVxLVdiZGpCQnpzN3RyM1ZHZ1N6OVZoTmtWQ1NucXd0Zw?oc=5",
+      "title": "Peter Thiel increases stake in Vaca Muerta oil producer Vista Energy - Buenos Aires Times",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNbThkZm9iNnNjQThRN1o2RlQzMFlKQWNxZUlNLVA5Y293YTkxMVRocTJXbnZ5bXdvbkN2ZTZOaWR5Y0doVGUzN0N1SndjV0Vxdjh4b2hfU011a3JVOExGVzM1c3p6bmM3TFhhY2ZSbXExaFQ0Rkg1RFRLUjhmZEY5Zm80SGl5TlBIWW92Nk5kcUJzUGVPUVd1YUo4RnpHQ2FDd0d5YjZnRdIBrAFBVV95cUxQWW9ROExsNDFSdkNRZ1NKOEs3dzBQcldMODFsbE1nWDRuazYzeU5TZEZ4cXNtTEx5MXJxMlFWMGJIYmVySlNrQi0zdnFab29oTGpoRHItSmE0Ml9lOURxeXlORmhKVnhGQzlwVnI4Tll0c3VoMHNhUE5nd2VXTFZVSzRZbUJ4UTdXelFsaVNhUHRRN3QyUW1SY1IzTXloX092VFBFdC1FODZ5cXJO?oc=5",
       "published": "2026-11-18",
-      "source": "Crude Oil Prices Today | OilPrice.com",
+      "source": "Buenos Aires Times",
       "topic": "company_news",
       "entities": [
         "VIST"
@@ -291,6 +320,16 @@
       "topic": "company_news",
       "entities": [
         "PAM"
+      ]
+    },
+    {
+      "title": "TGS US$3.2bn liquids project expands Argentina's midstream RIGI portfolio - BNamericas",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPQTY2M1pQa0sxVlloTmhoOGVWMnY4N2NzSGhNUXlUQXhUdjJaNmlHOF9OelRGaGI5VXhtTHBSeHpxU3VpdFUtdHVhUnlKUVVyQUUtV3BLRzhhZHB2VFMtV2tYdFFteVJxRDZQa2N1ajNXbm9ub2VHa2U4M0Z3dUpzU3huUFl6SmpHcmFfelBJTTJFWXFvRkVZLUkweXN1d0hpcDUzbkJmLUpGMFF6V2c?oc=5",
+      "published": "2026-11-13",
+      "source": "BNamericas",
+      "topic": "company_news",
+      "entities": [
+        "TGS"
       ]
     },
     {
@@ -324,43 +363,23 @@
       ]
     },
     {
-      "title": "Pampa Energía (PAM) Q3 2026 Earnings Call Transcript - The Motley Fool",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPQXpCMnhCaTM3Z3kyVjRuNG9pbTdzNE1TTkVIUndpcE1DcG1ac01xeTh2Q1hqcXZ1ckVGVlA5ak9iNEpvaGtjV0ZMRU94WkFrcE1od1VTRVNaMEtJMlM5QWZPYXM1RWV0T1BrYnBxd2FYaTlZZVV2V0xyZ2haV0U1TTlnOUdLMElzSk1FNzNKUXZCMFRYTlFFeUx2MngyZ2haeXRDNEQ0X1F1amNPWVE?oc=5",
-      "published": "2026-11-03",
-      "source": "The Motley Fool",
+      "title": "TGS Awards Key Contracts for Its NGL Project, Projects More Than 2 Million Tonnes a Year of LPG by 2030 - Shale24",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxONnV2aWl4UzU2eHJHT1lkRFNnTHdmcEFUcGhfaDRYOEVDWTcwdlk0SGRpSExvbC1OaXVYSWN4UGhIWGpUQ3hDWDdiNU0yQ3Z4ZEg2M1JSdkxMREJScDg5c0dIUG01b2UxQXBiWGpXV2J2b3VfajBZVDlZSHRPdG01OFpjTlpSOUZ3Y3dCb19nQkZKU2FpM1RLWFBsOFRqUldNVGpEZzFTSVowbnh0MmJhUzR4UUJRUTF5ZW14QklTUGZYXzh4ZV9mYXhETXV4SEtFY2lxZGZiaGxlMlBkNXfSAeMBQVVfeXFMUHlyODhGRm5RcjZ3WXZ2VFhsLW5zRDFYdmdKVEJTWm1kQ0ZkZklkaUR0NzZBaWIyOVBEYmlvN1VXTDYtY2NKWUtxWTYwRHlNdWFCUVlLVmJobjg4LVg4Q0FSZ3p4Nm9GV0RZbllIVXhqdFhpTEc4akpaazdUaVJYR1pPcmgzalZORTJCcUxjN0JDTkZyNi1sb00zRXByVnBQLXE0RE9wNzdIaXlvSkdFNjZ2VE1zY0RwNldGWFRJUEJNaWpKcnd1MV9SYjcyV1NQVGFXeGgyUm40eWJtUjZOaWcxSVE?oc=5",
+      "published": "2026-11-06",
+      "source": "Shale24",
       "topic": "company_news",
       "entities": [
-        "PAM"
+        "TGS"
       ]
     },
     {
-      "title": "Central Puerto Acquires 120,000 Treasury Shares for AR$207.8 Million - The Globe and Mail",
-      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNWkE4aHV4azdoR29XcUZ6RWFfZ2hJZ29uX3FGbnZrNVRWd2N4RVU5WVFEakdJOUx4Y1VKeGVVSnhrRGNvSTRCbEhQaDNrMEs5TGY0QWNFSk5TNlRMMFFHZEU4eVZlV2g4UksyRFU1ODFQdHEwRFQ5UEdTNWhoN0xaenM1N0F0dDk3dWxNUHh3V0pweUI1YS1RRFNGV2hiNTNKbUd4bHByRXA4WWpqLWlRVGRFZHQwVzFtOVpVY0VDenkxM0NEYl92eDhKVjJWR1BaRzZQcGNremM2Nzl6NXlDa0gwenlBSnh0cVE?oc=5",
-      "published": "2026-11-03",
+      "title": "Central Puerto Acquires 120,000 Treasury Shares on BYMA - The Globe and Mail",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPaGNBQzIzcDRxdDZsbEpnQ0EtcXdPMDdtZlMwMTFWNkJvWGIxQ05RU2lScDdsLWhmQVFnZUJIcjg0OXJPTjIweWtSSHdhOHhQQ2lvaVFHaGt5alhoV0pobU1kdlR5dzA5R2pqbVJuR002ZzBaa1lIaGltZl90NmNkQ3k4SGRjX3VpQTdsQzNscGltUGlnMDBkeGtHOENRWGJOeFlieTVxOU5zSkxUQjI0OXdJVWlxdTl4aWpKcUlUUy00bGpYR0Z6SUtnMGl2c20xcnM2WmllY0Zkdw?oc=5",
+      "published": "2026-11-05",
       "source": "The Globe and Mail",
       "topic": "company_news",
       "entities": [
         "CEPU"
-      ]
-    },
-    {
-      "title": "TGS Plans $100M Expansion Project to Boost Argentina’s Perito Moreno Gas Pipeline Capacity - Pipeline Technology Journal",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOeGpZejk2dkE5dG1GbGhkMHRnRVJHMDBXTUpKSHNxb0VYeEViNkRKdEI2dVZBUHRSZnhKWDQ5eDd5Mko3OGdBNWFJQXBHcU5VSUhqWS1NWjdWRmN0TWdXVE1TeWkyamxCdTFBdjNlWE5hVDR5NU41dDFBYTRfbXYxWkdtNHBIR2lUMGhDM3VfR19HeGJzTlB5TUhlOVBadUpaQ1NGXzVRTFpIMks5UFFfMTZMYW5jWU1mRHJDR0xDQ3M?oc=5",
-      "published": "2026-11-03",
-      "source": "Pipeline Technology Journal",
-      "topic": "company_news",
-      "entities": [
-        "TGS"
-      ]
-    },
-    {
-      "title": "TGS plans $100M Perito Moreno expansion to move 4.5M more cubic meters a day - MarketScale",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNVktiSW84QnhuWWtvVXhwajhjMkE3bDhyUDkyQTM2bWNnS1l0TG4wczY2MVFyUFF0anRGRUdEUGlHaHZsVU1sV1FrX0dnVjVWai01bFdPM29rTnVMUmVYa3lnWUdwMXhaOHJfbU5QME1sSHBuY0xzbU14a29kcDNyZGI0am5PRVk4M2dPMHFDMVF1clVMbmdvdEJrb0oxbk1TQnFOaWI4NlZnQ19KaFhSOUpJcjVPM3RTa1ZXUA?oc=5",
-      "published": "2026-11-03",
-      "source": "MarketScale",
-      "topic": "company_news",
-      "entities": [
-        "TGS"
       ]
     },
     {
@@ -378,6 +397,17 @@
       "source": "Yahoo Finance",
       "topic": "big_money",
       "entities": []
+    },
+    {
+      "title": "Continental Resources, Mercuria envision equal partnership JV to boost Vaca Muerta oil production - Oil & Gas Journal",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNZklST29qRmx1ekpyYUV3UFRtSHFKbWlZS2ZqbUljY1JpUkNzLURRS25MS0tTNV9rbDJmOVFPN0c4N1dmUWNOV0hUTU5qSVl5dmE0U2dhR2NDRTg4YW5yYVRWekZlLWxtbF9pXzB0RzFqdl8tMWdQYW52WFpNTjZwX2lDOGtyd1kxY2c0STZWc2NGbWxydndycjlFaDdSd1pzbzdkTnI3RjNneTF1ejI4R2lnTE9YUVB4eUJUYm1zYzM0M0dQSkp0QnBJNzJPUlJ6OExVNmE0ZUlTS052ZS1tMg?oc=5",
+      "published": "2026-08-20",
+      "source": "Oil & Gas Journal",
+      "topic": "vaca_muerta_oil",
+      "entities": [
+        "Hamm",
+        "Mercuria"
+      ]
     },
     {
       "title": "Harold Hamm launches multibillion-dollar plan to drill Argentine shale - Financial Times",
@@ -443,53 +473,53 @@
     },
     {
       "name": "News: politics",
-      "ok": false,
-      "note": "HTTP Error 503: Service Unavailable"
+      "ok": true,
+      "note": "6 items"
     },
     {
       "name": "News: fiscal_balance",
-      "ok": false,
-      "note": "HTTP Error 503: Service Unavailable"
+      "ok": true,
+      "note": "6 items"
     },
     {
       "name": "News: vaca_muerta_oil",
-      "ok": false,
-      "note": "HTTP Error 503: Service Unavailable"
+      "ok": true,
+      "note": "6 items"
     },
     {
       "name": "News: rigi_investment",
-      "ok": false,
-      "note": "HTTP Error 503: Service Unavailable"
+      "ok": true,
+      "note": "6 items"
     },
     {
       "name": "News: electricity",
-      "ok": false,
-      "note": "HTTP Error 503: Service Unavailable"
+      "ok": true,
+      "note": "6 items"
     },
     {
       "name": "News: big_money",
-      "ok": false,
-      "note": "HTTP Error 503: Service Unavailable"
+      "ok": true,
+      "note": "6 items"
     },
     {
       "name": "Stock news: VIST",
-      "ok": false,
-      "note": "HTTP Error 503: Service Unavailable"
+      "ok": true,
+      "note": "3 items"
     },
     {
       "name": "Stock news: PAM",
-      "ok": false,
-      "note": "HTTP Error 503: Service Unavailable"
+      "ok": true,
+      "note": "3 items"
     },
     {
       "name": "Stock news: CEPU",
-      "ok": false,
-      "note": "HTTP Error 503: Service Unavailable"
+      "ok": true,
+      "note": "3 items"
     },
     {
       "name": "Stock news: TGS",
-      "ok": false,
-      "note": "HTTP Error 503: Service Unavailable"
+      "ok": true,
+      "note": "3 items"
     }
   ],
   "stock_watch": [
