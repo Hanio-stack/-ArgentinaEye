@@ -1,7 +1,7 @@
 {
   "version": 3,
   "mode": "auto",
-  "generated_at": "2026-12-03T20:59:21.686909Z",
+  "generated_at": "2026-12-04T10:39:08.078138Z",
   "scores": {
     "argentina": {
       "label": "Argentina",
@@ -31,29 +31,14 @@
   },
   "today": [
     {
-      "title": "BCRA reserves",
-      "detail": "Official BCRA international reserves.",
-      "signal": "negative"
-    },
-    {
-      "title": "Primary fiscal balance",
-      "detail": "Milei and Argentina’s Two-Speed Economy - Americas Quarterly",
-      "signal": "positive"
-    },
-    {
       "title": "Vaca Muerta oil",
-      "detail": "Argentina's Oil Production Soars as Vaca Muerta Breaks New Records - Crude Oil Prices Today | OilPrice.com",
+      "detail": "GeoPark receives approval to develop Vaca Muerta blocks - Oil & Gas Journal",
       "signal": "positive"
     },
     {
-      "title": "RIGI approved investment",
-      "detail": "No primaries, RIGI at stake: Argentine mining eyes the polls - BNamericas",
+      "title": "Big Money",
+      "detail": "Hamm’s Continental to Buy 50% of Mercuria Argentina Oil Firm - EnergyNow.com",
       "signal": "positive"
-    },
-    {
-      "title": "Power demand / reform",
-      "detail": "Argentina unveils power market reform, advan... - BNamericas",
-      "signal": "neutral"
     }
   ],
   "metrics": [
@@ -201,10 +186,10 @@
         "url": "https://www.argentina.gob.ar/noticias/la-produccion-de-petroleo-registro-otro-mes-de-crecimiento-en-julio"
       },
       "latest_event": {
-        "title": "Argentina's Oil Production Soars as Vaca Muerta Breaks New Records - Crude Oil Prices Today | OilPrice.com",
-        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNT0docWpQVUw2ajU2MTJ5eXhKVnJwcU94SGJUOWJHWGQycGxwZVVZOW5Rc1MzWUYycUh3Yk82UkpTdTM3SE80ZzZjUlo1RlUzTGxmWVZNZlBDMnFJU1pRdU5KQmp6Y2V1Wm41eXpoNXF6UWY1V3o1cFB1OGJMNUNtVkNiclYtOXc5UXR5d3VQZl8xSTNtV2RIWU0xRy1Yb2JFN1JEUTJ4NXFYMk1CRkNudmlfRdIBuAFBVV95cUxOV19oeGNJQUVTSEpna1ZfeGp0NGhrTG1ldW9uSlFfZmZwS1pzNVJ2SlFvNnV1dTRpVVlLNldiU1VicVpGSFJUalp3aVg0cFdRVzhzMl9DbTNneVhkX191RGRCbklod0pVMFdZcEpxMHpDNUZlRXk3aEY4US1GdmdQN3plRWlzYjVhNUU3MWJmVkw0M2gtc1NlV3FyRVJ4OFBUQV9ybkx0R0I2VmNONFZtNkRUbW9HQmN4?oc=5",
-        "published": "2026-07-26",
-        "source": "Crude Oil Prices Today | OilPrice.com",
+        "title": "GeoPark receives approval to develop Vaca Muerta blocks - Oil & Gas Journal",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOcVh3RXlnQUJhZXc5bE9nWDNTTjFSbzZ2V1puUEF4OUdTOHg0NXZEemxnRWo2U0xxa1lqRFlvX2NQN3A1dl9MejZGVjVPRF8wYUpMU3FKbWxfamQyckp6WG11NGF3c0lhcFhab2FtUTlHcHFPa2Y0V00wUXZlenhWRWp6OHJubjlub2FFZHd1alF0dmNRcksxOFZzNktOUGJCNVQ4aTlvcEtIQlI0OXlQOHFJTQ?oc=5",
+        "published": "2026-12-01",
+        "source": "Oil & Gas Journal",
         "topic": "vaca_muerta_oil",
         "entities": []
       }
@@ -263,10 +248,30 @@
   ],
   "news": [
     {
-      "title": "Tech Companies Look to Argentina’s Windswept Patagonia to Build Massive Data Centers - EnergyNow.com",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQR01EeGRueUx0VWdidmo2NFNNRGs5WkQ1LVdxcGo2VGxwdE1CTFBnU3gzR3lhMExfaEJZMUFNN1NFeU1Tc2pwSE9rMndCRkh4em92dDl2aUtiMlZtNmJvbTFjUUdGZzZXM1N2M051aHZHV0xHcHdEYy1hRHduVi13WGVuWWsxMm9OZEptR2dmbTNZMVVBcUlOd2FidjRnUHNscExnYXA0RENwSmxzTElqTHJQRjI?oc=5",
-      "published": "2026-12-02",
-      "source": "EnergyNow.com",
+      "title": "Pampa Energia nears deal for $2.7B Argentina fertilizer plant - Bloomberg - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNbUpJX3VRYUtnRlJKUERVQ3UyNHlfbkplZ3BITXJqVDFSOE5XblJsR1dYWDJKekp0RmN3VG4yRzNhVmZCR3l1VGVocXM1VDBaVXhhSGNXb2dwR0FiRnNxVldhN2FmRXd1TWtJMzVTN0NmdmZpc3Q5eUJhb2E2cGt1bEJqM3JGTjB2MXhtX3Q2OHFmaFkxZ2cxb1hOblRtWXZnNmZ5alFWSFo2V3hsOHRPLTlRd3NOYWstQkFLdmRKRFFvU1lQTC1TNEJ5NnY4ZVRjWkJZZ25IZlpkODYxZ3ptUnFuODBONGs?oc=5",
+      "published": "2026-12-03",
+      "source": "TradingView",
+      "topic": "company_news",
+      "entities": [
+        "PAM"
+      ]
+    },
+    {
+      "title": "Pampa Energia nears deal for $2.7B Argentina fertilizer plant - Bloomberg (PAM:NYSE) - Seeking Alpha",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxONmJrUUJqak1ZNlVXRldzY0xfNnRYV2xySjRaaDlHQ2V4Zll6aUU2cEdILWx0RnhhSm1oci1MTml2aGZCRjAwdExkVGhrNDMybWh4ZmxoV1l1Y09PRXhPdjdid19aN3JIWEhjcFZkUDhiSFVmZ25ISnZTZ3RGVkVEMC1ESXVUWGlRNWpjMGVmYXRnRmV4b0MyLURyUElOaENMUTItblpXY0RvQ3dN?oc=5",
+      "published": "2026-12-03",
+      "source": "Seeking Alpha",
+      "topic": "company_news",
+      "entities": [
+        "PAM"
+      ]
+    },
+    {
+      "title": "Argentina’s Pampa Energia Nears Deal for $2.7 Billion Fertilizer Plant - Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQUW1lbmlZeEpFODlBMGhZbVA4Z0ZlWnNkS1JBQjdfMmdUOWxIS3BmTWRlOVhqZFJlU0RPeUtwRkVhUDZKUEhqT0g0bmZOTzZ1QVhELTRwbWtxcERaSXhWNmJFcms4cnFPRkdfNzJOOVlIRVZCVkp2bDZsLXhHUnpRdDA3U1F5RnAxbTVFNG9KcmRzdEJDbnlUQUlDRFd4V1hZU3U0TUxwdUNaN1kxSzRYcGxObTRBQThSN2dUcVpvcGZxZjVReFZCdk9sRkxndXE5STVmNUw2OGdkT0E?oc=5",
+      "published": "2026-12-03",
+      "source": "Bloomberg.com",
       "topic": "company_news",
       "entities": [
         "PAM"
@@ -310,16 +315,6 @@
       "topic": "company_news",
       "entities": [
         "VIST"
-      ]
-    },
-    {
-      "title": "Argentine generator Pampa Energía sets up AI data center unit - BNamericas",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNQU4wMS1FOXh3N2ZMdWpCenZnXzI0eW9YbWRKWkhPa0ZTdnhlclNYZXRHR3o3THdxQXdwQy1Ta2t6VnVoeUMyM2ZtN00zN3ZxVDFxbmNVOE0yaXNoaGNnZTU1OThGaG1ZOFBtQ3c2Zlp5YnhkS0ZBcVZVWHhaMmNteUt2dklTTldLbDY5eUtUcl9qWERGQkVrRm1xci0?oc=5",
-      "published": "2026-11-18",
-      "source": "BNamericas",
-      "topic": "company_news",
-      "entities": [
-        "PAM"
       ]
     },
     {
@@ -397,17 +392,6 @@
       "source": "Yahoo Finance",
       "topic": "big_money",
       "entities": []
-    },
-    {
-      "title": "Continental Resources, Mercuria envision equal partnership JV to boost Vaca Muerta oil production - Oil & Gas Journal",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNZklST29qRmx1ekpyYUV3UFRtSHFKbWlZS2ZqbUljY1JpUkNzLURRS25MS0tTNV9rbDJmOVFPN0c4N1dmUWNOV0hUTU5qSVl5dmE0U2dhR2NDRTg4YW5yYVRWekZlLWxtbF9pXzB0RzFqdl8tMWdQYW52WFpNTjZwX2lDOGtyd1kxY2c0STZWc2NGbWxydndycjlFaDdSd1pzbzdkTnI3RjNneTF1ejI4R2lnTE9YUVB4eUJUYm1zYzM0M0dQSkp0QnBJNzJPUlJ6OExVNmE0ZUlTS052ZS1tMg?oc=5",
-      "published": "2026-08-20",
-      "source": "Oil & Gas Journal",
-      "topic": "vaca_muerta_oil",
-      "entities": [
-        "Hamm",
-        "Mercuria"
-      ]
     },
     {
       "title": "Harold Hamm launches multibillion-dollar plan to drill Argentine shale - Financial Times",
