@@ -1,7 +1,7 @@
 {
   "version": 3,
   "mode": "auto",
-  "generated_at": "2026-12-05T02:54:05.988695Z",
+  "generated_at": "2026-12-06T02:19:19.537776Z",
   "scores": {
     "argentina": {
       "label": "Argentina",
@@ -31,14 +31,9 @@
   },
   "today": [
     {
-      "title": "BCRA reserves",
-      "detail": "Official BCRA international reserves.",
-      "signal": "negative"
-    },
-    {
-      "title": "Primary fiscal balance",
-      "detail": "Milei’s economic policy dealt fresh blow as Argentina enters recession - Argentina Reports",
-      "signal": "positive"
+      "title": "Power demand / reform",
+      "detail": "Unlocking Private Investment in Argentina’s Energy Sector - IDB | Inter American Development Bank",
+      "signal": "neutral"
     },
     {
       "title": "Big Money",
@@ -242,10 +237,10 @@
         "url": "https://cammesaweb.cammesa.com/informe-sintesis-mensual/"
       },
       "latest_event": {
-        "title": "Argentina unveils power market reform, advan... - BNamericas",
-        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOa21fbTdpUzBoUlFjZF9wTnRXQ2JuNi1JdE1obS1ENEF1Z25lSGJyRnZfVVNCd2piVUVSc1FvOWcydDZHUFNXRjB6WmZ3VzJmeEV2a29Rak5CMkZQeHlEUHBhdGJDR0swcmJqZWNoRWpoWGgzcnVIcDdLVEZlc1NDZElfRjVscDVfSkVNR1NiX3BJenFtd2s1bThpN1FJQmdxb3pGaGNxY1RRY2hIa2lz?oc=5",
-        "published": "2025-07-08",
-        "source": "BNamericas",
+        "title": "Unlocking Private Investment in Argentina’s Energy Sector - IDB | Inter American Development Bank",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPeFVpQnowb0xUelZYNUtYY2NXbUk2RzVqWk9NY3ZveEJraDN3NVVvWE02R3p4bXlXT0dYTzUtZHhyd1NIa0dsc1VZemNlTVdmUFAtZkxKSFpjNEk3Y0FaR01lWmloa3d2aXNWRF93ejAyZ2liemVuLXU3aDZ3Q2RobTBOcVV2LS1jOG1ROVpNaHFZbGs?oc=5",
+        "published": "2026-12-04",
+        "source": "IDB | Inter American Development Bank",
         "topic": "electricity",
         "entities": []
       }
@@ -253,9 +248,29 @@
   ],
   "news": [
     {
+      "title": "Hamm’s Continental to Buy 50% of Mercuria Argentina Oil Firm - EnergyNow.com",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQUHZsTmtUc0RFWmtWN25iX1M5MU5yWjRMa2N3QThQdWFQLVZ5dXBpemZFYVFrcFAySnNNZGJ3Nk0wZm5RbHJiQUN3dmNHOHRMUHBmZ045dzFZaTJLcUdrU3lGQmdFUWVFaHVyeWpqZjQwVlhRQzhMRkJEc21iSGNtSVFMS0JoY3BFakdnUWJpSFRkUlU?oc=5",
+      "published": "2026-12-05",
+      "source": "EnergyNow.com",
+      "topic": "big_money",
+      "entities": [
+        "Mercuria"
+      ]
+    },
+    {
+      "title": "Central Puerto S.A. (CEPU) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE56bkZwYW5COTh6YzM4anB2dWwyZDdaSENqNE9XX3pHbmlFNXFhQUhnZThUelhRNGZ5eUZmdmk0VUx2a2pTeTRBU0t4ZjFidks0Unc?oc=5",
+      "published": "2026-12-04",
+      "source": "Yahoo! Finance Canada",
+      "topic": "company_news",
+      "entities": [
+        "CEPU"
+      ]
+    },
+    {
       "title": "Argentina’s Pampa Energia Nears Deal for $2.7 Billion Fertilizer Plant - Bloomberg.com",
       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNcV85UUJPY0lMLTg2Q1lhcEIxZHlKRFRQOTVvSU1yTjZGVWJ0MGVTODYxZFE5Slk4bDBKb3FJOUJ3Vmk4RmtHeW5NQWpCTURyN1NvU1o2UmoxcUhsSUItU0g2ZVpIcko5TVAwY3ZTWXVXUWtCcFE5X2ZoR3NzY0x6bWRNeVlWSW00TlZwelV0X2xhQkY1b0F2MnR2dnFxVmItR3h6MkozMnZua1duYmJQRDJSbzNsb1FFeWVOMQ?oc=5",
-      "published": "2026-12-04",
+      "published": "2026-12-03",
       "source": "Bloomberg.com",
       "topic": "company_news",
       "entities": [
@@ -283,19 +298,9 @@
       ]
     },
     {
-      "title": "Hamm’s Continental to Buy 50% of Mercuria Argentina Oil Firm - EnergyNow.com",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQUHZsTmtUc0RFWmtWN25iX1M5MU5yWjRMa2N3QThQdWFQLVZ5dXBpemZFYVFrcFAySnNNZGJ3Nk0wZm5RbHJiQUN3dmNHOHRMUHBmZ045dzFZaTJLcUdrU3lGQmdFUWVFaHVyeWpqZjQwVlhRQzhMRkJEc21iSGNtSVFMS0JoY3BFakdnUWJpSFRkUlU?oc=5",
-      "published": "2026-12-02",
-      "source": "EnergyNow.com",
-      "topic": "big_money",
-      "entities": [
-        "Mercuria"
-      ]
-    },
-    {
       "title": "3 Argentine Energy Stocks Investors Are Finding As Vaca Muerta Export Plans Gain Pace - Yahoo Finance",
       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOZ3NpVTNRU0xjaGk2X1hJNnZxYW82UktmV1pfUk5iZktQZExCU0xTTDhsb2lCSlIyOHpHYzV6aXlDOUplQXdpZmpTcFJoVjMzcGNXTjR4NnZGelZzVTRDR3d5NHVBMllDaURyajRkVUkxSFZxSEozTzU3R2RuaTlNSUtlbDZTWDBwUmZXa0pMa2l2c3h6VXJz?oc=5",
-      "published": "2026-11-21",
+      "published": "2026-11-20",
       "source": "Yahoo Finance",
       "topic": "company_news",
       "entities": [
@@ -370,16 +375,6 @@
       "topic": "company_news",
       "entities": [
         "TGS"
-      ]
-    },
-    {
-      "title": "Central Puerto Acquires 120,000 Treasury Shares on BYMA - The Globe and Mail",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPaGNBQzIzcDRxdDZsbEpnQ0EtcXdPMDdtZlMwMTFWNkJvWGIxQ05RU2lScDdsLWhmQVFnZUJIcjg0OXJPTjIweWtSSHdhOHhQQ2lvaVFHaGt5alhoV0pobU1kdlR5dzA5R2pqbVJuR002ZzBaa1lIaGltZl90NmNkQ3k4SGRjX3VpQTdsQzNscGltUGlnMDBkeGtHOENRWGJOeFlieTVxOU5zSkxUQjI0OXdJVWlxdTl4aWpKcUlUUy00bGpYR0Z6SUtnMGl2c20xcnM2WmllY0Zkdw?oc=5",
-      "published": "2026-11-05",
-      "source": "The Globe and Mail",
-      "topic": "company_news",
-      "entities": [
-        "CEPU"
       ]
     },
     {

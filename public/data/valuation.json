@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T02:54:07.868843Z",
+  "generated_at": "2026-12-06T02:19:21.892019Z",
   "source": "StockAnalysis / S&P Global Market Intelligence",
   "source_note": "価格・倍率は市場や決算で変わります。取得失敗時は直前の値を残し、stale表示にします。",
   "stocks": {
@@ -38,7 +38,7 @@
       "price": 14.32,
       "market_cap_b": 1.7,
       "enterprise_value_b": 2.11,
-      "pe": 5.41,
+      "pe": 5.42,
       "forward_pe": 5.58,
       "ev_ebitda": 3.96,
       "p_fcf": 7.48,
@@ -51,12 +51,12 @@
     "tgs": {
       "label": "TGS",
       "price": 29.67,
-      "market_cap_b": 3.41,
-      "enterprise_value_b": 3.22,
+      "market_cap_b": 3.39,
+      "enterprise_value_b": 3.2,
       "pe": 10.48,
-      "forward_pe": 9.84,
-      "ev_ebitda": 4.79,
-      "p_fcf": 178.15,
+      "forward_pe": 10.07,
+      "ev_ebitda": 4.91,
+      "p_fcf": 182.3,
       "debt_ebitda": 2.01,
       "change_52w": -35.16,
       "status": "fresh",
@@ -217,22 +217,22 @@
         "ebitda_b": 0.65,
         "multiple": 5.0,
         "net_debt_b": 0.3,
-        "target_price": 25.67,
-        "upside_pct": -13.5
+        "target_price": 25.82,
+        "upside_pct": -13.0
       },
       "base": {
         "ebitda_b": 0.85,
         "multiple": 6.0,
         "net_debt_b": 0.0,
-        "target_price": 44.37,
-        "upside_pct": 49.6
+        "target_price": 44.64,
+        "upside_pct": 50.4
       },
       "bull": {
         "ebitda_b": 1.05,
         "multiple": 7.0,
         "net_debt_b": 0.0,
-        "target_price": 63.95,
-        "upside_pct": 115.5
+        "target_price": 64.33,
+        "upside_pct": 116.8
       }
     }
   },
