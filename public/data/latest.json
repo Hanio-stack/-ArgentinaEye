@@ -1,7 +1,7 @@
 {
   "version": 3,
   "mode": "auto",
-  "generated_at": "2026-12-06T02:19:19.537776Z",
+  "generated_at": "2026-12-07T02:32:12.000558Z",
   "scores": {
     "argentina": {
       "label": "Argentina",
@@ -30,11 +30,6 @@
     }
   },
   "today": [
-    {
-      "title": "Power demand / reform",
-      "detail": "Unlocking Private Investment in Argentina’s Energy Sector - IDB | Inter American Development Bank",
-      "signal": "neutral"
-    },
     {
       "title": "Big Money",
       "detail": "Hamm’s Continental to Buy 50% of Mercuria Argentina Oil Firm - EnergyNow.com",
@@ -258,20 +253,10 @@
       ]
     },
     {
-      "title": "Central Puerto S.A. (CEPU) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE56bkZwYW5COTh6YzM4anB2dWwyZDdaSENqNE9XX3pHbmlFNXFhQUhnZThUelhRNGZ5eUZmdmk0VUx2a2pTeTRBU0t4ZjFidks0Unc?oc=5",
-      "published": "2026-12-04",
-      "source": "Yahoo! Finance Canada",
-      "topic": "company_news",
-      "entities": [
-        "CEPU"
-      ]
-    },
-    {
-      "title": "Argentina’s Pampa Energia Nears Deal for $2.7 Billion Fertilizer Plant - Bloomberg.com",
+      "title": "Argentina’s Pampa Energia Nears Deal for $2.7 Billion Fertilizer Plant - Bloomberg",
       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNcV85UUJPY0lMLTg2Q1lhcEIxZHlKRFRQOTVvSU1yTjZGVWJ0MGVTODYxZFE5Slk4bDBKb3FJOUJ3Vmk4RmtHeW5NQWpCTURyN1NvU1o2UmoxcUhsSUItU0g2ZVpIcko5TVAwY3ZTWXVXUWtCcFE5X2ZoR3NzY0x6bWRNeVlWSW00TlZwelV0X2xhQkY1b0F2MnR2dnFxVmItR3h6MkozMnZua1duYmJQRDJSbzNsb1FFeWVOMQ?oc=5",
-      "published": "2026-12-03",
-      "source": "Bloomberg.com",
+      "published": "2026-12-04",
+      "source": "Bloomberg",
       "topic": "company_news",
       "entities": [
         "PAM"
@@ -328,6 +313,36 @@
       ]
     },
     {
+      "title": "Thiel Doubles Down on Vaca Muerta as Trump Calls Venezuela an \"Acquisition\" - Crude Oil Prices Today | OilPrice.com",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQWGJCaVVNR3RXUWVWaUw1NmplYWR2ZmwzRlg3a1VZNFpONnFTRzc4aHJtdjZTZEdJU2xBam5aVDFHQUVQWk1PY2Q4SUVXY1JMS1BKczhtelg5cW5nVXdWMXhYSjZnb1QyM05ybFpOZkxEdTFESzlTN0V4YjhyM0syZlpjbFZJaUd3VVJ2LWEzN2tNWjBEVFpKdUZRNURqLVBVM0lyc3E5MDR0TWpuUWZzc0VMS3piRXRzTjZtZW16WXYxaDRQdXVsd9IBzgFBVV95cUxOdi1KLUg0YTdVUEhKM2VyazhRU2dJd0VqY2FfNTJzbS1aVzJjbksySHJTVzR4Z2Y0eElFWl9taUNITHdHN2UzNEJUZXdwZVpmeDNvTmxjNVYzVTdwbllVUlNoNF9kc1BHZ0twY1hCcFM1YnVNUHdUUHV6a0FzSWJ3S3VFMFpfd29HUHRnLUpjRHpURjloTVpMR2NrNFpPdlNyTkxueUtGaFZyY0xGRFVxLVdiZGpCQnpzN3RyM1ZHZ1N6OVZoTmtWQ1NucXd0Zw?oc=5",
+      "published": "2026-11-18",
+      "source": "Crude Oil Prices Today | OilPrice.com",
+      "topic": "company_news",
+      "entities": [
+        "VIST"
+      ]
+    },
+    {
+      "title": "Argentina’s Energy Boom to Extend Surge of Bond Sales Into 2027 - Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNbVBxU2E1el83THE3eDd0bzQzVnd1cFJIZTAtbWFTdThQZDVuYzNDNGx1ZlhkX2xMTVBWVlU1T3FDNGF0eFdCQ0VqNFBnbTAtUTRoRWdpNHA2azA5STk3MDJjWFEzVDhnd0lCYWJ1ZDliWnRJbTdnXy1HaTlSZ3BoeDRKQlVVZ1dYTWxoNnZUSVBjdWhRTGx5bHZjTnZQNHVsVkR0Uk5GMHBZR3VkcWRVc0x3V3E?oc=5",
+      "published": "2026-11-17",
+      "source": "Bloomberg.com",
+      "topic": "company_news",
+      "entities": [
+        "TGS"
+      ]
+    },
+    {
+      "title": "Central Puerto: 3 Key Takeaways for Long-Term Investors - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPbmR0Y1Y1V1Y5cDZIZ0kwSHZfVHZZVUV3YmhoeUZfamRWNHB0WlRGX2V5WTZIbUlUVFRmZm5nX1dqMjN1Wmc2WFFjS0dGZXUyYjZBaXhWeUhzWFNhWUVDbFYxeHdCYnU5bm9VLTZZWW4zdDlUUVZ6QjlfY0JVU1JpbHhPelZzclVXVXlzX1p1OU9mbXJQYURYUzdPOA?oc=5",
+      "published": "2026-11-13",
+      "source": "Yahoo Finance",
+      "topic": "company_news",
+      "entities": [
+        "CEPU"
+      ]
+    },
+    {
       "title": "TGS US$3.2bn liquids project expands Argentina's midstream RIGI portfolio - BNamericas",
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPQTY2M1pQa0sxVlloTmhoOGVWMnY4N2NzSGhNUXlUQXhUdjJaNmlHOF9OelRGaGI5VXhtTHBSeHpxU3VpdFUtdHVhUnlKUVVyQUUtV3BLRzhhZHB2VFMtV2tYdFFteVJxRDZQa2N1ajNXbm9ub2VHa2U4M0Z3dUpzU3huUFl6SmpHcmFfelBJTTJFWXFvRkVZLUkweXN1d0hpcDUzbkJmLUpGMFF6V2c?oc=5",
       "published": "2026-11-13",
@@ -348,33 +363,13 @@
       ]
     },
     {
-      "title": "Vista lets drilling contract for Vaca Muerta development - Oil & Gas Journal",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNMjZ2a2tuamUyWHJhOGpnYVp5WF9LN0ViU003dnZlcXpyazhXaFRTdERYTGVHWUNxN3d1RGp0TzVQQk44dUJSY2dPLUVYbzg3eW9ZV2IxTUtPQmpEa0FDV2xsRTNqdFdDdW9PVzd5NHN1c3o3bm5aQ1ZuSUpHWEw5QnZ6dFBXLUFQNlluT3BGMFRHWnhTVTNhZ2RqNA?oc=5",
-      "published": "2026-11-06",
-      "source": "Oil & Gas Journal",
-      "topic": "company_news",
-      "entities": [
-        "VIST"
-      ]
-    },
-    {
-      "title": "Central Puerto’s Bonnet: Generators Have Already Contracted Their 20% Allowance With Large Users and Now Target 60% From April 2027 - Shale24",
-      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOZ3EtVFJObkFMd0FIS0VtV0ZnWE45aDJ6UDA5VndpclFRSnl6UldzbkxnX1BDTF9pcjFFVlJWS2J1WVVxOW9CZFo0ZjcwM2RLLVM3Wk0tXzFiVklmOEc5LXpIMXpmTEx2ZWNTSzFBUldfQUg4eDUzVHFiMWlXREk5RXJGQW1FQ0hmMW5DaUNLQ1A0ZFBzUUtmYzQ1X29sdWRwa2c5MWJsMXJlREFCVzRxNm1oWjk0RS1kLXd1dXhUWXJ4anpFRy02Vmt3b2FpMGJ5aVNtZEYwQ3JSWnRRQ1VqY2JiQTZMeVdfNjFRMVU1Vi1MVW9rYUh3UW9n0gH_AUFVX3lxTE9RWEw5XzIwNzl0YlM1RVhLbEtQa094emxyeE9LREdlek9POVp4cUpQS05nbmt3cWFBT3FXOHVsUjhnaDcwRXVPOUtyQ1lQUGFXX1RhMzdLZE5YVGowSWYzSDktVEw5LXJqX1NGbGhvWF9ZdVVjQS1zbGhtWUo2Q2ZyTGRGMlZHbXN1MlhYYTFfUFg3TkpuWXhKMVBwNU81cUlGMWY2OG9XSER0RDNrR3hmcjlmUnpPZWF4UkhaSXB6MmNlaFBjMEM2UFFyMS1zbmdZMjJNc21TTi1nMm1KeU10QWhjRjFmblpNU0lWcmE1MVEzQXo4S2tNaTZOUE1kTQ?oc=5",
-      "published": "2026-11-06",
+      "title": "Edenor’s Daniel Marx: Tariffs Are Again Funding Expansion Plans, and Distributed Generation Will Shift the Balance Between Capacity and Energy - Shale24",
+      "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQcktYX0JkUVhpTld6cWhkaGtoNEx4dGFOQ21kNXhuQjVLSHo4M2Ywb21paHo1cXpGWDMzVEQ3dnFYTHhIYW5iVUxoVkFQRmhVREowOVJEb3l5NVhyLXFlSDBsNU1fU0k3T1prNVR5YTZPSk9FWlY3NnZmMTBXWk14NzB6LXNDdE82RFo5ZnFpd2k1VWZzckpVTjQzM1JRd1d3TWFTeExiMl9fZEhsYjdJNmZEc2ZCSjNmOFJxM3R3WmhUdlBtcXBqZ09hZnhxeEZqUXlydHQ0dXcxaDZQLVBlOE5teEluOWRPMEpMQW5NSkl0ZWVqMmVaRWhEMTFuakIzQVRlN1BXQ1Vmd9IBjwJBVV95cUxOcDVFcFUtWF9mc0x4N0RHTGhtZGE4Y2RPYWNPT0E1eWkxMkdxMVpwUFQ2dHBIZXpYV3AwYXhrYVNleUd2Wmd5a2p0UTA2aWI1QUVoV2s5WXhubWc2TW9XUjhaNjk2QVh0QUxzTjhtR1o5SHp5UU9SdEpJR3NzVUZDVEs2ekQxblJBbHdrU1pXZ05XVUdBX25pSU15WHQ4VXlPeGtlMkQyM0E4SzJlVk8xOXZyM3c0T0JYTlBTWk8yd2hKNHRiRVhkUGEzNmpMUklJaWlXcF94Z1pCTkVFb2toR2RrNnY3VHVxcV80R0VpR0dqUjhDRGQ5Xy00Mk04SzdOQVlHUlc3U1p3eVNiMW1J?oc=5",
+      "published": "2026-11-09",
       "source": "Shale24",
       "topic": "company_news",
       "entities": [
         "CEPU"
-      ]
-    },
-    {
-      "title": "TGS Awards Key Contracts for Its NGL Project, Projects More Than 2 Million Tonnes a Year of LPG by 2030 - Shale24",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxONnV2aWl4UzU2eHJHT1lkRFNnTHdmcEFUcGhfaDRYOEVDWTcwdlk0SGRpSExvbC1OaXVYSWN4UGhIWGpUQ3hDWDdiNU0yQ3Z4ZEg2M1JSdkxMREJScDg5c0dIUG01b2UxQXBiWGpXV2J2b3VfajBZVDlZSHRPdG01OFpjTlpSOUZ3Y3dCb19nQkZKU2FpM1RLWFBsOFRqUldNVGpEZzFTSVowbnh0MmJhUzR4UUJRUTF5ZW14QklTUGZYXzh4ZV9mYXhETXV4SEtFY2lxZGZiaGxlMlBkNXfSAeMBQVVfeXFMUHlyODhGRm5RcjZ3WXZ2VFhsLW5zRDFYdmdKVEJTWm1kQ0ZkZklkaUR0NzZBaWIyOVBEYmlvN1VXTDYtY2NKWUtxWTYwRHlNdWFCUVlLVmJobjg4LVg4Q0FSZ3p4Nm9GV0RZbllIVXhqdFhpTEc4akpaazdUaVJYR1pPcmgzalZORTJCcUxjN0JDTkZyNi1sb00zRXByVnBQLXE0RE9wNzdIaXlvSkdFNjZ2VE1zY0RwNldGWFRJUEJNaWpKcnd1MV9SYjcyV1NQVGFXeGgyUm40eWJtUjZOaWcxSVE?oc=5",
-      "published": "2026-11-06",
-      "source": "Shale24",
-      "topic": "company_news",
-      "entities": [
-        "TGS"
       ]
     },
     {
@@ -427,8 +422,8 @@
   "source_health": [
     {
       "name": "INDEC inflation",
-      "ok": true,
-      "note": ""
+      "ok": false,
+      "note": "The read operation timed out"
     },
     {
       "name": "BCRA reserves",
@@ -467,8 +462,8 @@
     },
     {
       "name": "News: vaca_muerta_oil",
-      "ok": true,
-      "note": "6 items"
+      "ok": false,
+      "note": "HTTP Error 429: Too Many Requests"
     },
     {
       "name": "News: rigi_investment",
