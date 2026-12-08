@@ -1,7 +1,7 @@
 {
   "version": 3,
   "mode": "auto",
-  "generated_at": "2026-12-07T02:32:12.000558Z",
+  "generated_at": "2026-12-08T07:07:06.937003Z",
   "scores": {
     "argentina": {
       "label": "Argentina",
@@ -30,6 +30,16 @@
     }
   },
   "today": [
+    {
+      "title": "Primary fiscal balance",
+      "detail": "Official SPN primary balance: ARS 1,931,156 million.",
+      "signal": "positive"
+    },
+    {
+      "title": "RIGI approved investment",
+      "detail": "Super RIGI: Argentina’s New Investment Incentive - Latinvex",
+      "signal": "positive"
+    },
     {
       "title": "Big Money",
       "detail": "Hamm’s Continental to Buy 50% of Mercuria Argentina Oil Firm - EnergyNow.com",
@@ -153,14 +163,6 @@
       "source": {
         "name": "Ministerio de Economía · Política Fiscal",
         "url": "https://www.argentina.gob.ar/economia/politicafiscal"
-      },
-      "latest_event": {
-        "title": "Milei’s economic policy dealt fresh blow as Argentina enters recession - Argentina Reports",
-        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOYnpVbGhGV2hCeVhHQm11TDR0bHZncnUzZ256TG9CMnZQOGhscWVxVTlDYTViRHhCS3VGQTUzZUNTbUJPTGFuTjUtSEg4M0JVU2FQVDAyamVQSjQ5M01yc0ZLRUFOaU52X012NTN6TnZRRDhFQlhtTEdhZHlHZzV2SUw4WlZQS3FJRlRYcGRPQ2VieXcyd1IxM0JieUpaa1Q3ZDlLTmpVNA?oc=5",
-        "published": "2026-11-26",
-        "source": "Argentina Reports",
-        "topic": "fiscal_balance",
-        "entities": []
       }
     },
     {
@@ -207,10 +209,10 @@
       },
       "project_count": 16,
       "latest_event": {
-        "title": "No primaries, RIGI at stake: Argentine mining eyes the polls - BNamericas",
-        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNbnkzQ0tnejZBU0k3QWxFVW93cldFMFdJQXBFUHJuV3A5Vmxway05SnJqRVpEMm5HcHpFakhydlA4MlYwZnBlVWk4X21NbEo5Tk1IUnFrQ1NPTHdsc3lPRC1RN2lkQVNGdVZiLVQ2LUxKNlp0ZGU3eGZKRTAyY25yTmgwUXdvaTBmYTVQc1Y0US01a0Y5YTlaSTc1cDZFZw?oc=5",
-        "published": "2026-11-30",
-        "source": "BNamericas",
+        "title": "Super RIGI: Argentina’s New Investment Incentive - Latinvex",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5pc19jNTVYZnZ6bE9VcnpyZDBOdTJweUtJQlkycHRCSzFzSVNQV01lbVcxWGY5SkYyd24wM3RaZDZKbjRzTjg4dW9SNmpxdThhdTdzWE9GM0thMWt0VTJDWVZfdEZUMEdTVk5tcWFscWRMZnZFc0VB?oc=5",
+        "published": "2026-07-01",
+        "source": "Latinvex",
         "topic": "rigi_investment",
         "entities": []
       }
@@ -245,7 +247,7 @@
     {
       "title": "Hamm’s Continental to Buy 50% of Mercuria Argentina Oil Firm - EnergyNow.com",
       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQUHZsTmtUc0RFWmtWN25iX1M5MU5yWjRMa2N3QThQdWFQLVZ5dXBpemZFYVFrcFAySnNNZGJ3Nk0wZm5RbHJiQUN3dmNHOHRMUHBmZ045dzFZaTJLcUdrU3lGQmdFUWVFaHVyeWpqZjQwVlhRQzhMRkJEc21iSGNtSVFMS0JoY3BFakdnUWJpSFRkUlU?oc=5",
-      "published": "2026-12-05",
+      "published": "2026-12-07",
       "source": "EnergyNow.com",
       "topic": "big_money",
       "entities": [
@@ -290,36 +292,6 @@
       "topic": "company_news",
       "entities": [
         "TGS"
-      ]
-    },
-    {
-      "title": "Peter Thiel expands investments in Vaca Muertas largest oil exporter - EL PAÍS English",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxObUxIbi1CaWFFcTh2Z2wtb2c4aWdVMVhSeVRIX3pqVDZrOHJ2azBWcE9abVNNRlVOUG1zd3hhMkFLX1I1ZWZMZ2RDWjZyT2gxOE43MkQ1bHljREtFQWxjMDJ4SmtfdFlwM25TT3lpSV83ejZocEhoOUVEMHVXRVU1R0JlXzZJcVBwajlFdkZKX1JUQUlmNDZPNDJtLUpxanJzelZ2aXNqdFQyTFNzbzZWQUVPQ1cyLTIxR01vdkktVEdqLTdIeDJ3ZDRPYjHSAeABQVVfeXFMTXFpSExyWUFRS3Z1Nm5HbUZ6UkZoTG1qZy1HZ2tPTGViU1lTdjVFeFlpQ19hZWs2M3d3UWdWQjAwaWJuTnpqd1M5UC1zTGQyUWRkUkM4a2RNVFpodnZiWnN1Y0NyMkl6R3g4S1duZkx2bDVSVzZMUTl2WjBfS0VNZmlyc0lMMUlyR0VzQVhpWjBJV0ppenh0bmdIQjBHUGhreDU3OExyZXQxbHczNFRjZk56Z21kWVdxaGpuVldYZGJReVE0VTBmUThlUEhIT2hRTS1UcXFnMEJudk5wYmVXbUM?oc=5",
-      "published": "2026-11-19",
-      "source": "EL PAÍS English",
-      "topic": "company_news",
-      "entities": [
-        "VIST"
-      ]
-    },
-    {
-      "title": "Peter Thiel increases stake in Vaca Muerta oil producer Vista Energy - Buenos Aires Times",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNbThkZm9iNnNjQThRN1o2RlQzMFlKQWNxZUlNLVA5Y293YTkxMVRocTJXbnZ5bXdvbkN2ZTZOaWR5Y0doVGUzN0N1SndjV0Vxdjh4b2hfU011a3JVOExGVzM1c3p6bmM3TFhhY2ZSbXExaFQ0Rkg1RFRLUjhmZEY5Zm80SGl5TlBIWW92Nk5kcUJzUGVPUVd1YUo4RnpHQ2FDd0d5YjZnRdIBrAFBVV95cUxQWW9ROExsNDFSdkNRZ1NKOEs3dzBQcldMODFsbE1nWDRuazYzeU5TZEZ4cXNtTEx5MXJxMlFWMGJIYmVySlNrQi0zdnFab29oTGpoRHItSmE0Ml9lOURxeXlORmhKVnhGQzlwVnI4Tll0c3VoMHNhUE5nd2VXTFZVSzRZbUJ4UTdXelFsaVNhUHRRN3QyUW1SY1IzTXloX092VFBFdC1FODZ5cXJO?oc=5",
-      "published": "2026-11-18",
-      "source": "Buenos Aires Times",
-      "topic": "company_news",
-      "entities": [
-        "VIST"
-      ]
-    },
-    {
-      "title": "Thiel Doubles Down on Vaca Muerta as Trump Calls Venezuela an \"Acquisition\" - Crude Oil Prices Today | OilPrice.com",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQWGJCaVVNR3RXUWVWaUw1NmplYWR2ZmwzRlg3a1VZNFpONnFTRzc4aHJtdjZTZEdJU2xBam5aVDFHQUVQWk1PY2Q4SUVXY1JMS1BKczhtelg5cW5nVXdWMXhYSjZnb1QyM05ybFpOZkxEdTFESzlTN0V4YjhyM0syZlpjbFZJaUd3VVJ2LWEzN2tNWjBEVFpKdUZRNURqLVBVM0lyc3E5MDR0TWpuUWZzc0VMS3piRXRzTjZtZW16WXYxaDRQdXVsd9IBzgFBVV95cUxOdi1KLUg0YTdVUEhKM2VyazhRU2dJd0VqY2FfNTJzbS1aVzJjbksySHJTVzR4Z2Y0eElFWl9taUNITHdHN2UzNEJUZXdwZVpmeDNvTmxjNVYzVTdwbllVUlNoNF9kc1BHZ0twY1hCcFM1YnVNUHdUUHV6a0FzSWJ3S3VFMFpfd29HUHRnLUpjRHpURjloTVpMR2NrNFpPdlNyTkxueUtGaFZyY0xGRFVxLVdiZGpCQnpzN3RyM1ZHZ1N6OVZoTmtWQ1NucXd0Zw?oc=5",
-      "published": "2026-11-18",
-      "source": "Crude Oil Prices Today | OilPrice.com",
-      "topic": "company_news",
-      "entities": [
-        "VIST"
       ]
     },
     {
@@ -423,7 +395,7 @@
     {
       "name": "INDEC inflation",
       "ok": false,
-      "note": "The read operation timed out"
+      "note": "HTTP Error 521: <none>"
     },
     {
       "name": "BCRA reserves",
@@ -457,13 +429,13 @@
     },
     {
       "name": "News: fiscal_balance",
-      "ok": true,
-      "note": "6 items"
+      "ok": false,
+      "note": "HTTP Error 429: Too Many Requests"
     },
     {
       "name": "News: vaca_muerta_oil",
-      "ok": false,
-      "note": "HTTP Error 429: Too Many Requests"
+      "ok": true,
+      "note": "6 items"
     },
     {
       "name": "News: rigi_investment",
@@ -482,8 +454,8 @@
     },
     {
       "name": "Stock news: VIST",
-      "ok": true,
-      "note": "3 items"
+      "ok": false,
+      "note": "HTTP Error 429: Too Many Requests"
     },
     {
       "name": "Stock news: PAM",
