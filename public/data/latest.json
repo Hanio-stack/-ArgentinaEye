@@ -1,7 +1,7 @@
 {
   "version": 3,
   "mode": "auto",
-  "generated_at": "2026-12-08T07:07:06.937003Z",
+  "generated_at": "2026-12-09T05:41:57.297741Z",
   "scores": {
     "argentina": {
       "label": "Argentina",
@@ -32,12 +32,12 @@
   "today": [
     {
       "title": "Primary fiscal balance",
-      "detail": "Official SPN primary balance: ARS 1,931,156 million.",
+      "detail": "Milei’s economic policy dealt fresh blow as Argentina enters recession - Argentina Reports",
       "signal": "positive"
     },
     {
-      "title": "RIGI approved investment",
-      "detail": "Super RIGI: Argentina’s New Investment Incentive - Latinvex",
+      "title": "Vaca Muerta oil",
+      "detail": "Argentina's Oil Production Soars as Vaca Muerta Breaks New Records - Crude Oil Prices Today | OilPrice.com",
       "signal": "positive"
     },
     {
@@ -163,6 +163,14 @@
       "source": {
         "name": "Ministerio de Economía · Política Fiscal",
         "url": "https://www.argentina.gob.ar/economia/politicafiscal"
+      },
+      "latest_event": {
+        "title": "Milei’s economic policy dealt fresh blow as Argentina enters recession - Argentina Reports",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOYnpVbGhGV2hCeVhHQm11TDR0bHZncnUzZ256TG9CMnZQOGhscWVxVTlDYTViRHhCS3VGQTUzZUNTbUJPTGFuTjUtSEg4M0JVU2FQVDAyamVQSjQ5M01yc0ZLRUFOaU52X012NTN6TnZRRDhFQlhtTEdhZHlHZzV2SUw4WlZQS3FJRlRYcGRPQ2VieXcyd1IxM0JieUpaa1Q3ZDlLTmpVNA?oc=5",
+        "published": "2026-11-26",
+        "source": "Argentina Reports",
+        "topic": "fiscal_balance",
+        "entities": []
       }
     },
     {
@@ -183,10 +191,10 @@
         "url": "https://www.argentina.gob.ar/noticias/la-produccion-de-petroleo-registro-otro-mes-de-crecimiento-en-julio"
       },
       "latest_event": {
-        "title": "GeoPark receives approval to develop Vaca Muerta blocks - Oil & Gas Journal",
-        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOcVh3RXlnQUJhZXc5bE9nWDNTTjFSbzZ2V1puUEF4OUdTOHg0NXZEemxnRWo2U0xxa1lqRFlvX2NQN3A1dl9MejZGVjVPRF8wYUpMU3FKbWxfamQyckp6WG11NGF3c0lhcFhab2FtUTlHcHFPa2Y0V00wUXZlenhWRWp6OHJubjlub2FFZHd1alF0dmNRcksxOFZzNktOUGJCNVQ4aTlvcEtIQlI0OXlQOHFJTQ?oc=5",
-        "published": "2026-12-01",
-        "source": "Oil & Gas Journal",
+        "title": "Argentina's Oil Production Soars as Vaca Muerta Breaks New Records - Crude Oil Prices Today | OilPrice.com",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNT0docWpQVUw2ajU2MTJ5eXhKVnJwcU94SGJUOWJHWGQycGxwZVVZOW5Rc1MzWUYycUh3Yk82UkpTdTM3SE80ZzZjUlo1RlUzTGxmWVZNZlBDMnFJU1pRdU5KQmp6Y2V1Wm41eXpoNXF6UWY1V3o1cFB1OGJMNUNtVkNiclYtOXc5UXR5d3VQZl8xSTNtV2RIWU0xRy1Yb2JFN1JEUTJ4NXFYMk1CRkNudmlfRdIBuAFBVV95cUxOV19oeGNJQUVTSEpna1ZfeGp0NGhrTG1ldW9uSlFfZmZwS1pzNVJ2SlFvNnV1dTRpVVlLNldiU1VicVpGSFJUalp3aVg0cFdRVzhzMl9DbTNneVhkX191RGRCbklod0pVMFdZcEpxMHpDNUZlRXk3aEY4US1GdmdQN3plRWlzYjVhNUU3MWJmVkw0M2gtc1NlV3FyRVJ4OFBUQV9ybkx0R0I2VmNONFZtNkRUbW9HQmN4?oc=5",
+        "published": "2026-07-26",
+        "source": "Crude Oil Prices Today | OilPrice.com",
         "topic": "vaca_muerta_oil",
         "entities": []
       }
@@ -245,6 +253,16 @@
   ],
   "news": [
     {
+      "title": "Vista Energy studies Argentina methanol projects to tap Vaca Muerta gas - marketscreener.com",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNQU5MLXIwRHJfbGlJT3FwbFJqeGhDWG9VeVl4OERNNWx3TURCVU14el8wOEdoazBwMHNFX0k5VTAzTmtkTFBBRnBXa3FHc3UzUzBEd3l5YTZPU2puaVl5cGRHSm13TFRpRzItTjkxUTduQWNsR1NQaGNxRUNLdWJka1E1eFNKUUYybDFFd3htdXRhLTNmVjR5RFVKU2t0ZjhOdGFHTmhmSThxbXlfWHlMLTlJdmtYcWpXbEI4S25iejhJZw?oc=5",
+      "published": "2026-12-08",
+      "source": "marketscreener.com",
+      "topic": "company_news",
+      "entities": [
+        "VIST"
+      ]
+    },
+    {
       "title": "Hamm’s Continental to Buy 50% of Mercuria Argentina Oil Firm - EnergyNow.com",
       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQUHZsTmtUc0RFWmtWN25iX1M5MU5yWjRMa2N3QThQdWFQLVZ5dXBpemZFYVFrcFAySnNNZGJ3Nk0wZm5RbHJiQUN3dmNHOHRMUHBmZ045dzFZaTJLcUdrU3lGQmdFUWVFaHVyeWpqZjQwVlhRQzhMRkJEc21iSGNtSVFMS0JoY3BFakdnUWJpSFRkUlU?oc=5",
       "published": "2026-12-07",
@@ -255,10 +273,10 @@
       ]
     },
     {
-      "title": "Argentina’s Pampa Energia Nears Deal for $2.7 Billion Fertilizer Plant - Bloomberg",
+      "title": "Argentina’s Pampa Energia Nears Deal for $2.7 Billion Fertilizer Plant - Bloomberg.com",
       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNcV85UUJPY0lMLTg2Q1lhcEIxZHlKRFRQOTVvSU1yTjZGVWJ0MGVTODYxZFE5Slk4bDBKb3FJOUJ3Vmk4RmtHeW5NQWpCTURyN1NvU1o2UmoxcUhsSUItU0g2ZVpIcko5TVAwY3ZTWXVXUWtCcFE5X2ZoR3NzY0x6bWRNeVlWSW00TlZwelV0X2xhQkY1b0F2MnR2dnFxVmItR3h6MkozMnZua1duYmJQRDJSbzNsb1FFeWVOMQ?oc=5",
       "published": "2026-12-04",
-      "source": "Bloomberg",
+      "source": "Bloomberg.com",
       "topic": "company_news",
       "entities": [
         "PAM"
@@ -292,6 +310,26 @@
       "topic": "company_news",
       "entities": [
         "TGS"
+      ]
+    },
+    {
+      "title": "Peter Thiel expands investments in Vaca Muertas largest oil exporter - EL PAÍS English",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxObUxIbi1CaWFFcTh2Z2wtb2c4aWdVMVhSeVRIX3pqVDZrOHJ2azBWcE9abVNNRlVOUG1zd3hhMkFLX1I1ZWZMZ2RDWjZyT2gxOE43MkQ1bHljREtFQWxjMDJ4SmtfdFlwM25TT3lpSV83ejZocEhoOUVEMHVXRVU1R0JlXzZJcVBwajlFdkZKX1JUQUlmNDZPNDJtLUpxanJzelZ2aXNqdFQyTFNzbzZWQUVPQ1cyLTIxR01vdkktVEdqLTdIeDJ3ZDRPYjHSAeABQVVfeXFMTXFpSExyWUFRS3Z1Nm5HbUZ6UkZoTG1qZy1HZ2tPTGViU1lTdjVFeFlpQ19hZWs2M3d3UWdWQjAwaWJuTnpqd1M5UC1zTGQyUWRkUkM4a2RNVFpodnZiWnN1Y0NyMkl6R3g4S1duZkx2bDVSVzZMUTl2WjBfS0VNZmlyc0lMMUlyR0VzQVhpWjBJV0ppenh0bmdIQjBHUGhreDU3OExyZXQxbHczNFRjZk56Z21kWVdxaGpuVldYZGJReVE0VTBmUThlUEhIT2hRTS1UcXFnMEJudk5wYmVXbUM?oc=5",
+      "published": "2026-11-19",
+      "source": "EL PAÍS English",
+      "topic": "company_news",
+      "entities": [
+        "VIST"
+      ]
+    },
+    {
+      "title": "Peter Thiel increases stake in Vaca Muerta oil producer Vista Energy - Buenos Aires Times",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNbThkZm9iNnNjQThRN1o2RlQzMFlKQWNxZUlNLVA5Y293YTkxMVRocTJXbnZ5bXdvbkN2ZTZOaWR5Y0doVGUzN0N1SndjV0Vxdjh4b2hfU011a3JVOExGVzM1c3p6bmM3TFhhY2ZSbXExaFQ0Rkg1RFRLUjhmZEY5Zm80SGl5TlBIWW92Nk5kcUJzUGVPUVd1YUo4RnpHQ2FDd0d5YjZnRdIBrAFBVV95cUxQWW9ROExsNDFSdkNRZ1NKOEs3dzBQcldMODFsbE1nWDRuazYzeU5TZEZ4cXNtTEx5MXJxMlFWMGJIYmVySlNrQi0zdnFab29oTGpoRHItSmE0Ml9lOURxeXlORmhKVnhGQzlwVnI4Tll0c3VoMHNhUE5nd2VXTFZVSzRZbUJ4UTdXelFsaVNhUHRRN3QyUW1SY1IzTXloX092VFBFdC1FODZ5cXJO?oc=5",
+      "published": "2026-11-18",
+      "source": "Buenos Aires Times",
+      "topic": "company_news",
+      "entities": [
+        "VIST"
       ]
     },
     {
@@ -429,8 +467,8 @@
     },
     {
       "name": "News: fiscal_balance",
-      "ok": false,
-      "note": "HTTP Error 429: Too Many Requests"
+      "ok": true,
+      "note": "6 items"
     },
     {
       "name": "News: vaca_muerta_oil",
@@ -454,8 +492,8 @@
     },
     {
       "name": "Stock news: VIST",
-      "ok": false,
-      "note": "HTTP Error 429: Too Many Requests"
+      "ok": true,
+      "note": "3 items"
     },
     {
       "name": "Stock news: PAM",
