@@ -1,7 +1,7 @@
 {
   "version": 3,
   "mode": "auto",
-  "generated_at": "2026-12-09T05:41:57.297741Z",
+  "generated_at": "2026-12-10T09:33:19.466737Z",
   "scores": {
     "argentina": {
       "label": "Argentina",
@@ -31,14 +31,9 @@
   },
   "today": [
     {
-      "title": "Primary fiscal balance",
-      "detail": "Milei’s economic policy dealt fresh blow as Argentina enters recession - Argentina Reports",
-      "signal": "positive"
-    },
-    {
-      "title": "Vaca Muerta oil",
-      "detail": "Argentina's Oil Production Soars as Vaca Muerta Breaks New Records - Crude Oil Prices Today | OilPrice.com",
-      "signal": "positive"
+      "title": "BCRA reserves",
+      "detail": "Official BCRA international reserves.",
+      "signal": "negative"
     },
     {
       "title": "Big Money",
@@ -102,11 +97,11 @@
       "id": "international_reserves",
       "theme": "MACRO · 15%",
       "label": "BCRA reserves",
-      "value": 48.8,
+      "value": 49.17,
       "unit": "USD bn",
-      "period": "2026-12-02",
-      "previous": 50.04,
-      "change": -2.47,
+      "period": "2026-12-03",
+      "previous": 50.24,
+      "change": -2.14,
       "change_unit": "% ~30d",
       "thesis_signal": "negative",
       "status": "fresh",
@@ -116,7 +111,6 @@
         "url": "https://api.bcra.gob.ar/estadisticas/v4.0/Monetarias/1"
       },
       "series": [
-        50.24,
         50.15,
         50.2,
         50.23,
@@ -145,7 +139,8 @@
         48.71,
         47.43,
         49.37,
-        48.8
+        48.8,
+        49.17
       ]
     },
     {
@@ -253,10 +248,20 @@
   ],
   "news": [
     {
-      "title": "Vista Energy studies Argentina methanol projects to tap Vaca Muerta gas - marketscreener.com",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNQU5MLXIwRHJfbGlJT3FwbFJqeGhDWG9VeVl4OERNNWx3TURCVU14el8wOEdoazBwMHNFX0k5VTAzTmtkTFBBRnBXa3FHc3UzUzBEd3l5YTZPU2puaVl5cGRHSm13TFRpRzItTjkxUTduQWNsR1NQaGNxRUNLdWJka1E1eFNKUUYybDFFd3htdXRhLTNmVjR5RFVKU2t0ZjhOdGFHTmhmSThxbXlfWHlMLTlJdmtYcWpXbEI4S25iejhJZw?oc=5",
+      "title": "Transportadora de Gas: 3 Key Takeaways for Long-Term Investors - Nasdaq",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQTUJETlZrR0pFNlFudjMxdFlRRmtGSWRZbkZ5MXpDTHI4OEZ2UFdHZ050aEpyZklUZmRQT3lsMkFhN19VQ01fNnFoc0NHUmQ3WXAzWmNQLVN1WlZnaUxlZEROQ0ZCQUJIZm4tUGpSRE9fTkhWWUZqVFNkU2ZUbHdncXFHcXFwdlZ3Rk94RjBmdUp5MlU?oc=5",
+      "published": "2026-12-09",
+      "source": "Nasdaq",
+      "topic": "company_news",
+      "entities": [
+        "TGS"
+      ]
+    },
+    {
+      "title": "Vista Energy studies Argentina methanol projects to tap Vaca Muerta gas - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPSVkzbWhzZzN0WHlBYmJzbkJBREZob2FIaUhRdlAweFNic0JRdFd6ZnVTS3NMR0lDZlFRUjVLRUFjLW0xY2w5cWpRc2VKX2E3dzliYjMzWTkzZU1zcGdQNUJZWm9rTnN6eFlKdDBSN3IxR2x3bll3TEdha2lYWUZxcjVKQ3drWnV6YWtQZWVJMUxGZHZZYmxlWjB3OUNuY2QxeWhSeVpHQU50RGoxMjZlR1ZvRl9seFVMeDVzX3liU0tzSnJoMTlXTllFSGJzbWNPZW9fYl9PUXQ?oc=5",
       "published": "2026-12-08",
-      "source": "marketscreener.com",
+      "source": "TradingView",
       "topic": "company_news",
       "entities": [
         "VIST"
@@ -273,10 +278,10 @@
       ]
     },
     {
-      "title": "Argentina’s Pampa Energia Nears Deal for $2.7 Billion Fertilizer Plant - Bloomberg.com",
+      "title": "Argentina’s Pampa Energia Nears Deal for $2.7 Billion Fertilizer Plant - Bloomberg",
       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNcV85UUJPY0lMLTg2Q1lhcEIxZHlKRFRQOTVvSU1yTjZGVWJ0MGVTODYxZFE5Slk4bDBKb3FJOUJ3Vmk4RmtHeW5NQWpCTURyN1NvU1o2UmoxcUhsSUItU0g2ZVpIcko5TVAwY3ZTWXVXUWtCcFE5X2ZoR3NzY0x6bWRNeVlWSW00TlZwelV0X2xhQkY1b0F2MnR2dnFxVmItR3h6MkozMnZua1duYmJQRDJSbzNsb1FFeWVOMQ?oc=5",
       "published": "2026-12-04",
-      "source": "Bloomberg.com",
+      "source": "Bloomberg",
       "topic": "company_news",
       "entities": [
         "PAM"
@@ -300,6 +305,16 @@
       "topic": "company_news",
       "entities": [
         "PAM"
+      ]
+    },
+    {
+      "title": "Argentina's Energy Secretariat Sets SerCA Rules to Tender Firm Capacity at Least Every Six Months Under 15-Year Contracts - Shale24",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQWFVhYWNLN3cyaW95d3lLWVZfV2dleFlOR1oxSjBVcXZTWWZCb1g1Ml9Wc24wRXc1U1o2ZHMyeFhOUWx0dFRGd0pxNTRJZXFtZnJ4ZktsS3RjeGQ4UTlZTlBRQm0yUkJKa21WN1lJZjJKdktDc1Z3YXFVZGszV1ZBc1lBOF9rcUZnc2ZUSEVxaUxSX3VWYmRQdWtmTUx3QVpTaWFaNUdVampaNWlxTW9fZGhuTGpxUXR0eVhBVHh4VWhJT0xGVVVvR2tEZXlXYmJreTVONERLLUFmWm9aai1sQ3pHN2czcjBLbkVGZjdZSmnSAfYBQVVfeXFMUHBIN3BRWEktUEtzdkRkckNqWlN2eGVSMTRkRTZ6TFk5cXYxdHRUM3d1MWxuckFqeXdTZlVScUY3OWVmQVY1aDdSTHo4M3YwWFZFbTM4QmhneDM0cF9BRHk3SE5xMUttUi1fT3NIX2hLV1FxVXl3cW9JSHh3cS11WHF2eW9BYmxRbUJvendXRm1GX1hxeW5TdjBnSDlmOW83WXZKQ3gtLTdjbHc0cmpraFdnTjNfajl5d0o1b1Vac2ZiclhDYjdReXRZcU1SRFBqdHpTMWhfbk85VENvYW1hbFlyblhDMkhFa24wcDV0M2dmeGw1UU9B?oc=5",
+      "published": "2026-12-03",
+      "source": "Shale24",
+      "topic": "company_news",
+      "entities": [
+        "CEPU"
       ]
     },
     {
@@ -333,16 +348,6 @@
       ]
     },
     {
-      "title": "Argentina’s Energy Boom to Extend Surge of Bond Sales Into 2027 - Bloomberg.com",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNbVBxU2E1el83THE3eDd0bzQzVnd1cFJIZTAtbWFTdThQZDVuYzNDNGx1ZlhkX2xMTVBWVlU1T3FDNGF0eFdCQ0VqNFBnbTAtUTRoRWdpNHA2azA5STk3MDJjWFEzVDhnd0lCYWJ1ZDliWnRJbTdnXy1HaTlSZ3BoeDRKQlVVZ1dYTWxoNnZUSVBjdWhRTGx5bHZjTnZQNHVsVkR0Uk5GMHBZR3VkcWRVc0x3V3E?oc=5",
-      "published": "2026-11-17",
-      "source": "Bloomberg.com",
-      "topic": "company_news",
-      "entities": [
-        "TGS"
-      ]
-    },
-    {
       "title": "Central Puerto: 3 Key Takeaways for Long-Term Investors - Yahoo Finance",
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPbmR0Y1Y1V1Y5cDZIZ0kwSHZfVHZZVUV3YmhoeUZfamRWNHB0WlRGX2V5WTZIbUlUVFRmZm5nX1dqMjN1Wmc2WFFjS0dGZXUyYjZBaXhWeUhzWFNhWUVDbFYxeHdCYnU5bm9VLTZZWW4zdDlUUVZ6QjlfY0JVU1JpbHhPelZzclVXVXlzX1p1OU9mbXJQYURYUzdPOA?oc=5",
       "published": "2026-11-13",
@@ -367,16 +372,6 @@
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOOGVTTzlDdHVGUGhVRWpDMmRsZnJ5Mzk4bXRrN0FEYjNFNXl3ejhjd1ZsbHZTUTZDb2ExdUp4dUFiZU9YRzZSbUhwT1p3R2ROMXZHSGhfVmh0aGxJU0hhV0ZWTW1sUHdTQ1NEOGMyaUpBMUlGczNkZllReEhZNWN1M3VtMXJBX0lyelpEU0JadGZoQzg3SUZuOUs0ZTd4YmkwbkwwdnRKZENoRnRqbFA5ZEprdVI?oc=5",
       "published": "2026-11-12",
       "source": "TradingView",
-      "topic": "company_news",
-      "entities": [
-        "CEPU"
-      ]
-    },
-    {
-      "title": "Edenor’s Daniel Marx: Tariffs Are Again Funding Expansion Plans, and Distributed Generation Will Shift the Balance Between Capacity and Energy - Shale24",
-      "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQcktYX0JkUVhpTld6cWhkaGtoNEx4dGFOQ21kNXhuQjVLSHo4M2Ywb21paHo1cXpGWDMzVEQ3dnFYTHhIYW5iVUxoVkFQRmhVREowOVJEb3l5NVhyLXFlSDBsNU1fU0k3T1prNVR5YTZPSk9FWlY3NnZmMTBXWk14NzB6LXNDdE82RFo5ZnFpd2k1VWZzckpVTjQzM1JRd1d3TWFTeExiMl9fZEhsYjdJNmZEc2ZCSjNmOFJxM3R3WmhUdlBtcXBqZ09hZnhxeEZqUXlydHQ0dXcxaDZQLVBlOE5teEluOWRPMEpMQW5NSkl0ZWVqMmVaRWhEMTFuakIzQVRlN1BXQ1Vmd9IBjwJBVV95cUxOcDVFcFUtWF9mc0x4N0RHTGhtZGE4Y2RPYWNPT0E1eWkxMkdxMVpwUFQ2dHBIZXpYV3AwYXhrYVNleUd2Wmd5a2p0UTA2aWI1QUVoV2s5WXhubWc2TW9XUjhaNjk2QVh0QUxzTjhtR1o5SHp5UU9SdEpJR3NzVUZDVEs2ekQxblJBbHdrU1pXZ05XVUdBX25pSU15WHQ4VXlPeGtlMkQyM0E4SzJlVk8xOXZyM3c0T0JYTlBTWk8yd2hKNHRiRVhkUGEzNmpMUklJaWlXcF94Z1pCTkVFb2toR2RrNnY3VHVxcV80R0VpR0dqUjhDRGQ5Xy00Mk04SzdOQVlHUlc3U1p3eVNiMW1J?oc=5",
-      "published": "2026-11-09",
-      "source": "Shale24",
       "topic": "company_news",
       "entities": [
         "CEPU"
@@ -433,7 +428,7 @@
     {
       "name": "INDEC inflation",
       "ok": false,
-      "note": "HTTP Error 521: <none>"
+      "note": "The read operation timed out"
     },
     {
       "name": "BCRA reserves",
