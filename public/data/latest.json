@@ -1,7 +1,7 @@
 {
   "version": 3,
   "mode": "auto",
-  "generated_at": "2026-12-10T09:33:19.466737Z",
+  "generated_at": "2026-12-11T10:54:29.692819Z",
   "scores": {
     "argentina": {
       "label": "Argentina",
@@ -34,6 +34,11 @@
       "title": "BCRA reserves",
       "detail": "Official BCRA international reserves.",
       "signal": "negative"
+    },
+    {
+      "title": "Primary fiscal balance",
+      "detail": "Three years on, Milei's economic model under scrutiny - Buenos Aires Times",
+      "signal": "positive"
     },
     {
       "title": "Big Money",
@@ -97,11 +102,11 @@
       "id": "international_reserves",
       "theme": "MACRO · 15%",
       "label": "BCRA reserves",
-      "value": 49.17,
+      "value": 49.26,
       "unit": "USD bn",
-      "period": "2026-12-03",
-      "previous": 50.24,
-      "change": -2.14,
+      "period": "2026-12-04",
+      "previous": 50.15,
+      "change": -1.78,
       "change_unit": "% ~30d",
       "thesis_signal": "negative",
       "status": "fresh",
@@ -111,7 +116,6 @@
         "url": "https://api.bcra.gob.ar/estadisticas/v4.0/Monetarias/1"
       },
       "series": [
-        50.15,
         50.2,
         50.23,
         50.17,
@@ -140,7 +144,8 @@
         47.43,
         49.37,
         48.8,
-        49.17
+        49.17,
+        49.26
       ]
     },
     {
@@ -160,10 +165,10 @@
         "url": "https://www.argentina.gob.ar/economia/politicafiscal"
       },
       "latest_event": {
-        "title": "Milei’s economic policy dealt fresh blow as Argentina enters recession - Argentina Reports",
-        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOYnpVbGhGV2hCeVhHQm11TDR0bHZncnUzZ256TG9CMnZQOGhscWVxVTlDYTViRHhCS3VGQTUzZUNTbUJPTGFuTjUtSEg4M0JVU2FQVDAyamVQSjQ5M01yc0ZLRUFOaU52X012NTN6TnZRRDhFQlhtTEdhZHlHZzV2SUw4WlZQS3FJRlRYcGRPQ2VieXcyd1IxM0JieUpaa1Q3ZDlLTmpVNA?oc=5",
-        "published": "2026-11-26",
-        "source": "Argentina Reports",
+        "title": "Three years on, Milei's economic model under scrutiny - Buenos Aires Times",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQSHFRaVI1T296cVc3cjlQWExtaHQ1ZENHd3k5RVNCeTczRWNkaWhfZ0hXcjdSLXFNRXotOF9rbUUwTjFRWExYM0thYm5XT2JRSG9QRXVPYnMxMUdmYV9xa0ZEbGlJel9JZklvWTJTd21XOWJHOUE0OWI1Z0pFMmtFdGZQNVpvaC1ibzVvb3Y2YkNRY292LTlNUmFEYm1jd9IBowFBVV95cUxNOG95eGM1XzRvV2k1NmU4MHU2MkxHTmRfb2pXbTZOa0ktQW1rc2UwNllINlRQdUJsTlRDLXB3b0h3WmRYZFVBQkhCeWM0YkZDNlZfQ1VVT1A0elpNYTF6MDRpUWhvT1dHU0pOdXRBQ0tSWTZLbVZ3SFBMc2ticW5Rb1RfaDlwRGhmNzJpZm9Jb3VmSDBpWVZWS3p0WjdIUE9WTE5B?oc=5",
+        "published": "2026-12-10",
+        "source": "Buenos Aires Times",
         "topic": "fiscal_balance",
         "entities": []
       }
@@ -248,6 +253,16 @@
   ],
   "news": [
     {
+      "title": "Hamm’s Continental to Buy 50% of Mercuria Argentina Oil Firm - EnergyNow.com",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQUHZsTmtUc0RFWmtWN25iX1M5MU5yWjRMa2N3QThQdWFQLVZ5dXBpemZFYVFrcFAySnNNZGJ3Nk0wZm5RbHJiQUN3dmNHOHRMUHBmZ045dzFZaTJLcUdrU3lGQmdFUWVFaHVyeWpqZjQwVlhRQzhMRkJEc21iSGNtSVFMS0JoY3BFakdnUWJpSFRkUlU?oc=5",
+      "published": "2026-12-10",
+      "source": "EnergyNow.com",
+      "topic": "big_money",
+      "entities": [
+        "Mercuria"
+      ]
+    },
+    {
       "title": "Transportadora de Gas: 3 Key Takeaways for Long-Term Investors - Nasdaq",
       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQTUJETlZrR0pFNlFudjMxdFlRRmtGSWRZbkZ5MXpDTHI4OEZ2UFdHZ050aEpyZklUZmRQT3lsMkFhN19VQ01fNnFoc0NHUmQ3WXAzWmNQLVN1WlZnaUxlZEROQ0ZCQUJIZm4tUGpSRE9fTkhWWUZqVFNkU2ZUbHdncXFHcXFwdlZ3Rk94RjBmdUp5MlU?oc=5",
       "published": "2026-12-09",
@@ -268,20 +283,10 @@
       ]
     },
     {
-      "title": "Hamm’s Continental to Buy 50% of Mercuria Argentina Oil Firm - EnergyNow.com",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQUHZsTmtUc0RFWmtWN25iX1M5MU5yWjRMa2N3QThQdWFQLVZ5dXBpemZFYVFrcFAySnNNZGJ3Nk0wZm5RbHJiQUN3dmNHOHRMUHBmZ045dzFZaTJLcUdrU3lGQmdFUWVFaHVyeWpqZjQwVlhRQzhMRkJEc21iSGNtSVFMS0JoY3BFakdnUWJpSFRkUlU?oc=5",
-      "published": "2026-12-07",
-      "source": "EnergyNow.com",
-      "topic": "big_money",
-      "entities": [
-        "Mercuria"
-      ]
-    },
-    {
-      "title": "Argentina’s Pampa Energia Nears Deal for $2.7 Billion Fertilizer Plant - Bloomberg",
+      "title": "Argentina’s Pampa Energia Nears Deal for $2.7 Billion Fertilizer Plant - Bloomberg.com",
       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNcV85UUJPY0lMLTg2Q1lhcEIxZHlKRFRQOTVvSU1yTjZGVWJ0MGVTODYxZFE5Slk4bDBKb3FJOUJ3Vmk4RmtHeW5NQWpCTURyN1NvU1o2UmoxcUhsSUItU0g2ZVpIcko5TVAwY3ZTWXVXUWtCcFE5X2ZoR3NzY0x6bWRNeVlWSW00TlZwelV0X2xhQkY1b0F2MnR2dnFxVmItR3h6MkozMnZua1duYmJQRDJSbzNsb1FFeWVOMQ?oc=5",
       "published": "2026-12-04",
-      "source": "Bloomberg",
+      "source": "Bloomberg.com",
       "topic": "company_news",
       "entities": [
         "PAM"
@@ -295,26 +300,6 @@
       "topic": "company_news",
       "entities": [
         "PAM"
-      ]
-    },
-    {
-      "title": "Pampa Energia nears deal for $2.7B Argentina fertilizer plant - Bloomberg (PAM:NYSE) - Seeking Alpha",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxONmJrUUJqak1ZNlVXRldzY0xfNnRYV2xySjRaaDlHQ2V4Zll6aUU2cEdILWx0RnhhSm1oci1MTml2aGZCRjAwdExkVGhrNDMybWh4ZmxoV1l1Y09PRXhPdjdid19aN3JIWEhjcFZkUDhiSFVmZ25ISnZTZ3RGVkVEMC1ESXVUWGlRNWpjMGVmYXRnRmV4b0MyLURyUElOaENMUTItblpXY0RvQ3dN?oc=5",
-      "published": "2026-12-03",
-      "source": "Seeking Alpha",
-      "topic": "company_news",
-      "entities": [
-        "PAM"
-      ]
-    },
-    {
-      "title": "Argentina's Energy Secretariat Sets SerCA Rules to Tender Firm Capacity at Least Every Six Months Under 15-Year Contracts - Shale24",
-      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQWFVhYWNLN3cyaW95d3lLWVZfV2dleFlOR1oxSjBVcXZTWWZCb1g1Ml9Wc24wRXc1U1o2ZHMyeFhOUWx0dFRGd0pxNTRJZXFtZnJ4ZktsS3RjeGQ4UTlZTlBRQm0yUkJKa21WN1lJZjJKdktDc1Z3YXFVZGszV1ZBc1lBOF9rcUZnc2ZUSEVxaUxSX3VWYmRQdWtmTUx3QVpTaWFaNUdVampaNWlxTW9fZGhuTGpxUXR0eVhBVHh4VWhJT0xGVVVvR2tEZXlXYmJreTVONERLLUFmWm9aai1sQ3pHN2czcjBLbkVGZjdZSmnSAfYBQVVfeXFMUHBIN3BRWEktUEtzdkRkckNqWlN2eGVSMTRkRTZ6TFk5cXYxdHRUM3d1MWxuckFqeXdTZlVScUY3OWVmQVY1aDdSTHo4M3YwWFZFbTM4QmhneDM0cF9BRHk3SE5xMUttUi1fT3NIX2hLV1FxVXl3cW9JSHh3cS11WHF2eW9BYmxRbUJvendXRm1GX1hxeW5TdjBnSDlmOW83WXZKQ3gtLTdjbHc0cmpraFdnTjNfajl5d0o1b1Vac2ZiclhDYjdReXRZcU1SRFBqdHpTMWhfbk85VENvYW1hbFlyblhDMkhFa24wcDV0M2dmeGw1UU9B?oc=5",
-      "published": "2026-12-03",
-      "source": "Shale24",
-      "topic": "company_news",
-      "entities": [
-        "CEPU"
       ]
     },
     {
@@ -348,6 +333,26 @@
       ]
     },
     {
+      "title": "Argentine generator Pampa Energía sets up AI data center unit - BNamericas",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNQU4wMS1FOXh3N2ZMdWpCenZnXzI0eW9YbWRKWkhPa0ZTdnhlclNYZXRHR3o3THdxQXdwQy1Ta2t6VnVoeUMyM2ZtN00zN3ZxVDFxbmNVOE0yaXNoaGNnZTU1OThGaG1ZOFBtQ3c2Zlp5YnhkS0ZBcVZVWHhaMmNteUt2dklTTldLbDY5eUtUcl9qWERGQkVrRm1xci0?oc=5",
+      "published": "2026-11-18",
+      "source": "BNamericas",
+      "topic": "company_news",
+      "entities": [
+        "PAM"
+      ]
+    },
+    {
+      "title": "Argentina’s Energy Boom to Extend Surge of Bond Sales Into 2027 - Bloomberg",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNbVBxU2E1el83THE3eDd0bzQzVnd1cFJIZTAtbWFTdThQZDVuYzNDNGx1ZlhkX2xMTVBWVlU1T3FDNGF0eFdCQ0VqNFBnbTAtUTRoRWdpNHA2azA5STk3MDJjWFEzVDhnd0lCYWJ1ZDliWnRJbTdnXy1HaTlSZ3BoeDRKQlVVZ1dYTWxoNnZUSVBjdWhRTGx5bHZjTnZQNHVsVkR0Uk5GMHBZR3VkcWRVc0x3V3E?oc=5",
+      "published": "2026-11-17",
+      "source": "Bloomberg",
+      "topic": "company_news",
+      "entities": [
+        "TGS"
+      ]
+    },
+    {
       "title": "Central Puerto: 3 Key Takeaways for Long-Term Investors - Yahoo Finance",
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPbmR0Y1Y1V1Y5cDZIZ0kwSHZfVHZZVUV3YmhoeUZfamRWNHB0WlRGX2V5WTZIbUlUVFRmZm5nX1dqMjN1Wmc2WFFjS0dGZXUyYjZBaXhWeUhzWFNhWUVDbFYxeHdCYnU5bm9VLTZZWW4zdDlUUVZ6QjlfY0JVU1JpbHhPelZzclVXVXlzX1p1OU9mbXJQYURYUzdPOA?oc=5",
       "published": "2026-11-13",
@@ -358,20 +363,20 @@
       ]
     },
     {
-      "title": "TGS US$3.2bn liquids project expands Argentina's midstream RIGI portfolio - BNamericas",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPQTY2M1pQa0sxVlloTmhoOGVWMnY4N2NzSGhNUXlUQXhUdjJaNmlHOF9OelRGaGI5VXhtTHBSeHpxU3VpdFUtdHVhUnlKUVVyQUUtV3BLRzhhZHB2VFMtV2tYdFFteVJxRDZQa2N1ajNXbm9ub2VHa2U4M0Z3dUpzU3huUFl6SmpHcmFfelBJTTJFWXFvRkVZLUkweXN1d0hpcDUzbkJmLUpGMFF6V2c?oc=5",
-      "published": "2026-11-13",
-      "source": "BNamericas",
-      "topic": "company_news",
-      "entities": [
-        "TGS"
-      ]
-    },
-    {
       "title": "What Central Puerto (CEPU) Said on Its Q3 Earnings Call - TradingView",
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOOGVTTzlDdHVGUGhVRWpDMmRsZnJ5Mzk4bXRrN0FEYjNFNXl3ejhjd1ZsbHZTUTZDb2ExdUp4dUFiZU9YRzZSbUhwT1p3R2ROMXZHSGhfVmh0aGxJU0hhV0ZWTW1sUHdTQ1NEOGMyaUpBMUlGczNkZllReEhZNWN1M3VtMXJBX0lyelpEU0JadGZoQzg3SUZuOUs0ZTd4YmkwbkwwdnRKZENoRnRqbFA5ZEprdVI?oc=5",
       "published": "2026-11-12",
       "source": "TradingView",
+      "topic": "company_news",
+      "entities": [
+        "CEPU"
+      ]
+    },
+    {
+      "title": "What Central Puerto (CEPU) Said on Its Q3 Earnings Call - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPTnpEOWJmdHBIbGhtUXI4VEtlRVV6Y2tqSnJXTWktbU9reldqQ0ZVNEVtb3lyVEVSQzBPTjZJUFdmZERoVlNwZ3VuaFRpU0NFNHpoTjQydkFKM3NKZWI1WUNEclpXaThXQWJjMVV4VmFyUjNDWVFabUQyc1gtdGo1NEc2OWdUYjNObkhhdA?oc=5",
+      "published": "2026-11-12",
+      "source": "Yahoo Finance",
       "topic": "company_news",
       "entities": [
         "CEPU"
@@ -427,8 +432,8 @@
   "source_health": [
     {
       "name": "INDEC inflation",
-      "ok": false,
-      "note": "The read operation timed out"
+      "ok": true,
+      "note": ""
     },
     {
       "name": "BCRA reserves",
