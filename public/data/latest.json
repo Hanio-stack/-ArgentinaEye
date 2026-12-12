@@ -1,7 +1,7 @@
 {
   "version": 3,
   "mode": "auto",
-  "generated_at": "2026-12-11T10:54:29.692819Z",
+  "generated_at": "2026-12-12T11:02:26.952470Z",
   "scores": {
     "argentina": {
       "label": "Argentina",
@@ -36,9 +36,19 @@
       "signal": "negative"
     },
     {
-      "title": "Primary fiscal balance",
-      "detail": "Three years on, Milei's economic model under scrutiny - Buenos Aires Times",
+      "title": "Vaca Muerta oil",
+      "detail": "Inside the Vaca Muerta oil boom: the companies, owners and billions at stake - Buenos Aires Times",
       "signal": "positive"
+    },
+    {
+      "title": "RIGI approved investment",
+      "detail": "16 approved RIGI projects; official committed investment total.",
+      "signal": "positive"
+    },
+    {
+      "title": "Power demand / reform",
+      "detail": "CAMMESA monthly system report published for 2026-10; live MW endpoint unavailable this run.",
+      "signal": "neutral"
     },
     {
       "title": "Big Money",
@@ -102,11 +112,11 @@
       "id": "international_reserves",
       "theme": "MACRO · 15%",
       "label": "BCRA reserves",
-      "value": 49.26,
+      "value": 49.32,
       "unit": "USD bn",
-      "period": "2026-12-04",
-      "previous": 50.15,
-      "change": -1.78,
+      "period": "2026-12-09",
+      "previous": 50.2,
+      "change": -1.75,
       "change_unit": "% ~30d",
       "thesis_signal": "negative",
       "status": "fresh",
@@ -116,7 +126,6 @@
         "url": "https://api.bcra.gob.ar/estadisticas/v4.0/Monetarias/1"
       },
       "series": [
-        50.2,
         50.23,
         50.17,
         50.21,
@@ -145,7 +154,8 @@
         49.37,
         48.8,
         49.17,
-        49.26
+        49.26,
+        49.32
       ]
     },
     {
@@ -191,10 +201,10 @@
         "url": "https://www.argentina.gob.ar/noticias/la-produccion-de-petroleo-registro-otro-mes-de-crecimiento-en-julio"
       },
       "latest_event": {
-        "title": "Argentina's Oil Production Soars as Vaca Muerta Breaks New Records - Crude Oil Prices Today | OilPrice.com",
-        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNT0docWpQVUw2ajU2MTJ5eXhKVnJwcU94SGJUOWJHWGQycGxwZVVZOW5Rc1MzWUYycUh3Yk82UkpTdTM3SE80ZzZjUlo1RlUzTGxmWVZNZlBDMnFJU1pRdU5KQmp6Y2V1Wm41eXpoNXF6UWY1V3o1cFB1OGJMNUNtVkNiclYtOXc5UXR5d3VQZl8xSTNtV2RIWU0xRy1Yb2JFN1JEUTJ4NXFYMk1CRkNudmlfRdIBuAFBVV95cUxOV19oeGNJQUVTSEpna1ZfeGp0NGhrTG1ldW9uSlFfZmZwS1pzNVJ2SlFvNnV1dTRpVVlLNldiU1VicVpGSFJUalp3aVg0cFdRVzhzMl9DbTNneVhkX191RGRCbklod0pVMFdZcEpxMHpDNUZlRXk3aEY4US1GdmdQN3plRWlzYjVhNUU3MWJmVkw0M2gtc1NlV3FyRVJ4OFBUQV9ybkx0R0I2VmNONFZtNkRUbW9HQmN4?oc=5",
-        "published": "2026-07-26",
-        "source": "Crude Oil Prices Today | OilPrice.com",
+        "title": "Inside the Vaca Muerta oil boom: the companies, owners and billions at stake - Buenos Aires Times",
+        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPdjZzRm9mNG95REJySHR6QjhLNkI3ZnRzRjhIcGNET1RiNklhcmVEOThCQzdQQmdLb2tGSlc2MW1ob00wWk9lc3o2dkprNVA5MDBxSXNGVlllRHd2bU5STlNEV3hKamJhd0RjMVlRNHVXUjVOSHQzZDVIUjBZLUNydGZqcVB2SHFmTnNKeWlXb3BvM21BQ3ZjeDlYbDRBN2pUWG0wc1J3STNYT1NRZm5BR3dMd1M0d2pXUDJ6S01DNWlWZ9IBxwFBVV95cUxPVXVyVHl1dFFhdDRyNVRHX183VjRPcVFsYU80RzdRcGNsYnp6TnZOQ3pHNmpnMVpCMHBaU1NiQkhrRENUOXRZOEluTHFKODA1M0V5TGNmSUxmMVVoVFhhTldVLVVBM1ZjclE1eWMtbXNFZlQ1TGNPcDhpeFEtTTc2NEc2emFabGdXWFBfdmNURmFHdzgwamN2XzZZaDI5clZXM2lFU1pGdzU2VE41UmRSaW1IeWZzVXhpOElzME9aYl9abzZkcUFF?oc=5",
+        "published": "2026-12-12",
+        "source": "Buenos Aires Times",
         "topic": "vaca_muerta_oil",
         "entities": []
       }
@@ -215,15 +225,7 @@
         "name": "Ministerio de Economía · RIGI",
         "url": "https://www.argentina.gob.ar/noticias/el-ministerio-de-economia-lanzo-una-web-oficial-con-la-informacion-de-los-proyectos-del"
       },
-      "project_count": 16,
-      "latest_event": {
-        "title": "Super RIGI: Argentina’s New Investment Incentive - Latinvex",
-        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5pc19jNTVYZnZ6bE9VcnpyZDBOdTJweUtJQlkycHRCSzFzSVNQV01lbVcxWGY5SkYyd24wM3RaZDZKbjRzTjg4dW9SNmpxdThhdTdzWE9GM0thMWt0VTJDWVZfdEZUMEdTVk5tcWFscWRMZnZFc0VB?oc=5",
-        "published": "2026-07-01",
-        "source": "Latinvex",
-        "topic": "rigi_investment",
-        "entities": []
-      }
+      "project_count": 16
     },
     {
       "id": "electricity",
@@ -240,14 +242,6 @@
       "source": {
         "name": "CAMMESA monthly report",
         "url": "https://cammesaweb.cammesa.com/informe-sintesis-mensual/"
-      },
-      "latest_event": {
-        "title": "Unlocking Private Investment in Argentina’s Energy Sector - IDB | Inter American Development Bank",
-        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPeFVpQnowb0xUelZYNUtYY2NXbUk2RzVqWk9NY3ZveEJraDN3NVVvWE02R3p4bXlXT0dYTzUtZHhyd1NIa0dsc1VZemNlTVdmUFAtZkxKSFpjNEk3Y0FaR01lWmloa3d2aXNWRF93ejAyZ2liemVuLXU3aDZ3Q2RobTBOcVV2LS1jOG1ROVpNaHFZbGs?oc=5",
-        "published": "2026-12-04",
-        "source": "IDB | Inter American Development Bank",
-        "topic": "electricity",
-        "entities": []
       }
     }
   ],
@@ -263,16 +257,6 @@
       ]
     },
     {
-      "title": "Transportadora de Gas: 3 Key Takeaways for Long-Term Investors - Nasdaq",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQTUJETlZrR0pFNlFudjMxdFlRRmtGSWRZbkZ5MXpDTHI4OEZ2UFdHZ050aEpyZklUZmRQT3lsMkFhN19VQ01fNnFoc0NHUmQ3WXAzWmNQLVN1WlZnaUxlZEROQ0ZCQUJIZm4tUGpSRE9fTkhWWUZqVFNkU2ZUbHdncXFHcXFwdlZ3Rk94RjBmdUp5MlU?oc=5",
-      "published": "2026-12-09",
-      "source": "Nasdaq",
-      "topic": "company_news",
-      "entities": [
-        "TGS"
-      ]
-    },
-    {
       "title": "Vista Energy studies Argentina methanol projects to tap Vaca Muerta gas - TradingView",
       "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPSVkzbWhzZzN0WHlBYmJzbkJBREZob2FIaUhRdlAweFNic0JRdFd6ZnVTS3NMR0lDZlFRUjVLRUFjLW0xY2w5cWpRc2VKX2E3dzliYjMzWTkzZU1zcGdQNUJZWm9rTnN6eFlKdDBSN3IxR2x3bll3TEdha2lYWUZxcjVKQ3drWnV6YWtQZWVJMUxGZHZZYmxlWjB3OUNuY2QxeWhSeVpHQU50RGoxMjZlR1ZvRl9seFVMeDVzX3liU0tzSnJoMTlXTllFSGJzbWNPZW9fYl9PUXQ?oc=5",
       "published": "2026-12-08",
@@ -283,10 +267,10 @@
       ]
     },
     {
-      "title": "Argentina’s Pampa Energia Nears Deal for $2.7 Billion Fertilizer Plant - Bloomberg.com",
+      "title": "Argentina’s Pampa Energia Nears Deal for $2.7 Billion Fertilizer Plant - Bloomberg",
       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNcV85UUJPY0lMLTg2Q1lhcEIxZHlKRFRQOTVvSU1yTjZGVWJ0MGVTODYxZFE5Slk4bDBKb3FJOUJ3Vmk4RmtHeW5NQWpCTURyN1NvU1o2UmoxcUhsSUItU0g2ZVpIcko5TVAwY3ZTWXVXUWtCcFE5X2ZoR3NzY0x6bWRNeVlWSW00TlZwelV0X2xhQkY1b0F2MnR2dnFxVmItR3h6MkozMnZua1duYmJQRDJSbzNsb1FFeWVOMQ?oc=5",
       "published": "2026-12-04",
-      "source": "Bloomberg.com",
+      "source": "Bloomberg",
       "topic": "company_news",
       "entities": [
         "PAM"
@@ -300,16 +284,6 @@
       "topic": "company_news",
       "entities": [
         "PAM"
-      ]
-    },
-    {
-      "title": "3 Argentine Energy Stocks Investors Are Finding As Vaca Muerta Export Plans Gain Pace - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOZ3NpVTNRU0xjaGk2X1hJNnZxYW82UktmV1pfUk5iZktQZExCU0xTTDhsb2lCSlIyOHpHYzV6aXlDOUplQXdpZmpTcFJoVjMzcGNXTjR4NnZGelZzVTRDR3d5NHVBMllDaURyajRkVUkxSFZxSEozTzU3R2RuaTlNSUtlbDZTWDBwUmZXa0pMa2l2c3h6VXJz?oc=5",
-      "published": "2026-11-20",
-      "source": "Yahoo Finance",
-      "topic": "company_news",
-      "entities": [
-        "TGS"
       ]
     },
     {
@@ -340,46 +314,6 @@
       "topic": "company_news",
       "entities": [
         "PAM"
-      ]
-    },
-    {
-      "title": "Argentina’s Energy Boom to Extend Surge of Bond Sales Into 2027 - Bloomberg",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNbVBxU2E1el83THE3eDd0bzQzVnd1cFJIZTAtbWFTdThQZDVuYzNDNGx1ZlhkX2xMTVBWVlU1T3FDNGF0eFdCQ0VqNFBnbTAtUTRoRWdpNHA2azA5STk3MDJjWFEzVDhnd0lCYWJ1ZDliWnRJbTdnXy1HaTlSZ3BoeDRKQlVVZ1dYTWxoNnZUSVBjdWhRTGx5bHZjTnZQNHVsVkR0Uk5GMHBZR3VkcWRVc0x3V3E?oc=5",
-      "published": "2026-11-17",
-      "source": "Bloomberg",
-      "topic": "company_news",
-      "entities": [
-        "TGS"
-      ]
-    },
-    {
-      "title": "Central Puerto: 3 Key Takeaways for Long-Term Investors - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPbmR0Y1Y1V1Y5cDZIZ0kwSHZfVHZZVUV3YmhoeUZfamRWNHB0WlRGX2V5WTZIbUlUVFRmZm5nX1dqMjN1Wmc2WFFjS0dGZXUyYjZBaXhWeUhzWFNhWUVDbFYxeHdCYnU5bm9VLTZZWW4zdDlUUVZ6QjlfY0JVU1JpbHhPelZzclVXVXlzX1p1OU9mbXJQYURYUzdPOA?oc=5",
-      "published": "2026-11-13",
-      "source": "Yahoo Finance",
-      "topic": "company_news",
-      "entities": [
-        "CEPU"
-      ]
-    },
-    {
-      "title": "What Central Puerto (CEPU) Said on Its Q3 Earnings Call - TradingView",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOOGVTTzlDdHVGUGhVRWpDMmRsZnJ5Mzk4bXRrN0FEYjNFNXl3ejhjd1ZsbHZTUTZDb2ExdUp4dUFiZU9YRzZSbUhwT1p3R2ROMXZHSGhfVmh0aGxJU0hhV0ZWTW1sUHdTQ1NEOGMyaUpBMUlGczNkZllReEhZNWN1M3VtMXJBX0lyelpEU0JadGZoQzg3SUZuOUs0ZTd4YmkwbkwwdnRKZENoRnRqbFA5ZEprdVI?oc=5",
-      "published": "2026-11-12",
-      "source": "TradingView",
-      "topic": "company_news",
-      "entities": [
-        "CEPU"
-      ]
-    },
-    {
-      "title": "What Central Puerto (CEPU) Said on Its Q3 Earnings Call - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPTnpEOWJmdHBIbGhtUXI4VEtlRVV6Y2tqSnJXTWktbU9reldqQ0ZVNEVtb3lyVEVSQzBPTjZJUFdmZERoVlNwZ3VuaFRpU0NFNHpoTjQydkFKM3NKZWI1WUNEclpXaThXQWJjMVV4VmFyUjNDWVFabUQyc1gtdGo1NEc2OWdUYjNObkhhdA?oc=5",
-      "published": "2026-11-12",
-      "source": "Yahoo Finance",
-      "topic": "company_news",
-      "entities": [
-        "CEPU"
       ]
     },
     {
@@ -477,13 +411,13 @@
     },
     {
       "name": "News: rigi_investment",
-      "ok": true,
-      "note": "6 items"
+      "ok": false,
+      "note": "HTTP Error 429: Too Many Requests"
     },
     {
       "name": "News: electricity",
-      "ok": true,
-      "note": "6 items"
+      "ok": false,
+      "note": "HTTP Error 429: Too Many Requests"
     },
     {
       "name": "News: big_money",
@@ -502,13 +436,13 @@
     },
     {
       "name": "Stock news: CEPU",
-      "ok": true,
-      "note": "3 items"
+      "ok": false,
+      "note": "HTTP Error 429: Too Many Requests"
     },
     {
       "name": "Stock news: TGS",
-      "ok": true,
-      "note": "3 items"
+      "ok": false,
+      "note": "HTTP Error 429: Too Many Requests"
     }
   ],
   "stock_watch": [
