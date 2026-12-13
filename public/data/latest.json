@@ -1,7 +1,7 @@
 {
   "version": 3,
   "mode": "auto",
-  "generated_at": "2026-12-12T11:02:26.952470Z",
+  "generated_at": "2026-12-13T09:06:10.454558Z",
   "scores": {
     "argentina": {
       "label": "Argentina",
@@ -31,24 +31,9 @@
   },
   "today": [
     {
-      "title": "BCRA reserves",
-      "detail": "Official BCRA international reserves.",
-      "signal": "negative"
-    },
-    {
-      "title": "Vaca Muerta oil",
-      "detail": "Inside the Vaca Muerta oil boom: the companies, owners and billions at stake - Buenos Aires Times",
-      "signal": "positive"
-    },
-    {
       "title": "RIGI approved investment",
-      "detail": "16 approved RIGI projects; official committed investment total.",
+      "detail": "Super RIGI: Argentina’s New Investment Incentive - Latinvex",
       "signal": "positive"
-    },
-    {
-      "title": "Power demand / reform",
-      "detail": "CAMMESA monthly system report published for 2026-10; live MW endpoint unavailable this run.",
-      "signal": "neutral"
     },
     {
       "title": "Big Money",
@@ -225,7 +210,15 @@
         "name": "Ministerio de Economía · RIGI",
         "url": "https://www.argentina.gob.ar/noticias/el-ministerio-de-economia-lanzo-una-web-oficial-con-la-informacion-de-los-proyectos-del"
       },
-      "project_count": 16
+      "project_count": 16,
+      "latest_event": {
+        "title": "Super RIGI: Argentina’s New Investment Incentive - Latinvex",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5pc19jNTVYZnZ6bE9VcnpyZDBOdTJweUtJQlkycHRCSzFzSVNQV01lbVcxWGY5SkYyd24wM3RaZDZKbjRzTjg4dW9SNmpxdThhdTdzWE9GM0thMWt0VTJDWVZfdEZUMEdTVk5tcWFscWRMZnZFc0VB?oc=5",
+        "published": "2026-07-01",
+        "source": "Latinvex",
+        "topic": "rigi_investment",
+        "entities": []
+      }
     },
     {
       "id": "electricity",
@@ -247,13 +240,43 @@
   ],
   "news": [
     {
+      "title": "Central Puerto S.A. (CEPU) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE56bkZwYW5COTh6YzM4anB2dWwyZDdaSENqNE9XX3pHbmlFNXFhQUhnZThUelhRNGZ5eUZmdmk0VUx2a2pTeTRBU0t4ZjFidks0Unc?oc=5",
+      "published": "2026-12-11",
+      "source": "Yahoo! Finance Canada",
+      "topic": "company_news",
+      "entities": [
+        "CEPU"
+      ]
+    },
+    {
       "title": "Hamm’s Continental to Buy 50% of Mercuria Argentina Oil Firm - EnergyNow.com",
       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQUHZsTmtUc0RFWmtWN25iX1M5MU5yWjRMa2N3QThQdWFQLVZ5dXBpemZFYVFrcFAySnNNZGJ3Nk0wZm5RbHJiQUN3dmNHOHRMUHBmZ045dzFZaTJLcUdrU3lGQmdFUWVFaHVyeWpqZjQwVlhRQzhMRkJEc21iSGNtSVFMS0JoY3BFakdnUWJpSFRkUlU?oc=5",
-      "published": "2026-12-10",
+      "published": "2026-12-11",
       "source": "EnergyNow.com",
       "topic": "big_money",
       "entities": [
         "Mercuria"
+      ]
+    },
+    {
+      "title": "Can PAM Sustain Its Power Margin Gains Under Argentina's New Rules? - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQT2VtMWI5OGlVTGtOb01CT1lXOUxMd1g4aXlQX1RscU9XdjE0ZGFpT2VKZXg1R2hPX3BxcDdMcGM3cnlSbXVhOHZMdVFOWTNNMlAxZGFFcVpzUXV2X1NVc0RNdmFXYnF1RHpaaUNmbm1Ld2pUOEhhSDZHenc4ZHlna0VXYTBnbmNfS0pwYW9pM3VGOGdsVlpyWkh1LWFIaHM4dEhnRUFCblNWVnFUTzh1M1NKVGd4aFptbUFZbm41Zw?oc=5",
+      "published": "2026-12-10",
+      "source": "TradingView",
+      "topic": "company_news",
+      "entities": [
+        "CEPU"
+      ]
+    },
+    {
+      "title": "Transportadora de Gas: 3 Key Takeaways for Long-Term Investors - Nasdaq",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQTUJETlZrR0pFNlFudjMxdFlRRmtGSWRZbkZ5MXpDTHI4OEZ2UFdHZ050aEpyZklUZmRQT3lsMkFhN19VQ01fNnFoc0NHUmQ3WXAzWmNQLVN1WlZnaUxlZEROQ0ZCQUJIZm4tUGpSRE9fTkhWWUZqVFNkU2ZUbHdncXFHcXFwdlZ3Rk94RjBmdUp5MlU?oc=5",
+      "published": "2026-12-09",
+      "source": "Nasdaq",
+      "topic": "company_news",
+      "entities": [
+        "TGS"
       ]
     },
     {
@@ -287,6 +310,26 @@
       ]
     },
     {
+      "title": "Argentina's power sector: Things to monitor in 2027 - BNamericas",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNUkVsRDhMVUVQWUdKSzJLU0tFS0VzS25jWDFTRG9sTEZlUlV4WVdFMFczZHFEYVlOMlRfbXRBbUR5OHpZWmNNblZxd2o2Q0hiOERRT09YN1JjTW52bm51clltUjQ5ZElLUlRlVmQ5X1FFaUEyTlczWVNMdWxuNlNHOWhMcGx4ZzdSLTNLTjFPeXJrdw?oc=5",
+      "published": "2026-11-26",
+      "source": "BNamericas",
+      "topic": "company_news",
+      "entities": [
+        "CEPU"
+      ]
+    },
+    {
+      "title": "Stories that caught our eye: November 13 to 20 - Buenos Aires Times",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNY0VEa3Q2N1pxdXdEdE9zSU5YbkpFdlQxMG9ualVQLUZWS0N0eWxYaGNYZTNrdDVMQ0l5eTg2NlZ4SDN6T0lCaVVHSzNONHctdHBYbjQ1cmIzR0pnMFBOdkQyVTJXbDF5UU5hZFlEZXluYkM1ZVV1MWdBLUgxWHlGa2U0eVIyZjMzcTdzRS1rbm1FS2FzQ0djatIBngFBVV95cUxNR2p1X0ZjRjJBVWhoUnVUcVFJdG5KUDdoYW5pRlFsNFgtUDV5SFoxRFlWOV9BajdLaDg3aDlWTW4tcmtRUUJKTGdaSlZ3YUxFUTFDQWlpbEN6YTRYX0pfekZGUUtDUkZ3T0dBN0JLMU1CMlhka05kcVZXMFh5QndrOHVlSlUxMGtidDBSVS00SzJKWWFvQmc3c0t5Zzl3UQ?oc=5",
+      "published": "2026-11-20",
+      "source": "Buenos Aires Times",
+      "topic": "company_news",
+      "entities": [
+        "TGS"
+      ]
+    },
+    {
       "title": "Peter Thiel expands investments in Vaca Muertas largest oil exporter - EL PAÍS English",
       "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxObUxIbi1CaWFFcTh2Z2wtb2c4aWdVMVhSeVRIX3pqVDZrOHJ2azBWcE9abVNNRlVOUG1zd3hhMkFLX1I1ZWZMZ2RDWjZyT2gxOE43MkQ1bHljREtFQWxjMDJ4SmtfdFlwM25TT3lpSV83ejZocEhoOUVEMHVXRVU1R0JlXzZJcVBwajlFdkZKX1JUQUlmNDZPNDJtLUpxanJzelZ2aXNqdFQyTFNzbzZWQUVPQ1cyLTIxR01vdkktVEdqLTdIeDJ3ZDRPYjHSAeABQVVfeXFMTXFpSExyWUFRS3Z1Nm5HbUZ6UkZoTG1qZy1HZ2tPTGViU1lTdjVFeFlpQ19hZWs2M3d3UWdWQjAwaWJuTnpqd1M5UC1zTGQyUWRkUkM4a2RNVFpodnZiWnN1Y0NyMkl6R3g4S1duZkx2bDVSVzZMUTl2WjBfS0VNZmlyc0lMMUlyR0VzQVhpWjBJV0ppenh0bmdIQjBHUGhreDU3OExyZXQxbHczNFRjZk56Z21kWVdxaGpuVldYZGJReVE0VTBmUThlUEhIT2hRTS1UcXFnMEJudk5wYmVXbUM?oc=5",
       "published": "2026-11-19",
@@ -314,6 +357,16 @@
       "topic": "company_news",
       "entities": [
         "PAM"
+      ]
+    },
+    {
+      "title": "Argentina’s Energy Boom to Extend Surge of Bond Sales Into 2027 - Bloomberg",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNbVBxU2E1el83THE3eDd0bzQzVnd1cFJIZTAtbWFTdThQZDVuYzNDNGx1ZlhkX2xMTVBWVlU1T3FDNGF0eFdCQ0VqNFBnbTAtUTRoRWdpNHA2azA5STk3MDJjWFEzVDhnd0lCYWJ1ZDliWnRJbTdnXy1HaTlSZ3BoeDRKQlVVZ1dYTWxoNnZUSVBjdWhRTGx5bHZjTnZQNHVsVkR0Uk5GMHBZR3VkcWRVc0x3V3E?oc=5",
+      "published": "2026-11-17",
+      "source": "Bloomberg",
+      "topic": "company_news",
+      "entities": [
+        "TGS"
       ]
     },
     {
@@ -411,8 +464,8 @@
     },
     {
       "name": "News: rigi_investment",
-      "ok": false,
-      "note": "HTTP Error 429: Too Many Requests"
+      "ok": true,
+      "note": "6 items"
     },
     {
       "name": "News: electricity",
@@ -436,13 +489,13 @@
     },
     {
       "name": "Stock news: CEPU",
-      "ok": false,
-      "note": "HTTP Error 429: Too Many Requests"
+      "ok": true,
+      "note": "3 items"
     },
     {
       "name": "Stock news: TGS",
-      "ok": false,
-      "note": "HTTP Error 429: Too Many Requests"
+      "ok": true,
+      "note": "3 items"
     }
   ],
   "stock_watch": [
