@@ -1,7 +1,7 @@
 {
   "version": 3,
   "mode": "auto",
-  "generated_at": "2026-12-13T09:06:10.454558Z",
+  "generated_at": "2026-12-14T09:30:31.049576Z",
   "scores": {
     "argentina": {
       "label": "Argentina",
@@ -31,9 +31,9 @@
   },
   "today": [
     {
-      "title": "RIGI approved investment",
-      "detail": "Super RIGI: Argentina’s New Investment Incentive - Latinvex",
-      "signal": "positive"
+      "title": "Power demand / reform",
+      "detail": "YPF Luz, Power Generation Company in Argentina, Files for NYSE IPO - TradingView",
+      "signal": "neutral"
     },
     {
       "title": "Big Money",
@@ -235,6 +235,14 @@
       "source": {
         "name": "CAMMESA monthly report",
         "url": "https://cammesaweb.cammesa.com/informe-sintesis-mensual/"
+      },
+      "latest_event": {
+        "title": "YPF Luz, Power Generation Company in Argentina, Files for NYSE IPO - TradingView",
+        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxON25EcDhYOHM4ZkFzenpmSkVLXzF6aTRJQW1Xd2FvNWxBXzlPTFVVMDhoMkhUWmxRM0ZZR0M3SEhmd3JnRXBkc0lsLUNaLVdmaU9URzZoeFpiRVoyeVl0RzFVcUJpS0wtY01jM2hjOEU3MkRNZllMekh0SUVYSDdtODN6VXRuR0dTNlJURTlaU3BfdVZocUxuTXhWWmJ2UjhjMF96UjVQVkE4aV9JYU1xNURBMmlfMjhxS3dDbktLOFhNM1k4?oc=5",
+        "published": "2026-07-13",
+        "source": "TradingView",
+        "topic": "electricity",
+        "entities": []
       }
     }
   ],
@@ -469,8 +477,8 @@
     },
     {
       "name": "News: electricity",
-      "ok": false,
-      "note": "HTTP Error 429: Too Many Requests"
+      "ok": true,
+      "note": "6 items"
     },
     {
       "name": "News: big_money",
