@@ -1,31 +1,31 @@
 {
   "version": 3,
   "mode": "auto",
-  "generated_at": "2026-12-15T15:24:47.897742Z",
+  "generated_at": "2026-12-16T09:30:14.245700Z",
   "scores": {
     "argentina": {
       "label": "Argentina",
-      "score": 66.0,
+      "score": 69.0,
       "confidence": 1.0
     },
     "vist": {
       "label": "VIST",
-      "score": 75.0,
+      "score": 75.8,
       "confidence": 1.0
     },
     "cepu": {
       "label": "CEPU",
-      "score": 62.5,
+      "score": 63.0,
       "confidence": 1.0
     },
     "pam": {
       "label": "PAM",
-      "score": 72.2,
+      "score": 73.0,
       "confidence": 1.0
     },
     "tgs": {
       "label": "TGS",
-      "score": 78.5,
+      "score": 79.0,
       "confidence": 1.0
     }
   },
@@ -33,11 +33,16 @@
     {
       "title": "BCRA reserves",
       "detail": "Official BCRA international reserves.",
-      "signal": "negative"
+      "signal": "neutral"
+    },
+    {
+      "title": "Vaca Muerta oil",
+      "detail": "Vaca Muerta Natural Gas Could Fuel $10B AI Data Center Buildout - Natural Gas Intelligence",
+      "signal": "positive"
     },
     {
       "title": "RIGI approved investment",
-      "detail": "Argentina approves $51bn LNG project under RIGI investment scheme - Offshore Technology",
+      "detail": "Super RIGI: Argentina’s New Investment Incentive - Latinvex",
       "signal": "positive"
     },
     {
@@ -102,13 +107,13 @@
       "id": "international_reserves",
       "theme": "MACRO · 15%",
       "label": "BCRA reserves",
-      "value": 49.6,
+      "value": 49.69,
       "unit": "USD bn",
-      "period": "2026-12-10",
-      "previous": 50.23,
-      "change": -1.25,
+      "period": "2026-12-11",
+      "previous": 50.17,
+      "change": -0.96,
       "change_unit": "% ~30d",
-      "thesis_signal": "negative",
+      "thesis_signal": "neutral",
       "status": "fresh",
       "detail": "Official BCRA international reserves.",
       "source": {
@@ -116,7 +121,6 @@
         "url": "https://api.bcra.gob.ar/estadisticas/v4.0/Monetarias/1"
       },
       "series": [
-        50.17,
         50.21,
         50.48,
         50.58,
@@ -145,7 +149,8 @@
         49.17,
         49.26,
         49.32,
-        49.6
+        49.6,
+        49.69
       ]
     },
     {
@@ -191,10 +196,10 @@
         "url": "https://www.argentina.gob.ar/noticias/la-produccion-de-petroleo-registro-otro-mes-de-crecimiento-en-julio"
       },
       "latest_event": {
-        "title": "Inside the Vaca Muerta oil boom: the companies, owners and billions at stake - Buenos Aires Times",
-        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPdjZzRm9mNG95REJySHR6QjhLNkI3ZnRzRjhIcGNET1RiNklhcmVEOThCQzdQQmdLb2tGSlc2MW1ob00wWk9lc3o2dkprNVA5MDBxSXNGVlllRHd2bU5STlNEV3hKamJhd0RjMVlRNHVXUjVOSHQzZDVIUjBZLUNydGZqcVB2SHFmTnNKeWlXb3BvM21BQ3ZjeDlYbDRBN2pUWG0wc1J3STNYT1NRZm5BR3dMd1M0d2pXUDJ6S01DNWlWZ9IBxwFBVV95cUxPVXVyVHl1dFFhdDRyNVRHX183VjRPcVFsYU80RzdRcGNsYnp6TnZOQ3pHNmpnMVpCMHBaU1NiQkhrRENUOXRZOEluTHFKODA1M0V5TGNmSUxmMVVoVFhhTldVLVVBM1ZjclE1eWMtbXNFZlQ1TGNPcDhpeFEtTTc2NEc2emFabGdXWFBfdmNURmFHdzgwamN2XzZZaDI5clZXM2lFU1pGdzU2VE41UmRSaW1IeWZzVXhpOElzME9aYl9abzZkcUFF?oc=5",
-        "published": "2026-12-12",
-        "source": "Buenos Aires Times",
+        "title": "Vaca Muerta Natural Gas Could Fuel $10B AI Data Center Buildout - Natural Gas Intelligence",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPbXpSSTRVZTZjaGlTU2pzRWlVMm4tQndYOGU1OXJNRnN1VUxRcFBZNjFVQXlhdTFxbU9kbDZ1N3lJa2gyUjFEeGpPUnE5bF95R2RRSVpReGpQTXZweXg5eUE2NEItRGNIWjZhZnkzc3RndG9rZTZPbVd0X3M3VWpDVDl1cU01MUczSE91d0YzZ09sT0NCaElGbm82UUY?oc=5",
+        "published": "2026-12-15",
+        "source": "Natural Gas Intelligence",
         "topic": "vaca_muerta_oil",
         "entities": []
       }
@@ -217,10 +222,10 @@
       },
       "project_count": 16,
       "latest_event": {
-        "title": "Argentina approves $51bn LNG project under RIGI investment scheme - Offshore Technology",
-        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPMXVVX0xHOWdKSW9KMHNsNWN3S2otaXBaTXdJb1d6Z1lUZjFHQVFOVk43VTNOYUtHbjI4WkVzdE9LbHpHMnJwaU81SDNBWTFCenl4b2FnWWNxTld0SGpKd0FsWmtnejRYMGlfcm1BZWNJVURkT3hWal9nS1VmRy1FWFZId1V4M1dTNUE?oc=5",
-        "published": "2026-11-23",
-        "source": "Offshore Technology",
+        "title": "Super RIGI: Argentina’s New Investment Incentive - Latinvex",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5pc19jNTVYZnZ6bE9VcnpyZDBOdTJweUtJQlkycHRCSzFzSVNQV01lbVcxWGY5SkYyd24wM3RaZDZKbjRzTjg4dW9SNmpxdThhdTdzWE9GM0thMWt0VTJDWVZfdEZUMEdTVk5tcWFscWRMZnZFc0VB?oc=5",
+        "published": "2026-07-01",
+        "source": "Latinvex",
         "topic": "rigi_investment",
         "entities": []
       }
@@ -253,23 +258,33 @@
   ],
   "news": [
     {
-      "title": "Bahía Blanca secures key concession for $3bn energy export project - Splash247",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPWkZEaW1SWTJ3aVdvQ2x4UFZsSTBRbWtOdXA3NkFLODJfUEtqdU5UN3l6SWRhcm9JalRLekVGUG8ycnY3aDRfejI1QjVQNlJEZTYwcGQ4S2JXSVE4aHpQOUlDRXUwbXhrS0pGa1VuVVpUMXR1RF9qRVFibmx6XzA2czNJMmt4X1NWNmxhT2huNkJYUQ?oc=5",
+      "title": "Trump Backs Milei With Up to $3.5 Billion for Vaca Muerta AI Campus as Argentina Works the G20 - Latin Times",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNTktYdmNKWTZ6Z1NVQldjTXp0em9CTFdjV3dfdU45MTdOOE1Nb1AxWnlpdHFVMGlya1paWEhTYzFLMGh2WThyeEM5XzIzZ2RKWm1MRWpDcGFIQmtjM3BHMTZLUEMwWmRLamVMSE9mWXozVXRkQ1kzSU1iNlo0MFczVDZB?oc=5",
       "published": "2026-12-15",
-      "source": "Splash247",
+      "source": "Latin Times",
+      "topic": "company_news",
+      "entities": [
+        "PAM"
+      ]
+    },
+    {
+      "title": "Neuquén opens bidding for 10 Vaca Muerta dry gas blocks - Oil & Gas Journal",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQZ2lmc1A3WUlRYXBKZGxBZ0FxQ1liaDRCVmJRNS1Ydm9hbEZzVk5Lbk44M1JTMzBQb2kyUG5KbjhTNXROLWRNN2V5aDk2RmZMY3pfZXlWdlFld0RqZ1R1RVVKeEd5bzNVRU1fUnJoQWRTMTl6R2NicFJPME90dGFYT2lmSmRPLS1kYzNBRV9qLW9DNm1WR3J5cFEzZkhsTk8zeVpEZFVpdlJtQQ?oc=5",
+      "published": "2026-12-15",
+      "source": "Oil & Gas Journal",
       "topic": "company_news",
       "entities": [
         "TGS"
       ]
     },
     {
-      "title": "Tech Companies Look to Argentina’s Windswept Patagonia to Build Massive Data Centers - EnergyNow.com",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQR01EeGRueUx0VWdidmo2NFNNRGs5WkQ1LVdxcGo2VGxwdE1CTFBnU3gzR3lhMExfaEJZMUFNN1NFeU1Tc2pwSE9rMndCRkh4em92dDl2aUtiMlZtNmJvbTFjUUdGZzZXM1N2M051aHZHV0xHcHdEYy1hRHduVi13WGVuWWsxMm9OZEptR2dmbTNZMVVBcUlOd2FidjRnUHNscExnYXA0RENwSmxzTElqTHJQRjI?oc=5",
-      "published": "2026-12-14",
-      "source": "EnergyNow.com",
+      "title": "Natural Gas Liquids Get a Terminal in Bahía Blanca - Inspenet",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1mWVVhYnRPU3htaXhxczdEcmZOeHRyNWl3c0dHalNWN2JkSmdQdnlyWGtZM2dROU1fRy1VZ25fdFpaaUJROEpLVVpoQ3pOWmVWQmp2bWdyWjVNVW43ZWs4OFhqY0ZVdGFSbGxmQUpHcVBkM2M?oc=5",
+      "published": "2026-12-15",
+      "source": "Inspenet",
       "topic": "company_news",
       "entities": [
-        "PAM"
+        "TGS"
       ]
     },
     {
@@ -280,6 +295,16 @@
       "topic": "big_money",
       "entities": [
         "Mercuria"
+      ]
+    },
+    {
+      "title": "Argentina seeks buyers for Enarsa power plant stakes - BNamericas",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPRzlRNGtGVjBMM1Z1c1phQWw1Qm12bjZBOWhmRFZfa3JwR2FLbjJrN2N2M015VlNJd0wyQ3RPNXdmSHlxQ2JBbUxoSzBPUjRqR0YtWGhyQXFXUnR5TVZOX0dCLUpiRlJwQnRTSno2Y2twbEh0ekhaX3l1VXlvUVlqMVVBWjJTb296V1BCbE9UYm04eFZPdHc?oc=5",
+      "published": "2026-12-12",
+      "source": "BNamericas",
+      "topic": "company_news",
+      "entities": [
+        "CEPU"
       ]
     },
     {
@@ -333,14 +358,12 @@
       ]
     },
     {
-      "title": "Argentina's power sector: Things to monitor in 2027 - BNamericas",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNUkVsRDhMVUVQWUdKSzJLU0tFS0VzS25jWDFTRG9sTEZlUlV4WVdFMFczZHFEYVlOMlRfbXRBbUR5OHpZWmNNblZxd2o2Q0hiOERRT09YN1JjTW52bm51clltUjQ5ZElLUlRlVmQ5X1FFaUEyTlczWVNMdWxuNlNHOWhMcGx4ZzdSLTNLTjFPeXJrdw?oc=5",
-      "published": "2026-11-26",
-      "source": "BNamericas",
-      "topic": "company_news",
-      "entities": [
-        "CEPU"
-      ]
+      "title": "Government approves US$50-billion Argentina LNG export project - Buenos Aires Times",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZEMyR3JIT2JZNTFDQW5wNnJrZ3hDd21UbHJ6UFJNVFFQYTlWZXlSLWxNaGRSWHdERjVheE1VODNmOXQ4SE5MRGlVMXlWZjZyc2JaVVJJbHV6VTlkd1NiTXZ1TUJOZ3lqMDhWUDVlWjdIcE1DNTQ3U1VVbmhnaEVydVlXcXJ2Tnh6Wll4UC15WUJDUGNHcmtLYjNxdk9VamhQMkV4TFdhXzBnWUJBOF9ObXR5a9IBuAFBVV95cUxPTGo3Vm9kc09XeWFGQlVhTUtZRTFnaThxX0pjc2lqUGNxWFExQzlzcXEyV3Nwb0o0THFPbTNvaENsZGNzTUdNVnViVmhjc1FqbnBBM1RqZFBMeVE4d0w5Y2hldXU3YktTMHVtV1VQYU9DTkF0MjZZVHZhRGF6SUFtVVJRUWMyZHFleHItOWZMd1Q5RHRoTWhOODUwMmtPSlhkN3ctdTJMeHNGQ1FQMG9ITnRjTzBObGVF?oc=5",
+      "published": "2026-11-21",
+      "source": "Buenos Aires Times",
+      "topic": "big_money",
+      "entities": []
     },
     {
       "title": "Peter Thiel expands investments in Vaca Muertas largest oil exporter - EL PAÍS English",
@@ -373,22 +396,23 @@
       ]
     },
     {
-      "title": "Argentina’s Energy Boom to Extend Surge of Bond Sales Into 2027 - Bloomberg",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNbVBxU2E1el83THE3eDd0bzQzVnd1cFJIZTAtbWFTdThQZDVuYzNDNGx1ZlhkX2xMTVBWVlU1T3FDNGF0eFdCQ0VqNFBnbTAtUTRoRWdpNHA2azA5STk3MDJjWFEzVDhnd0lCYWJ1ZDliWnRJbTdnXy1HaTlSZ3BoeDRKQlVVZ1dYTWxoNnZUSVBjdWhRTGx5bHZjTnZQNHVsVkR0Uk5GMHBZR3VkcWRVc0x3V3E?oc=5",
-      "published": "2026-11-17",
-      "source": "Bloomberg",
-      "topic": "company_news",
-      "entities": [
-        "TGS"
-      ]
-    },
-    {
       "title": "U.S. Billionaires Are Piling Into Argentina’s Vaca Muerta Shale - Yahoo Finance",
       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPUDZreFF5Nm5GNjNSV1puQ3VwY3pNWFlLNEQ1NFdZQlpTTVB4elVlY3k0ei1LZ1FSVnN6RTRGcEYwb2xKSHNzdFZGVjBFbzltbjlyUWdNeFFRZWt1NmMtT1p6ODZWMHQzVE9VR3RTZnAzMUYyeHYzTU5pYi10UjB1RkUxaTM1YjFFU1cwbjJNb1UwR3JWR0NVYw?oc=5",
       "published": "2026-08-21",
       "source": "Yahoo Finance",
       "topic": "big_money",
       "entities": []
+    },
+    {
+      "title": "Continental Resources, Mercuria envision equal partnership JV to boost Vaca Muerta oil production - Oil & Gas Journal",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNZklST29qRmx1ekpyYUV3UFRtSHFKbWlZS2ZqbUljY1JpUkNzLURRS25MS0tTNV9rbDJmOVFPN0c4N1dmUWNOV0hUTU5qSVl5dmE0U2dhR2NDRTg4YW5yYVRWekZlLWxtbF9pXzB0RzFqdl8tMWdQYW52WFpNTjZwX2lDOGtyd1kxY2c0STZWc2NGbWxydndycjlFaDdSd1pzbzdkTnI3RjNneTF1ejI4R2lnTE9YUVB4eUJUYm1zYzM0M0dQSkp0QnBJNzJPUlJ6OExVNmE0ZUlTS052ZS1tMg?oc=5",
+      "published": "2026-08-20",
+      "source": "Oil & Gas Journal",
+      "topic": "vaca_muerta_oil",
+      "entities": [
+        "Hamm",
+        "Mercuria"
+      ]
     },
     {
       "title": "Harold Hamm launches multibillion-dollar plan to drill Argentine shale - Financial Times",
@@ -444,8 +468,8 @@
     },
     {
       "name": "RIGI",
-      "ok": false,
-      "note": "The read operation timed out"
+      "ok": true,
+      "note": ""
     },
     {
       "name": "CAMMESA demand",
