@@ -1,7 +1,7 @@
 {
   "version": 3,
   "mode": "auto",
-  "generated_at": "2026-12-16T09:30:14.245700Z",
+  "generated_at": "2026-12-17T01:46:45.308145Z",
   "scores": {
     "argentina": {
       "label": "Argentina",
@@ -36,14 +36,19 @@
       "signal": "neutral"
     },
     {
-      "title": "Vaca Muerta oil",
-      "detail": "Vaca Muerta Natural Gas Could Fuel $10B AI Data Center Buildout - Natural Gas Intelligence",
+      "title": "Primary fiscal balance",
+      "detail": "Argentina enters technical recession as weak consumption undermines Milei's economic gains - Euronews",
       "signal": "positive"
     },
     {
       "title": "RIGI approved investment",
-      "detail": "Super RIGI: Argentina’s New Investment Incentive - Latinvex",
+      "detail": "Argentina approves $51bn LNG project under RIGI investment scheme - Offshore Technology",
       "signal": "positive"
+    },
+    {
+      "title": "Power demand / reform",
+      "detail": "YPF Luz, Power Generation Company in Argentina, Files for NYSE IPO - TradingView",
+      "signal": "neutral"
     },
     {
       "title": "Big Money",
@@ -107,11 +112,11 @@
       "id": "international_reserves",
       "theme": "MACRO · 15%",
       "label": "BCRA reserves",
-      "value": 49.69,
+      "value": 49.73,
       "unit": "USD bn",
-      "period": "2026-12-11",
-      "previous": 50.17,
-      "change": -0.96,
+      "period": "2026-12-14",
+      "previous": 50.21,
+      "change": -0.94,
       "change_unit": "% ~30d",
       "thesis_signal": "neutral",
       "status": "fresh",
@@ -121,7 +126,6 @@
         "url": "https://api.bcra.gob.ar/estadisticas/v4.0/Monetarias/1"
       },
       "series": [
-        50.21,
         50.48,
         50.58,
         50.6,
@@ -150,7 +154,8 @@
         49.26,
         49.32,
         49.6,
-        49.69
+        49.69,
+        49.73
       ]
     },
     {
@@ -170,10 +175,10 @@
         "url": "https://www.argentina.gob.ar/economia/politicafiscal"
       },
       "latest_event": {
-        "title": "Three years on, Milei's economic model under scrutiny - Buenos Aires Times",
-        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQSHFRaVI1T296cVc3cjlQWExtaHQ1ZENHd3k5RVNCeTczRWNkaWhfZ0hXcjdSLXFNRXotOF9rbUUwTjFRWExYM0thYm5XT2JRSG9QRXVPYnMxMUdmYV9xa0ZEbGlJel9JZklvWTJTd21XOWJHOUE0OWI1Z0pFMmtFdGZQNVpvaC1ibzVvb3Y2YkNRY292LTlNUmFEYm1jd9IBowFBVV95cUxNOG95eGM1XzRvV2k1NmU4MHU2MkxHTmRfb2pXbTZOa0ktQW1rc2UwNllINlRQdUJsTlRDLXB3b0h3WmRYZFVBQkhCeWM0YkZDNlZfQ1VVT1A0elpNYTF6MDRpUWhvT1dHU0pOdXRBQ0tSWTZLbVZ3SFBMc2ticW5Rb1RfaDlwRGhmNzJpZm9Jb3VmSDBpWVZWS3p0WjdIUE9WTE5B?oc=5",
-        "published": "2026-12-10",
-        "source": "Buenos Aires Times",
+        "title": "Argentina enters technical recession as weak consumption undermines Milei's economic gains - Euronews",
+        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPSWM5cmJfZGRTUGg5VnVvOWlEdXNSVk9UT0FsLXM4YUVFeXZGMWZialRSR1NFUXVtaFk0T1gzOUZfWWl0QmI1YTRhYWpNUkJxcU92ZkhiN3h4VUVmNmFTdDBTNUZqYUdfOG9wVS1rRWNCd3pyZ1BSTjBJM0pmYWYtS1pJNm5CcWFuZ0JxSkozMnFYeUhNd0N0OW9HTWR0RHhBOVlFTTZ6c2tEbDNYb2VTd092MkZNQlVaWHRDNVU4ZTZseVk?oc=5",
+        "published": "2026-11-26",
+        "source": "Euronews",
         "topic": "fiscal_balance",
         "entities": []
       }
@@ -222,10 +227,10 @@
       },
       "project_count": 16,
       "latest_event": {
-        "title": "Super RIGI: Argentina’s New Investment Incentive - Latinvex",
-        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5pc19jNTVYZnZ6bE9VcnpyZDBOdTJweUtJQlkycHRCSzFzSVNQV01lbVcxWGY5SkYyd24wM3RaZDZKbjRzTjg4dW9SNmpxdThhdTdzWE9GM0thMWt0VTJDWVZfdEZUMEdTVk5tcWFscWRMZnZFc0VB?oc=5",
-        "published": "2026-07-01",
-        "source": "Latinvex",
+        "title": "Argentina approves $51bn LNG project under RIGI investment scheme - Offshore Technology",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPMXVVX0xHOWdKSW9KMHNsNWN3S2otaXBaTXdJb1d6Z1lUZjFHQVFOVk43VTNOYUtHbjI4WkVzdE9LbHpHMnJwaU81SDNBWTFCenl4b2FnWWNxTld0SGpKd0FsWmtnejRYMGlfcm1BZWNJVURkT3hWal9nS1VmRy1FWFZId1V4M1dTNUE?oc=5",
+        "published": "2026-11-23",
+        "source": "Offshore Technology",
         "topic": "rigi_investment",
         "entities": []
       }
@@ -236,12 +241,12 @@
       "label": "Power demand / reform",
       "value": null,
       "unit": null,
-      "period": "2026-10",
+      "period": "2026-11",
       "previous": null,
       "change": null,
       "thesis_signal": "neutral",
       "status": "fresh",
-      "detail": "CAMMESA monthly system report published for 2026-10; live MW endpoint unavailable this run.",
+      "detail": "CAMMESA monthly system report published for 2026-11; live MW endpoint unavailable this run.",
       "source": {
         "name": "CAMMESA monthly report",
         "url": "https://cammesaweb.cammesa.com/informe-sintesis-mensual/"
@@ -257,6 +262,16 @@
     }
   ],
   "news": [
+    {
+      "title": "Pampa Energia Starts Construction of US$2.7 Billion Fertilizer Plant in Argentina - Industrial Info Resources",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQYTNoMC1LTm5jS1NlZlVLd25kdXMxdVlyM3c5MDlrekZBSnBqYU1jWllWMTlUaUJuZ3NUdlNMMUQzeUN5SW42V0ZKMEN4aWg4TlUzTHdnTjh4Smx4eVJNcmNEZ0lqaVRHczFrMnlHQkdnZHpmVV8xaUF3Znd6OVlpZndXN2RDelA1aC1VUzVKQ0ZnRTRyblpSZjJRc1NEdnYweUhVZ085VExUNDdTbnpfeGhXcGJtb2FCNlNPVWYtS1NiM2g1YmNhaTVhZw?oc=5",
+      "published": "2026-12-16",
+      "source": "Industrial Info Resources",
+      "topic": "company_news",
+      "entities": [
+        "PAM"
+      ]
+    },
     {
       "title": "Trump Backs Milei With Up to $3.5 Billion for Vaca Muerta AI Campus as Argentina Works the G20 - Latin Times",
       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNTktYdmNKWTZ6Z1NVQldjTXp0em9CTFdjV3dfdU45MTdOOE1Nb1AxWnlpdHFVMGlya1paWEhTYzFLMGh2WThyeEM5XzIzZ2RKWm1MRWpDcGFIQmtjM3BHMTZLUEMwWmRLamVMSE9mWXozVXRkQ1kzSU1iNlo0MFczVDZB?oc=5",
@@ -348,22 +363,14 @@
       ]
     },
     {
-      "title": "GEINSA's Nadia Sager: Investment Intent Is There in Argentina's Power Market, and the Key Is a Price Signal That Enables Long-Term Contracts - Shale24",
-      "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPRV9zcTE3amFYOVdZcUtvdHRZeTZxckNpVEN6RXJYMjBUMXFWZkJfbnpwZlY5ZkgzQVVoTFJxRlZfTENhVjlIelM4Y2N1RkcwWTRIQUVlZ3BKMnh3ZU5ZRWh1MEduMmFTLXBrNGNTV2VfSWt0R3l4VUl3aWFGUkVZbXFaUm1QazhkUmlUbzQ4YmZFd2V5ZjJBUWxxMWdkQU9UMWRjMkdjOXZMTExsVGRLOVlabXRVVVZ6VXRRSUs4YkFrVHFGNzhJa0FtcWlGdE9Ddmx4M19kOFl3MTdFNmRZc0RWeE5QRFdXTVpVa21sRlZibWRabVR1TlJ2enA4YlZkX2440gGIAkFVX3lxTE90bkRPdHpOVUxla3IzZHVNZnBqNmd5dlpRbEFMNzZQN01qUHllN2JUOE1nN3BITzhTMzcxRnhZZlNvSlB0SjNDRnhqanNpTTJObWxNaEhST3ktY3h2VDBpYTBWcEhxNnJsdndVUlJSM3JfdmFodkNnY01aNEtGTnhtaHFXQXBmZEZkU0VWUTZJOEpxd1NWdEctSzZqd2ZUTl9CWjBkTlVVTHdOa1BEalhhZlUwZTgzVUQxeDl2SWZURDhXaHNpUDd0YVFWUWxvUVBWYV9sTGh1Ung4YjlBblNicXhqdlcxRjYzdHl2dVBMWkVJLWJnRXdMeFJ0RnBPSnZiSllLSVZ2VQ?oc=5",
-      "published": "2026-11-27",
+      "title": "Argentina's Energy Secretariat Sets SerCA Rules to Tender Firm Capacity at Least Every Six Months Under 15-Year Contracts - Shale24",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQWFVhYWNLN3cyaW95d3lLWVZfV2dleFlOR1oxSjBVcXZTWWZCb1g1Ml9Wc24wRXc1U1o2ZHMyeFhOUWx0dFRGd0pxNTRJZXFtZnJ4ZktsS3RjeGQ4UTlZTlBRQm0yUkJKa21WN1lJZjJKdktDc1Z3YXFVZGszV1ZBc1lBOF9rcUZnc2ZUSEVxaUxSX3VWYmRQdWtmTUx3QVpTaWFaNUdVampaNWlxTW9fZGhuTGpxUXR0eVhBVHh4VWhJT0xGVVVvR2tEZXlXYmJreTVONERLLUFmWm9aai1sQ3pHN2czcjBLbkVGZjdZSmnSAfYBQVVfeXFMUHBIN3BRWEktUEtzdkRkckNqWlN2eGVSMTRkRTZ6TFk5cXYxdHRUM3d1MWxuckFqeXdTZlVScUY3OWVmQVY1aDdSTHo4M3YwWFZFbTM4QmhneDM0cF9BRHk3SE5xMUttUi1fT3NIX2hLV1FxVXl3cW9JSHh3cS11WHF2eW9BYmxRbUJvendXRm1GX1hxeW5TdjBnSDlmOW83WXZKQ3gtLTdjbHc0cmpraFdnTjNfajl5d0o1b1Vac2ZiclhDYjdReXRZcU1SRFBqdHpTMWhfbk85VENvYW1hbFlyblhDMkhFa24wcDV0M2dmeGw1UU9B?oc=5",
+      "published": "2026-12-03",
       "source": "Shale24",
       "topic": "company_news",
       "entities": [
         "CEPU"
       ]
-    },
-    {
-      "title": "Government approves US$50-billion Argentina LNG export project - Buenos Aires Times",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZEMyR3JIT2JZNTFDQW5wNnJrZ3hDd21UbHJ6UFJNVFFQYTlWZXlSLWxNaGRSWHdERjVheE1VODNmOXQ4SE5MRGlVMXlWZjZyc2JaVVJJbHV6VTlkd1NiTXZ1TUJOZ3lqMDhWUDVlWjdIcE1DNTQ3U1VVbmhnaEVydVlXcXJ2Tnh6Wll4UC15WUJDUGNHcmtLYjNxdk9VamhQMkV4TFdhXzBnWUJBOF9ObXR5a9IBuAFBVV95cUxPTGo3Vm9kc09XeWFGQlVhTUtZRTFnaThxX0pjc2lqUGNxWFExQzlzcXEyV3Nwb0o0THFPbTNvaENsZGNzTUdNVnViVmhjc1FqbnBBM1RqZFBMeVE4d0w5Y2hldXU3YktTMHVtV1VQYU9DTkF0MjZZVHZhRGF6SUFtVVJRUWMyZHFleHItOWZMd1Q5RHRoTWhOODUwMmtPSlhkN3ctdTJMeHNGQ1FQMG9ITnRjTzBObGVF?oc=5",
-      "published": "2026-11-21",
-      "source": "Buenos Aires Times",
-      "topic": "big_money",
-      "entities": []
     },
     {
       "title": "Peter Thiel expands investments in Vaca Muertas largest oil exporter - EL PAÍS English",
@@ -386,14 +393,12 @@
       ]
     },
     {
-      "title": "Argentine generator Pampa Energía sets up AI data center unit - BNamericas",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNQU4wMS1FOXh3N2ZMdWpCenZnXzI0eW9YbWRKWkhPa0ZTdnhlclNYZXRHR3o3THdxQXdwQy1Ta2t6VnVoeUMyM2ZtN00zN3ZxVDFxbmNVOE0yaXNoaGNnZTU1OThGaG1ZOFBtQ3c2Zlp5YnhkS0ZBcVZVWHhaMmNteUt2dklTTldLbDY5eUtUcl9qWERGQkVrRm1xci0?oc=5",
-      "published": "2026-11-18",
-      "source": "BNamericas",
-      "topic": "company_news",
-      "entities": [
-        "PAM"
-      ]
+      "title": "Shale Oil Now Makes Up 72% of Argentina's Crude Output, Data Shows - Crude Oil Prices Today | OilPrice.com",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPRWFtb2NsWXYxdTNnNXRZdG1wYzJ4dnV4VnJEZWVnX3BMcVN1bGtTNHVUSHNqRC1Wb0djWEp1MHlTaW1JZVJtMGpRNU9iQzM4c2IzZzRHUFlvWTlyTUgwTmttNExLUGtNZEdCS3IyQXNqMWwwdDRGajktSXhnRF9OZUpFNzJLTkc3UGJBR0ZFU2RCdzRzVnFDNzRLVVlpRDZQeGVMQkVrUGhvdw?oc=5",
+      "published": "2026-09-16",
+      "source": "Crude Oil Prices Today | OilPrice.com",
+      "topic": "big_money",
+      "entities": []
     },
     {
       "title": "U.S. Billionaires Are Piling Into Argentina’s Vaca Muerta Shale - Yahoo Finance",
@@ -402,17 +407,6 @@
       "source": "Yahoo Finance",
       "topic": "big_money",
       "entities": []
-    },
-    {
-      "title": "Continental Resources, Mercuria envision equal partnership JV to boost Vaca Muerta oil production - Oil & Gas Journal",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNZklST29qRmx1ekpyYUV3UFRtSHFKbWlZS2ZqbUljY1JpUkNzLURRS25MS0tTNV9rbDJmOVFPN0c4N1dmUWNOV0hUTU5qSVl5dmE0U2dhR2NDRTg4YW5yYVRWekZlLWxtbF9pXzB0RzFqdl8tMWdQYW52WFpNTjZwX2lDOGtyd1kxY2c0STZWc2NGbWxydndycjlFaDdSd1pzbzdkTnI3RjNneTF1ejI4R2lnTE9YUVB4eUJUYm1zYzM0M0dQSkp0QnBJNzJPUlJ6OExVNmE0ZUlTS052ZS1tMg?oc=5",
-      "published": "2026-08-20",
-      "source": "Oil & Gas Journal",
-      "topic": "vaca_muerta_oil",
-      "entities": [
-        "Hamm",
-        "Mercuria"
-      ]
     },
     {
       "title": "Harold Hamm launches multibillion-dollar plan to drill Argentine shale - Financial Times",
