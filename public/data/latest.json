@@ -1,7 +1,7 @@
 {
   "version": 3,
   "mode": "auto",
-  "generated_at": "2026-12-17T01:46:45.308145Z",
+  "generated_at": "2026-12-18T00:32:32.911901Z",
   "scores": {
     "argentina": {
       "label": "Argentina",
@@ -37,23 +37,18 @@
     },
     {
       "title": "Primary fiscal balance",
-      "detail": "Argentina enters technical recession as weak consumption undermines Milei's economic gains - Euronews",
+      "detail": "Three years on, Milei's economic model under scrutiny - Buenos Aires Times",
       "signal": "positive"
     },
     {
       "title": "RIGI approved investment",
-      "detail": "Argentina approves $51bn LNG project under RIGI investment scheme - Offshore Technology",
+      "detail": "Super RIGI: Argentina’s New Investment Incentive - Latinvex",
       "signal": "positive"
-    },
-    {
-      "title": "Power demand / reform",
-      "detail": "YPF Luz, Power Generation Company in Argentina, Files for NYSE IPO - TradingView",
-      "signal": "neutral"
     },
     {
       "title": "Big Money",
-      "detail": "Hamm’s Continental to Buy 50% of Mercuria Argentina Oil Firm - EnergyNow.com",
-      "signal": "positive"
+      "detail": "Government approves US$50-billion Argentina LNG export project - Buenos Aires Times",
+      "signal": "neutral"
     }
   ],
   "metrics": [
@@ -112,11 +107,11 @@
       "id": "international_reserves",
       "theme": "MACRO · 15%",
       "label": "BCRA reserves",
-      "value": 49.73,
+      "value": 50.13,
       "unit": "USD bn",
-      "period": "2026-12-14",
-      "previous": 50.21,
-      "change": -0.94,
+      "period": "2026-12-15",
+      "previous": 50.48,
+      "change": -0.7,
       "change_unit": "% ~30d",
       "thesis_signal": "neutral",
       "status": "fresh",
@@ -126,7 +121,6 @@
         "url": "https://api.bcra.gob.ar/estadisticas/v4.0/Monetarias/1"
       },
       "series": [
-        50.48,
         50.58,
         50.6,
         50.16,
@@ -155,30 +149,31 @@
         49.32,
         49.6,
         49.69,
-        49.73
+        49.73,
+        50.13
       ]
     },
     {
       "id": "fiscal_balance",
       "theme": "MACRO · 15%",
       "label": "Primary fiscal balance",
-      "value": 1.931,
+      "value": 2.025,
       "unit": "ARS tn",
-      "period": "2026-10",
+      "period": "2026-11",
       "previous": null,
       "change": null,
       "thesis_signal": "positive",
       "status": "fresh",
-      "detail": "Official SPN primary balance: ARS 1,931,156 million.",
+      "detail": "Official SPN primary balance: ARS 2,025,404 million.",
       "source": {
         "name": "Ministerio de Economía · Política Fiscal",
         "url": "https://www.argentina.gob.ar/economia/politicafiscal"
       },
       "latest_event": {
-        "title": "Argentina enters technical recession as weak consumption undermines Milei's economic gains - Euronews",
-        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPSWM5cmJfZGRTUGg5VnVvOWlEdXNSVk9UT0FsLXM4YUVFeXZGMWZialRSR1NFUXVtaFk0T1gzOUZfWWl0QmI1YTRhYWpNUkJxcU92ZkhiN3h4VUVmNmFTdDBTNUZqYUdfOG9wVS1rRWNCd3pyZ1BSTjBJM0pmYWYtS1pJNm5CcWFuZ0JxSkozMnFYeUhNd0N0OW9HTWR0RHhBOVlFTTZ6c2tEbDNYb2VTd092MkZNQlVaWHRDNVU4ZTZseVk?oc=5",
-        "published": "2026-11-26",
-        "source": "Euronews",
+        "title": "Three years on, Milei's economic model under scrutiny - Buenos Aires Times",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQSHFRaVI1T296cVc3cjlQWExtaHQ1ZENHd3k5RVNCeTczRWNkaWhfZ0hXcjdSLXFNRXotOF9rbUUwTjFRWExYM0thYm5XT2JRSG9QRXVPYnMxMUdmYV9xa0ZEbGlJel9JZklvWTJTd21XOWJHOUE0OWI1Z0pFMmtFdGZQNVpvaC1ibzVvb3Y2YkNRY292LTlNUmFEYm1jd9IBowFBVV95cUxNOG95eGM1XzRvV2k1NmU4MHU2MkxHTmRfb2pXbTZOa0ktQW1rc2UwNllINlRQdUJsTlRDLXB3b0h3WmRYZFVBQkhCeWM0YkZDNlZfQ1VVT1A0elpNYTF6MDRpUWhvT1dHU0pOdXRBQ0tSWTZLbVZ3SFBMc2ticW5Rb1RfaDlwRGhmNzJpZm9Jb3VmSDBpWVZWS3p0WjdIUE9WTE5B?oc=5",
+        "published": "2026-12-10",
+        "source": "Buenos Aires Times",
         "topic": "fiscal_balance",
         "entities": []
       }
@@ -227,10 +222,10 @@
       },
       "project_count": 16,
       "latest_event": {
-        "title": "Argentina approves $51bn LNG project under RIGI investment scheme - Offshore Technology",
-        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPMXVVX0xHOWdKSW9KMHNsNWN3S2otaXBaTXdJb1d6Z1lUZjFHQVFOVk43VTNOYUtHbjI4WkVzdE9LbHpHMnJwaU81SDNBWTFCenl4b2FnWWNxTld0SGpKd0FsWmtnejRYMGlfcm1BZWNJVURkT3hWal9nS1VmRy1FWFZId1V4M1dTNUE?oc=5",
-        "published": "2026-11-23",
-        "source": "Offshore Technology",
+        "title": "Super RIGI: Argentina’s New Investment Incentive - Latinvex",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5pc19jNTVYZnZ6bE9VcnpyZDBOdTJweUtJQlkycHRCSzFzSVNQV01lbVcxWGY5SkYyd24wM3RaZDZKbjRzTjg4dW9SNmpxdThhdTdzWE9GM0thMWt0VTJDWVZfdEZUMEdTVk5tcWFscWRMZnZFc0VB?oc=5",
+        "published": "2026-07-01",
+        "source": "Latinvex",
         "topic": "rigi_investment",
         "entities": []
       }
@@ -263,8 +258,8 @@
   ],
   "news": [
     {
-      "title": "Pampa Energia Starts Construction of US$2.7 Billion Fertilizer Plant in Argentina - Industrial Info Resources",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQYTNoMC1LTm5jS1NlZlVLd25kdXMxdVlyM3c5MDlrekZBSnBqYU1jWllWMTlUaUJuZ3NUdlNMMUQzeUN5SW42V0ZKMEN4aWg4TlUzTHdnTjh4Smx4eVJNcmNEZ0lqaVRHczFrMnlHQkdnZHpmVV8xaUF3Znd6OVlpZndXN2RDelA1aC1VUzVKQ0ZnRTRyblpSZjJRc1NEdnYweUhVZ085VExUNDdTbnpfeGhXcGJtb2FCNlNPVWYtS1NiM2g1YmNhaTVhZw?oc=5",
+      "title": "Pampa Energia Starts Construction of US$2.7 Billion Fertilizer Pl... - Industrial Info Resources",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNMVNSYUVRcko2TUoxckNLTkh3QS13VGNPN1gtMTJJWnFXemxVWUNjeElXVjBSaEF3cGxPUjczb0RvVlMyUlRDLUNIdXQtR01jM1ZaRmNDUHh5c2huZThnN1BPVFd1OE1qcWFLYkJna3dSQ0lSQjgwTWZaQ1Z2a3JabXdvUE1EYnVRTjJUWDlYc09qclZwendLZ3RmdVp2c190MHd5SlNWWHdHclM4UUp6NE9lc2hsR1k4ZE1YdnVnWndnMXBwclNnRmtvSDVwU2tXVFRHZmFKNkQ2MGNhRWxyRlFfbjg?oc=5",
       "published": "2026-12-16",
       "source": "Industrial Info Resources",
       "topic": "company_news",
@@ -293,26 +288,6 @@
       ]
     },
     {
-      "title": "Natural Gas Liquids Get a Terminal in Bahía Blanca - Inspenet",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1mWVVhYnRPU3htaXhxczdEcmZOeHRyNWl3c0dHalNWN2JkSmdQdnlyWGtZM2dROU1fRy1VZ25fdFpaaUJROEpLVVpoQ3pOWmVWQmp2bWdyWjVNVW43ZWs4OFhqY0ZVdGFSbGxmQUpHcVBkM2M?oc=5",
-      "published": "2026-12-15",
-      "source": "Inspenet",
-      "topic": "company_news",
-      "entities": [
-        "TGS"
-      ]
-    },
-    {
-      "title": "Hamm’s Continental to Buy 50% of Mercuria Argentina Oil Firm - EnergyNow.com",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQUHZsTmtUc0RFWmtWN25iX1M5MU5yWjRMa2N3QThQdWFQLVZ5dXBpemZFYVFrcFAySnNNZGJ3Nk0wZm5RbHJiQUN3dmNHOHRMUHBmZ045dzFZaTJLcUdrU3lGQmdFUWVFaHVyeWpqZjQwVlhRQzhMRkJEc21iSGNtSVFMS0JoY3BFakdnUWJpSFRkUlU?oc=5",
-      "published": "2026-12-14",
-      "source": "EnergyNow.com",
-      "topic": "big_money",
-      "entities": [
-        "Mercuria"
-      ]
-    },
-    {
       "title": "Argentina seeks buyers for Enarsa power plant stakes - BNamericas",
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPRzlRNGtGVjBMM1Z1c1phQWw1Qm12bjZBOWhmRFZfa3JwR2FLbjJrN2N2M015VlNJd0wyQ3RPNXdmSHlxQ2JBbUxoSzBPUjRqR0YtWGhyQXFXUnR5TVZOX0dCLUpiRlJwQnRTSno2Y2twbEh0ekhaX3l1VXlvUVlqMVVBWjJTb296V1BCbE9UYm04eFZPdHc?oc=5",
       "published": "2026-12-12",
@@ -320,6 +295,16 @@
       "topic": "company_news",
       "entities": [
         "CEPU"
+      ]
+    },
+    {
+      "title": "Argentina’s Battered Stocks Get Second Look From Investors - Bloomberg",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNdlBwdENzSG56S1dqQm1UOGFjTDZwVXFsNUtFRkJwbzg0dmFzZE1jNzd0SFM2Nk92emphbERVb01oOTd0ZS1ac3hPTWM2Y3ozY2dFclgxbFVfVThKLTloQTVJMlNTS1F5aXZCVklaYllmNUcxU3RiLXloRVpCY1Q3SVRadGh1ZFVmS2ZUeTlNeEoxbXJFVDc3VF9yaDltTXoxY05RZE9JR214amIyNnR3Y1RB?oc=5",
+      "published": "2026-12-11",
+      "source": "Bloomberg",
+      "topic": "company_news",
+      "entities": [
+        "TGS"
       ]
     },
     {
@@ -353,24 +338,32 @@
       ]
     },
     {
-      "title": "Pampa Energia nears deal for $2.7B Argentina fertilizer plant - Bloomberg - TradingView",
-      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNbUpJX3VRYUtnRlJKUERVQ3UyNHlfbkplZ3BITXJqVDFSOE5XblJsR1dYWDJKekp0RmN3VG4yRzNhVmZCR3l1VGVocXM1VDBaVXhhSGNXb2dwR0FiRnNxVldhN2FmRXd1TWtJMzVTN0NmdmZpc3Q5eUJhb2E2cGt1bEJqM3JGTjB2MXhtX3Q2OHFmaFkxZ2cxb1hOblRtWXZnNmZ5alFWSFo2V3hsOHRPLTlRd3NOYWstQkFLdmRKRFFvU1lQTC1TNEJ5NnY4ZVRjWkJZZ25IZlpkODYxZ3ptUnFuODBONGs?oc=5",
-      "published": "2026-12-03",
-      "source": "TradingView",
+      "title": "Argentina’s Pampa Energia Nears Deal for $2.7 Billion Fertilizer Plant - Bloomberg",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNcV85UUJPY0lMLTg2Q1lhcEIxZHlKRFRQOTVvSU1yTjZGVWJ0MGVTODYxZFE5Slk4bDBKb3FJOUJ3Vmk4RmtHeW5NQWpCTURyN1NvU1o2UmoxcUhsSUItU0g2ZVpIcko5TVAwY3ZTWXVXUWtCcFE5X2ZoR3NzY0x6bWRNeVlWSW00TlZwelV0X2xhQkY1b0F2MnR2dnFxVmItR3h6MkozMnZua1duYmJQRDJSbzNsb1FFeWVOMQ?oc=5",
+      "published": "2026-12-04",
+      "source": "Bloomberg",
       "topic": "company_news",
       "entities": [
         "PAM"
       ]
     },
     {
-      "title": "Argentina's Energy Secretariat Sets SerCA Rules to Tender Firm Capacity at Least Every Six Months Under 15-Year Contracts - Shale24",
-      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQWFVhYWNLN3cyaW95d3lLWVZfV2dleFlOR1oxSjBVcXZTWWZCb1g1Ml9Wc24wRXc1U1o2ZHMyeFhOUWx0dFRGd0pxNTRJZXFtZnJ4ZktsS3RjeGQ4UTlZTlBRQm0yUkJKa21WN1lJZjJKdktDc1Z3YXFVZGszV1ZBc1lBOF9rcUZnc2ZUSEVxaUxSX3VWYmRQdWtmTUx3QVpTaWFaNUdVampaNWlxTW9fZGhuTGpxUXR0eVhBVHh4VWhJT0xGVVVvR2tEZXlXYmJreTVONERLLUFmWm9aai1sQ3pHN2czcjBLbkVGZjdZSmnSAfYBQVVfeXFMUHBIN3BRWEktUEtzdkRkckNqWlN2eGVSMTRkRTZ6TFk5cXYxdHRUM3d1MWxuckFqeXdTZlVScUY3OWVmQVY1aDdSTHo4M3YwWFZFbTM4QmhneDM0cF9BRHk3SE5xMUttUi1fT3NIX2hLV1FxVXl3cW9JSHh3cS11WHF2eW9BYmxRbUJvendXRm1GX1hxeW5TdjBnSDlmOW83WXZKQ3gtLTdjbHc0cmpraFdnTjNfajl5d0o1b1Vac2ZiclhDYjdReXRZcU1SRFBqdHpTMWhfbk85VENvYW1hbFlyblhDMkhFa24wcDV0M2dmeGw1UU9B?oc=5",
-      "published": "2026-12-03",
+      "title": "GEINSA's Nadia Sager: Investment Intent Is There in Argentina's Power Market, and the Key Is a Price Signal That Enables Long-Term Contracts - Shale24",
+      "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPRV9zcTE3amFYOVdZcUtvdHRZeTZxckNpVEN6RXJYMjBUMXFWZkJfbnpwZlY5ZkgzQVVoTFJxRlZfTENhVjlIelM4Y2N1RkcwWTRIQUVlZ3BKMnh3ZU5ZRWh1MEduMmFTLXBrNGNTV2VfSWt0R3l4VUl3aWFGUkVZbXFaUm1QazhkUmlUbzQ4YmZFd2V5ZjJBUWxxMWdkQU9UMWRjMkdjOXZMTExsVGRLOVlabXRVVVZ6VXRRSUs4YkFrVHFGNzhJa0FtcWlGdE9Ddmx4M19kOFl3MTdFNmRZc0RWeE5QRFdXTVpVa21sRlZibWRabVR1TlJ2enA4YlZkX2440gGIAkFVX3lxTE90bkRPdHpOVUxla3IzZHVNZnBqNmd5dlpRbEFMNzZQN01qUHllN2JUOE1nN3BITzhTMzcxRnhZZlNvSlB0SjNDRnhqanNpTTJObWxNaEhST3ktY3h2VDBpYTBWcEhxNnJsdndVUlJSM3JfdmFodkNnY01aNEtGTnhtaHFXQXBmZEZkU0VWUTZJOEpxd1NWdEctSzZqd2ZUTl9CWjBkTlVVTHdOa1BEalhhZlUwZTgzVUQxeDl2SWZURDhXaHNpUDd0YVFWUWxvUVBWYV9sTGh1Ung4YjlBblNicXhqdlcxRjYzdHl2dVBMWkVJLWJnRXdMeFJ0RnBPSnZiSllLSVZ2VQ?oc=5",
+      "published": "2026-11-27",
       "source": "Shale24",
       "topic": "company_news",
       "entities": [
         "CEPU"
       ]
+    },
+    {
+      "title": "Government approves US$50-billion Argentina LNG export project - Buenos Aires Times",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZEMyR3JIT2JZNTFDQW5wNnJrZ3hDd21UbHJ6UFJNVFFQYTlWZXlSLWxNaGRSWHdERjVheE1VODNmOXQ4SE5MRGlVMXlWZjZyc2JaVVJJbHV6VTlkd1NiTXZ1TUJOZ3lqMDhWUDVlWjdIcE1DNTQ3U1VVbmhnaEVydVlXcXJ2Tnh6Wll4UC15WUJDUGNHcmtLYjNxdk9VamhQMkV4TFdhXzBnWUJBOF9ObXR5a9IBuAFBVV95cUxPTGo3Vm9kc09XeWFGQlVhTUtZRTFnaThxX0pjc2lqUGNxWFExQzlzcXEyV3Nwb0o0THFPbTNvaENsZGNzTUdNVnViVmhjc1FqbnBBM1RqZFBMeVE4d0w5Y2hldXU3YktTMHVtV1VQYU9DTkF0MjZZVHZhRGF6SUFtVVJRUWMyZHFleHItOWZMd1Q5RHRoTWhOODUwMmtPSlhkN3ctdTJMeHNGQ1FQMG9ITnRjTzBObGVF?oc=5",
+      "published": "2026-11-21",
+      "source": "Buenos Aires Times",
+      "topic": "big_money",
+      "entities": []
     },
     {
       "title": "Peter Thiel expands investments in Vaca Muertas largest oil exporter - EL PAÍS English",
@@ -394,7 +387,7 @@
     },
     {
       "title": "Shale Oil Now Makes Up 72% of Argentina's Crude Output, Data Shows - Crude Oil Prices Today | OilPrice.com",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPRWFtb2NsWXYxdTNnNXRZdG1wYzJ4dnV4VnJEZWVnX3BMcVN1bGtTNHVUSHNqRC1Wb0djWEp1MHlTaW1JZVJtMGpRNU9iQzM4c2IzZzRHUFlvWTlyTUgwTmttNExLUGtNZEdCS3IyQXNqMWwwdDRGajktSXhnRF9OZUpFNzJLTkc3UGJBR0ZFU2RCdzRzVnFDNzRLVVlpRDZQeGVMQkVrUGhvdw?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPRWFtb2NsWXYxdTNnNXRZdG1wYzJ4dnV4VnJEZWVnX3BMcVN1bGtTNHVUSHNqRC1Wb0djWEp1MHlTaW1JZVJtMGpRNU9iQzM4c2IzZzRHUFlvWTlyTUgwTmttNExLUGtNZEdCS3IyQXNqMWwwdDRGajktSXhnRF9OZUpFNzJLTkc3UGJBR0ZFU2RCdzRzVnFDNzRLVVlpRDZQeGVMQkVrUGhvd9IBrwFBVV95cUxPeHNkUWx4eWdMREluckh4d0JZRnVJNmxNR1lDY3VLYTE2UEd1T1VaNTd6NUJHMW9qVU1kWlR3ZEJ1bkNhUHZDOE9fem9RZ294ZjRtSzhNeDlvVEh2QkZIOFBRS3dIWkpDbUtaOVZsUmctOEhWUUJOOEtFbUM2VDR1S2UzZGk2SS1sblJTanFxbWFzWnhSRmRkVUtlREg2ZDVLNUc4WHBEenJoRlBFSENN?oc=5",
       "published": "2026-09-16",
       "source": "Crude Oil Prices Today | OilPrice.com",
       "topic": "big_money",
@@ -407,6 +400,16 @@
       "source": "Yahoo Finance",
       "topic": "big_money",
       "entities": []
+    },
+    {
+      "title": "Hamm’s Continental to Buy 50% of Mercuria Argentina Oil Firm - Bloomberg",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQQzdTWHZKWVFiRFNfWjZwb25rTzBjeHAtTTJ6cDQ3cXZvN2NOcXNId2psY0FxVWZKY0YybVlfbjJCbkJlYVhrMlBhV281TG1hZkZtMVduOGVRdGZEdkgzRDNvZDlTVFJTeVVCNm45VThWQWpyeHRMZjRrNVNvb2szLWE4c1VlMklFUlVsMklaWER2X01aMDZKeU90Z2k3ZEVpSG1iZmF3UXJWWXh4V1RSMlpB?oc=5",
+      "published": "2026-08-20",
+      "source": "Bloomberg",
+      "topic": "big_money",
+      "entities": [
+        "Mercuria"
+      ]
     },
     {
       "title": "Harold Hamm launches multibillion-dollar plan to drill Argentine shale - Financial Times",
@@ -423,16 +426,6 @@
       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOQ0NmZGxwc2twN2UxcE1pdUpJMTZqYTV2WEJ1TDAxMjg0NXpna01HbzlTbU5xeFgxaFBEUHcybjBsTkxxS2YyR3pTLWFoR2hKWXYyY2NpRExaN294Z0Q1RW5NTDhZSDB5MVFvaUhlZVQ2Q0J5QzV6UWVPYUZRanl2UXNDWE5lSjA0Z0FOS28xZkEtNFJjcGZLdw?oc=5",
       "published": "2026-08-18",
       "source": "Natural Gas Intelligence",
-      "topic": "big_money",
-      "entities": [
-        "Thiel"
-      ]
-    },
-    {
-      "title": "Billionaire Peter Thiel wanders into Vaca Muerta after buying stake in Argentina operator - Upstream Online",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQT2E1czI4NlhWZVVmWEhXelVBYURTajdUbURuOGt1anhlUE5oLVo1eTQ3OXhlV3ZGYVJsc2tqcFgxUWdDbEFsdEFlM3NTOEVUbEZXcnVMalREMVJrMWRtNVY4enR2enZfTnV3a1VQa21tdGNpWVppcEpQTEJpelo4bG5FclJaLTJadU1qOUUwMzJxdF91QXk4eDMwT0FmZWdkWGhFVm11eUo1V25TcDFVVjVSc0RtNnppV1dFOVB1MFJCZ1R0TnNEMEJ2X2FJNThOTHAxbA?oc=5",
-      "published": "2026-08-17",
-      "source": "Upstream Online",
       "topic": "big_money",
       "entities": [
         "Thiel"
