@@ -1,7 +1,7 @@
 {
   "version": 2,
   "mode": "auto",
-  "generated_at": "2026-12-19T00:29:10.821417Z",
+  "generated_at": "2026-12-19T23:52:00.511637Z",
   "scores": {
     "argentina": {
       "label": "Argentina",
@@ -21,14 +21,9 @@
   },
   "today": [
     {
-      "title": "BCRA reserves",
-      "detail": "Official BCRA international reserves.",
+      "title": "Milei approval / 2027",
+      "detail": "Milei’s approval rating falls to 35%, says poll - Buenos Aires Times",
       "signal": "neutral"
-    },
-    {
-      "title": "RIGI approved investment",
-      "detail": "Argentina's Senate approves amended Super RIGI incentive regime for investments over US$1bn - BNamericas",
-      "signal": "positive"
     },
     {
       "title": "Big Money",
@@ -54,10 +49,10 @@
         "url": "https://news.google.com/"
       },
       "latest_event": {
-        "title": "Approval Tracker: Argentina's President Javier Milei - AS/COA",
-        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPOHlOVVVsRGtXU3R4YnhOSnFFblBrZkg4MlNYVHpLTkRrZ0ZlWHdRRnFEZ1hpeGlBemN4VnREMDJMMXE4a1lRNmxGN3lpME5vNnBuYnc5SG1pRFB2SHJXMEJJVFFUSDQwbjl3QmRtWmZWOVFJQUlCby1tVG5FRnFEMjBJbEJEQzN5M3c?oc=5",
-        "published": "2026-11-25",
-        "source": "AS/COA",
+        "title": "Milei’s approval rating falls to 35%, says poll - Buenos Aires Times",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNZmF1TlZKbnJvU3FtZFZxWURnU0JtMXRTQjN2eFR6eUZrNy1pZkZiUlhRV2dGcmFHR19vd2p1YTM4bVVwSWhCWHFOWUtPQU9EUThVa095VWNtUnk1RDdodEp2SVlaSmhEeDF4MFd5cTZOTnpuUVdSOGZpSkFIVDczd0x6X3FESE52SEZ3cVZOWC1XZ9IBlwFBVV95cUxOUjVxckk1Z3RHOGdsTGlEYTRpV3NRR0V2ekp2SHd6bDRQXzJldDBNU21XUko0c0ViY2hHWGotODNpQjFLbUpsalFyQlpsRE9jeU5XcjBiaTdpVGpfb3Y1MTNpWEFVbkZNbkZIb0xEUVp1U2xIbGI2cndmT043b2NoM29BZVJZcGd4dmcxRFJpSThRUHRic3cw?oc=5",
+        "published": "2026-12-10",
+        "source": "Buenos Aires Times",
         "topic": "politics",
         "entities": []
       }
@@ -300,8 +295,8 @@
   "source_health": [
     {
       "name": "INDEC inflation",
-      "ok": false,
-      "note": "The read operation timed out"
+      "ok": true,
+      "note": ""
     },
     {
       "name": "BCRA reserves",

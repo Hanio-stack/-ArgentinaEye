@@ -1,7 +1,7 @@
 {
   "version": 3,
   "mode": "auto",
-  "generated_at": "2026-12-19T00:29:10.821417Z",
+  "generated_at": "2026-12-19T23:52:00.511637Z",
   "scores": {
     "argentina": {
       "label": "Argentina",
@@ -31,14 +31,9 @@
   },
   "today": [
     {
-      "title": "BCRA reserves",
-      "detail": "Official BCRA international reserves.",
+      "title": "Milei approval / 2027",
+      "detail": "Milei’s approval rating falls to 35%, says poll - Buenos Aires Times",
       "signal": "neutral"
-    },
-    {
-      "title": "RIGI approved investment",
-      "detail": "Argentina's Senate approves amended Super RIGI incentive regime for investments over US$1bn - BNamericas",
-      "signal": "positive"
     },
     {
       "title": "Big Money",
@@ -64,10 +59,10 @@
         "url": "https://news.google.com/"
       },
       "latest_event": {
-        "title": "Approval Tracker: Argentina's President Javier Milei - AS/COA",
-        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPOHlOVVVsRGtXU3R4YnhOSnFFblBrZkg4MlNYVHpLTkRrZ0ZlWHdRRnFEZ1hpeGlBemN4VnREMDJMMXE4a1lRNmxGN3lpME5vNnBuYnc5SG1pRFB2SHJXMEJJVFFUSDQwbjl3QmRtWmZWOVFJQUlCby1tVG5FRnFEMjBJbEJEQzN5M3c?oc=5",
-        "published": "2026-11-25",
-        "source": "AS/COA",
+        "title": "Milei’s approval rating falls to 35%, says poll - Buenos Aires Times",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNZmF1TlZKbnJvU3FtZFZxWURnU0JtMXRTQjN2eFR6eUZrNy1pZkZiUlhRV2dGcmFHR19vd2p1YTM4bVVwSWhCWHFOWUtPQU9EUThVa095VWNtUnk1RDdodEp2SVlaSmhEeDF4MFd5cTZOTnpuUVdSOGZpSkFIVDczd0x6X3FESE52SEZ3cVZOWC1XZ9IBlwFBVV95cUxOUjVxckk1Z3RHOGdsTGlEYTRpV3NRR0V2ekp2SHd6bDRQXzJldDBNU21XUko0c0ViY2hHWGotODNpQjFLbUpsalFyQlpsRE9jeU5XcjBiaTdpVGpfb3Y1MTNpWEFVbkZNbkZIb0xEUVp1U2xIbGI2cndmT043b2NoM29BZVJZcGd4dmcxRFJpSThRUHRic3cw?oc=5",
+        "published": "2026-12-10",
+        "source": "Buenos Aires Times",
         "topic": "politics",
         "entities": []
       }
@@ -253,6 +248,16 @@
   ],
   "news": [
     {
+      "title": "Pampa Energía: 3 Key Takeaways for Long-Term Investors - Nasdaq",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOQ0gwYVRwbGxaODlWZ1p2Ny10T2tWT1BHZi1pSHBCUENNSnZtOVIyV1B6U1BTTlBBaHRVVG94c0ExNGVaX05mMUI2bHpDdmpJNTEzYmpkdTl2MlV0MXJtYlZUWkl0Q3pxY0xYM1QyU3JSSXB5a2wwUENlZThFc1dYbDU0cmpKZEE4?oc=5",
+      "published": "2026-12-19",
+      "source": "Nasdaq",
+      "topic": "company_news",
+      "entities": [
+        "PAM"
+      ]
+    },
+    {
       "title": "Companies Speed Up Their Entry Into Argentina's Wholesale Power Market: 706 New Agents So Far in 2026, 19.9% More Than in 2025 - Shale24",
       "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPYnlOT0pBUklZSzBVZTNoQzE0TlZhMGM0VDZ3WlBCWEp4LTE0VThMTjlFVWtQMV9vRnlqMHp5TUhrRW45TURrRmhTejQ5VE5WdFdlbC1mY1VKSWw3dzJqb050OEJMamNpSUhGcV9UTkN1amdveFd6NHNrSlNvdmh1WDRjOVlfM3lDd2xYLW5KcktqUTJSV0drLUJhX1RCR1ZQbG90WmJKNGx3RnV1TnlXRU1XaG5EWmdjb054c0ltN0tFSFg2dHZIVk5VMlVBWnprX3p2VWx3MlBveWJfNy1lcy1pdGhmVU04UGdyVFlrQl96QdIB9wFBVV95cUxOdy1PbEFNNkRZZjQtSnBKZ0dISHpuREJZeEZsS0RRczBFM3FwblUzTUNUT2YtM0JOOUh6RTFINk83QkZBSmc2VjZDUzk1MXBncmc3UnZXWDVhU1B4SlZaM2hHV0h4bWlMSThRRXdtTjI4OTlJSHkwRlRhbE9MUU9XTnczUjRHTldqV01xTkF4WUZUMHJzbGJLVW4tN00tOF9TZEtoTW9tdkNHYmlxTW1kZzAxVnR3SGsxWnEyalFCVURuSzFoeDJQYV9OaDhtUkxLc0N1NWlJX1Nta2lDUFhnREtUaDRjU2tUbkVQTmJRd080aEdCTkpR?oc=5",
       "published": "2026-12-18",
@@ -269,7 +274,7 @@
       "source": "Shale24",
       "topic": "company_news",
       "entities": [
-        "TGS"
+        "PAM"
       ]
     },
     {
@@ -283,16 +288,6 @@
       ]
     },
     {
-      "title": "US backs US$3.5-billion AI push in Vaca Muerta shale region - Buenos Aires Times",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQT2hxeDFJWXpyMjZ1R1ZLSkZKUnBKc0xiYkJneml5eGlrOFBXUV91aGx4ZVpKYVpxa2tZTUFMSWo2SGhHdTZHd0tkR0NVUmxOWU9JU1V0VFZ6MzBEbnhWSmFuSDJ5cDh0WUhSU0R4UVZ6MHUzdFByN3hXaUdlb0wwRk54bU5VMm4zaXhkcUlicjNVNTlORHJpVGdOU1FadllocVNHcUlwODdiMDJjdk9wSlVLQU05a3ZFaVHSAb8BQVVfeXFMT3hhbUVKOXlocDFTa2RCYlRVOVFkb2t6NWNNWnEydDgxOWI1OVBXNFdkRFQ4QXFYVGk2ajFwVW42WlA3NTVIbU10MHN3WFRPdXBkeURTTV8zY25IdVZIWlNoY25GNGg1QkhPQ3lncDJWNEY3dW5qTWNZMHQtM0lRdjkzeHRoYWh2OU1aMnVFQkttbzZQdy1wZDBSSGVRQ3huR0hiU1ZndWtqN0wwcnhOdHh3bEZpZVE3ODJVS2Z1bE0?oc=5",
-      "published": "2026-12-15",
-      "source": "Buenos Aires Times",
-      "topic": "company_news",
-      "entities": [
-        "PAM"
-      ]
-    },
-    {
       "title": "Neuquén opens bidding for 10 Vaca Muerta dry gas blocks - Oil & Gas Journal",
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQZ2lmc1A3WUlRYXBKZGxBZ0FxQ1liaDRCVmJRNS1Ydm9hbEZzVk5Lbk44M1JTMzBQb2kyUG5KbjhTNXROLWRNN2V5aDk2RmZMY3pfZXlWdlFld0RqZ1R1RVVKeEd5bzNVRU1fUnJoQWRTMTl6R2NicFJPME90dGFYT2lmSmRPLS1kYzNBRV9qLW9DNm1WR3J5cFEzZkhsTk8zeVpEZFVpdlJtQQ?oc=5",
       "published": "2026-12-15",
@@ -300,6 +295,16 @@
       "topic": "company_news",
       "entities": [
         "TGS"
+      ]
+    },
+    {
+      "title": "Energy briefs, Iran’s latest attack, Europe faces tough gas decision - Oklahoma Energy Today",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOSXdhSWNEWXNuNjlBOVl0ekdqZW1Uanh3UkR4dU1jY05tZ0M4R0s1akRqSUppNm9yUXZmbml4TGlmMTZYV3dHZnQ1OFJHVVJzR3FnVVl5NUdQcnd6TERWdnNmWmh4bnota282aTFMX0tXVkNVR0hFbGwwN19sdzZQT3FzWWFoUjAwdjNJLTQ2R2lFd01tVXY1bWdqSFBLVWFsMFE?oc=5",
+      "published": "2026-12-14",
+      "source": "Oklahoma Energy Today",
+      "topic": "company_news",
+      "entities": [
+        "VIST"
       ]
     },
     {
@@ -347,26 +352,6 @@
       "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPSVkzbWhzZzN0WHlBYmJzbkJBREZob2FIaUhRdlAweFNic0JRdFd6ZnVTS3NMR0lDZlFRUjVLRUFjLW0xY2w5cWpRc2VKX2E3dzliYjMzWTkzZU1zcGdQNUJZWm9rTnN6eFlKdDBSN3IxR2x3bll3TEdha2lYWUZxcjVKQ3drWnV6YWtQZWVJMUxGZHZZYmxlWjB3OUNuY2QxeWhSeVpHQU50RGoxMjZlR1ZvRl9seFVMeDVzX3liU0tzSnJoMTlXTllFSGJzbWNPZW9fYl9PUXQ?oc=5",
       "published": "2026-12-08",
       "source": "TradingView",
-      "topic": "company_news",
-      "entities": [
-        "VIST"
-      ]
-    },
-    {
-      "title": "Argentina’s Pampa Energia Nears Deal for $2.7 Billion Fertilizer Plant - Bloomberg",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNcV85UUJPY0lMLTg2Q1lhcEIxZHlKRFRQOTVvSU1yTjZGVWJ0MGVTODYxZFE5Slk4bDBKb3FJOUJ3Vmk4RmtHeW5NQWpCTURyN1NvU1o2UmoxcUhsSUItU0g2ZVpIcko5TVAwY3ZTWXVXUWtCcFE5X2ZoR3NzY0x6bWRNeVlWSW00TlZwelV0X2xhQkY1b0F2MnR2dnFxVmItR3h6MkozMnZua1duYmJQRDJSbzNsb1FFeWVOMQ?oc=5",
-      "published": "2026-12-04",
-      "source": "Bloomberg",
-      "topic": "company_news",
-      "entities": [
-        "PAM"
-      ]
-    },
-    {
-      "title": "Peter Thiel expands investments in Vaca Muertas largest oil exporter - EL PAÍS English",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxObUxIbi1CaWFFcTh2Z2wtb2c4aWdVMVhSeVRIX3pqVDZrOHJ2azBWcE9abVNNRlVOUG1zd3hhMkFLX1I1ZWZMZ2RDWjZyT2gxOE43MkQ1bHljREtFQWxjMDJ4SmtfdFlwM25TT3lpSV83ejZocEhoOUVEMHVXRVU1R0JlXzZJcVBwajlFdkZKX1JUQUlmNDZPNDJtLUpxanJzelZ2aXNqdFQyTFNzbzZWQUVPQ1cyLTIxR01vdkktVEdqLTdIeDJ3ZDRPYjHSAeABQVVfeXFMTXFpSExyWUFRS3Z1Nm5HbUZ6UkZoTG1qZy1HZ2tPTGViU1lTdjVFeFlpQ19hZWs2M3d3UWdWQjAwaWJuTnpqd1M5UC1zTGQyUWRkUkM4a2RNVFpodnZiWnN1Y0NyMkl6R3g4S1duZkx2bDVSVzZMUTl2WjBfS0VNZmlyc0lMMUlyR0VzQVhpWjBJV0ppenh0bmdIQjBHUGhreDU3OExyZXQxbHczNFRjZk56Z21kWVdxaGpuVldYZGJReVE0VTBmUThlUEhIT2hRTS1UcXFnMEJudk5wYmVXbUM?oc=5",
-      "published": "2026-11-19",
-      "source": "EL PAÍS English",
       "topic": "company_news",
       "entities": [
         "VIST"
@@ -430,8 +415,8 @@
   "source_health": [
     {
       "name": "INDEC inflation",
-      "ok": false,
-      "note": "The read operation timed out"
+      "ok": true,
+      "note": ""
     },
     {
       "name": "BCRA reserves",
