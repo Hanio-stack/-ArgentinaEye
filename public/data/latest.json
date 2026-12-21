@@ -1,7 +1,7 @@
 {
   "version": 3,
   "mode": "auto",
-  "generated_at": "2026-12-19T23:52:00.511637Z",
+  "generated_at": "2026-12-21T00:22:59.877028Z",
   "scores": {
     "argentina": {
       "label": "Argentina",
@@ -30,11 +30,6 @@
     }
   },
   "today": [
-    {
-      "title": "Milei approval / 2027",
-      "detail": "Milei’s approval rating falls to 35%, says poll - Buenos Aires Times",
-      "signal": "neutral"
-    },
     {
       "title": "Big Money",
       "detail": "Shale Oil Now Makes Up 72% of Argentina's Crude Output, Data Shows - Crude Oil Prices Today | OilPrice.com",
@@ -258,16 +253,6 @@
       ]
     },
     {
-      "title": "Companies Speed Up Their Entry Into Argentina's Wholesale Power Market: 706 New Agents So Far in 2026, 19.9% More Than in 2025 - Shale24",
-      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPYnlOT0pBUklZSzBVZTNoQzE0TlZhMGM0VDZ3WlBCWEp4LTE0VThMTjlFVWtQMV9vRnlqMHp5TUhrRW45TURrRmhTejQ5VE5WdFdlbC1mY1VKSWw3dzJqb050OEJMamNpSUhGcV9UTkN1amdveFd6NHNrSlNvdmh1WDRjOVlfM3lDd2xYLW5KcktqUTJSV0drLUJhX1RCR1ZQbG90WmJKNGx3RnV1TnlXRU1XaG5EWmdjb054c0ltN0tFSFg2dHZIVk5VMlVBWnprX3p2VWx3MlBveWJfNy1lcy1pdGhmVU04UGdyVFlrQl96QdIB9wFBVV95cUxOdy1PbEFNNkRZZjQtSnBKZ0dISHpuREJZeEZsS0RRczBFM3FwblUzTUNUT2YtM0JOOUh6RTFINk83QkZBSmc2VjZDUzk1MXBncmc3UnZXWDVhU1B4SlZaM2hHV0h4bWlMSThRRXdtTjI4OTlJSHkwRlRhbE9MUU9XTnczUjRHTldqV01xTkF4WUZUMHJzbGJLVW4tN00tOF9TZEtoTW9tdkNHYmlxTW1kZzAxVnR3SGsxWnEyalFCVURuSzFoeDJQYV9OaDhtUkxLc0N1NWlJX1Nta2lDUFhnREtUaDRjU2tUbkVQTmJRd080aEdCTkpR?oc=5",
-      "published": "2026-12-18",
-      "source": "Shale24",
-      "topic": "company_news",
-      "entities": [
-        "CEPU"
-      ]
-    },
-    {
       "title": "Pampa Builds Its Data Center Entry Around Loma La Lata: 780 MW Next to Vaca Muerta Gas and a Company of Its Own to Run Them - Shale24",
       "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPNU5qM2FhcEJYMV9QdGdyTWNwdHRyMkR4dlVJUVUtUEgyZzNWQWpHWEFtQk5MclJVNFpNcWVyeS1hWlVDLUZVdXZpOGU2NUxHVWdPNEdGcXRpM2dXcjMtLXR5NVBBM3Y3M2ZtU1VtN2tKdzZWWkpXSU9uNkJwVnNQTGVGQ2N5bnU3cGRQRWRQZGxBRDU4eENqSl9lcFNFMUROZDB5dC01RWdubHk3S3ZNdUlyU0w5VTZkX0p6OE5pWThjemcycUJNdEdqem12c1h5SzlESktENmdhZ3oydlJJcXpPSFdORjMtUHNwatIB8gFBVV95cUxQSVVwQmVrUExKcG9UY3hQX2NJWjRvZm1EQjQ4V3NXODFuQ3JMQ1FzUENIcnBCanpYanI4dEVYSVE4RTRPbEhOQVh0VGc5QUo4RE9pUk9QY0xoeHZjanBQcHJTb3J4N3dFVFdzVjBBVDZibUltZ0huaUpodTZmOE5qODRScGxSMk1DVTZ0MFdjQldtMG9MclMtOVB0cy1WYVV5bjZnRVd4bzhvb3FwVnZXakNCcjlTdTVRU0FnWXVPSWY0dUJWYVlvMGlEd0N0NUV0cm53bmFuYXN6TG8yMl9xcVFfUDZrdS1jNmdBNFk2SWpOZw?oc=5",
       "published": "2026-12-17",
@@ -298,16 +283,6 @@
       ]
     },
     {
-      "title": "Energy briefs, Iran’s latest attack, Europe faces tough gas decision - Oklahoma Energy Today",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOSXdhSWNEWXNuNjlBOVl0ekdqZW1Uanh3UkR4dU1jY05tZ0M4R0s1akRqSUppNm9yUXZmbml4TGlmMTZYV3dHZnQ1OFJHVVJzR3FnVVl5NUdQcnd6TERWdnNmWmh4bnota282aTFMX0tXVkNVR0hFbGwwN19sdzZQT3FzWWFoUjAwdjNJLTQ2R2lFd01tVXY1bWdqSFBLVWFsMFE?oc=5",
-      "published": "2026-12-14",
-      "source": "Oklahoma Energy Today",
-      "topic": "company_news",
-      "entities": [
-        "VIST"
-      ]
-    },
-    {
       "title": "Inside the Vaca Muerta oil boom: the companies, owners and billions at stake - Buenos Aires Times",
       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPdjZzRm9mNG95REJySHR6QjhLNkI3ZnRzRjhIcGNET1RiNklhcmVEOThCQzdQQmdLb2tGSlc2MW1ob00wWk9lc3o2dkprNVA5MDBxSXNGVlllRHd2bU5STlNEV3hKamJhd0RjMVlRNHVXUjVOSHQzZDVIUjBZLUNydGZqcVB2SHFmTnNKeWlXb3BvM21BQ3ZjeDlYbDRBN2pUWG0wc1J3STNYT1NRZm5BR3dMd1M0d2pXUDJ6S01DNWlWZ9IBxwFBVV95cUxPVXVyVHl1dFFhdDRyNVRHX183VjRPcVFsYU80RzdRcGNsYnp6TnZOQ3pHNmpnMVpCMHBaU1NiQkhrRENUOXRZOEluTHFKODA1M0V5TGNmSUxmMVVoVFhhTldVLVVBM1ZjclE1eWMtbXNFZlQ1TGNPcDhpeFEtTTc2NEc2emFabGdXWFBfdmNURmFHdzgwamN2XzZZaDI5clZXM2lFU1pGdzU2VE41UmRSaW1IeWZzVXhpOElzME9aYl9abzZkcUFF?oc=5",
       "published": "2026-12-12",
@@ -315,16 +290,6 @@
       "topic": "company_news",
       "entities": [
         "VIST"
-      ]
-    },
-    {
-      "title": "Argentina seeks buyers for Enarsa power plant stakes - BNamericas",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPRzlRNGtGVjBMM1Z1c1phQWw1Qm12bjZBOWhmRFZfa3JwR2FLbjJrN2N2M015VlNJd0wyQ3RPNXdmSHlxQ2JBbUxoSzBPUjRqR0YtWGhyQXFXUnR5TVZOX0dCLUpiRlJwQnRTSno2Y2twbEh0ekhaX3l1VXlvUVlqMVVBWjJTb296V1BCbE9UYm04eFZPdHc?oc=5",
-      "published": "2026-12-12",
-      "source": "BNamericas",
-      "topic": "company_news",
-      "entities": [
-        "CEPU"
       ]
     },
     {
@@ -358,18 +323,40 @@
       ]
     },
     {
+      "title": "Emvolon and Vista Energy's VX Ventures Sign Agreement to Explore Gas-to-Methanol Projects in Argentina - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNNm5vcUNOX0pQcGNVSWVqYUw2NHlBTTBpZkhlQjBrMk9FM0ZLcjdrY3F2alpUdHktcnNQZUtTcDJKV0pXV0lQSzctLXh6Y09xYURMcTVEYnlxWWNhWXpJSV9jTmxmd2MwYkNOVkYzZ3F5ZTN6Mzl6VUkzcGNKVGk0Y1JIX3YzdTFMbW1GRENsQ2o4Tkpj?oc=5",
+      "published": "2026-12-08",
+      "source": "Yahoo Finance",
+      "topic": "company_news",
+      "entities": [
+        "VIST"
+      ]
+    },
+    {
+      "title": "Argentina's power sector: Things to monitor in 2027 - BNamericas",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNUkVsRDhMVUVQWUdKSzJLU0tFS0VzS25jWDFTRG9sTEZlUlV4WVdFMFczZHFEYVlOMlRfbXRBbUR5OHpZWmNNblZxd2o2Q0hiOERRT09YN1JjTW52bm51clltUjQ5ZElLUlRlVmQ5X1FFaUEyTlczWVNMdWxuNlNHOWhMcGx4ZzdSLTNLTjFPeXJrdw?oc=5",
+      "published": "2026-11-26",
+      "source": "BNamericas",
+      "topic": "company_news",
+      "entities": [
+        "CEPU"
+      ]
+    },
+    {
+      "title": "Argentina: ENReGE authorized access to the transport capacity of three battery projects totaling 264 MW in the AMBA - Energía Estratégica",
+      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPT1Q0elNwNDVReGtYYTlmNFFJdDJSNGtFMVY1MDdmd1F1LVQtY1RYcGtJY0lOcVdubnUzSElmY0FIeUJCTXQ2MVFWZ2Q2LUd4WUdrUzNPT1NQcURRVEZIQ3lIZDRZS2FCSUtXN1V2dUh4Z25JMWUxcWNRYTFGZ0ZaYTRlX0xQRy0ya3BmVjNKQ0FKWUhYTUVoR2doWHp6YU94R0hpX193UlJXcDJYOUdKdVZiUkJFUDJiYVF5T3dULVFEWFcxN1RhdjF2NWVoYkwwbHdhQXdmMDUzQklqeHVrWEpEQlFodVhRU09GSjZQaGxtNEluVlE?oc=5",
+      "published": "2026-11-24",
+      "source": "Energía Estratégica",
+      "topic": "company_news",
+      "entities": [
+        "CEPU"
+      ]
+    },
+    {
       "title": "Shale Oil Now Makes Up 72% of Argentina's Crude Output, Data Shows - Crude Oil Prices Today | OilPrice.com",
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPRWFtb2NsWXYxdTNnNXRZdG1wYzJ4dnV4VnJEZWVnX3BMcVN1bGtTNHVUSHNqRC1Wb0djWEp1MHlTaW1JZVJtMGpRNU9iQzM4c2IzZzRHUFlvWTlyTUgwTmttNExLUGtNZEdCS3IyQXNqMWwwdDRGajktSXhnRF9OZUpFNzJLTkc3UGJBR0ZFU2RCdzRzVnFDNzRLVVlpRDZQeGVMQkVrUGhvd9IBrwFBVV95cUxPeHNkUWx4eWdMREluckh4d0JZRnVJNmxNR1lDY3VLYTE2UEd1T1VaNTd6NUJHMW9qVU1kWlR3ZEJ1bkNhUHZDOE9fem9RZ294ZjRtSzhNeDlvVEh2QkZIOFBRS3dIWkpDbUtaOVZsUmctOEhWUUJOOEtFbUM2VDR1S2UzZGk2SS1sblJTanFxbWFzWnhSRmRkVUtlREg2ZDVLNUc4WHBEenJoRlBFSENN?oc=5",
       "published": "2026-09-16",
       "source": "Crude Oil Prices Today | OilPrice.com",
-      "topic": "big_money",
-      "entities": []
-    },
-    {
-      "title": "US billionaires are piling millions into Argentina's Shale boom, here’s what is driving it - The Economic Times",
-      "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQbTBCWVczZ2htWi1UNXhzdndESkdnVU9RMlJVaHAwVkhIZnhDem9obmU3U0p5NlI0WTVkMXU4akRjQ2MxWTFSbEN2eVdnVlF6QVR1TGtTaE1yZGpSZ0lqOTVaZzBabUtWd1h4bmlYRVlkS0Yzc0Y0Vm1rRDlfem5pZ29uUzJsZGRoa2R2U3pOSjRUM0JwM0hCLVFmR0NxYll1R0FpdWpkNk5fNzR3ZXFnMGNKT2FKT3lSMFhHSWFNN0s0UVdLMmxOR0dhekFMZ1hEQi1pb1kyLW5BdHByUWRzRFNsVWxmZkt2NUMxY2pJdWowWjlLSDlKZ0hycXJLUFZ6eHFYQtIBigJBVV95cUxQUFdTcUZsRzRWaDFYeU83UE43NzhmcjJhVjlmSFQ4djIxRDQ1WkRIanhNMzRnanhpUUZHWXJueTlfR1paVGFKeml0WTBqZW01eFRXY1VnTktMemFySGhLZDQ1RDBWNmxvRloxbEdyR25RU3hIXzgwbzV0d3lrSi1MWjBmY3VGZWdjSEVQRDZfbTJsRlNmQVFRZHpUYTQ0YnlKOUE5cFB0UDQyUmJvNEZJZHc1NDk2NGxqcm9VSU5wZklPYXRnNE1iOThKNTZ0azVzaDZUanBOZGlYanY0Sml4VjBVc0F1aGRITlV4ZG9vSzBoVzZ0TUNRbjY5RS0xUk4tNjdIcDZRYUhzdw?oc=5",
-      "published": "2026-08-24",
-      "source": "The Economic Times",
       "topic": "big_money",
       "entities": []
     },
@@ -406,6 +393,16 @@
       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOQ0NmZGxwc2twN2UxcE1pdUpJMTZqYTV2WEJ1TDAxMjg0NXpna01HbzlTbU5xeFgxaFBEUHcybjBsTkxxS2YyR3pTLWFoR2hKWXYyY2NpRExaN294Z0Q1RW5NTDhZSDB5MVFvaUhlZVQ2Q0J5QzV6UWVPYUZRanl2UXNDWE5lSjA0Z0FOS28xZkEtNFJjcGZLdw?oc=5",
       "published": "2026-08-18",
       "source": "Natural Gas Intelligence",
+      "topic": "big_money",
+      "entities": [
+        "Thiel"
+      ]
+    },
+    {
+      "title": "Billionaire Peter Thiel wanders into Vaca Muerta after buying stake in Argentina operator - Upstream Online",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQT2E1czI4NlhWZVVmWEhXelVBYURTajdUbURuOGt1anhlUE5oLVo1eTQ3OXhlV3ZGYVJsc2tqcFgxUWdDbEFsdEFlM3NTOEVUbEZXcnVMalREMVJrMWRtNVY4enR2enZfTnV3a1VQa21tdGNpWVppcEpQTEJpelo4bG5FclJaLTJadU1qOUUwMzJxdF91QXk4eDMwT0FmZWdkWGhFVm11eUo1V25TcDFVVjVSc0RtNnppV1dFOVB1MFJCZ1R0TnNEMEJ2X2FJNThOTHAxbA?oc=5",
+      "published": "2026-08-17",
+      "source": "Upstream Online",
       "topic": "big_money",
       "entities": [
         "Thiel"
