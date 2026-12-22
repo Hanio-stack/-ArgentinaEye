@@ -1,35 +1,50 @@
 {
   "version": 3,
   "mode": "auto",
-  "generated_at": "2026-12-21T00:22:59.877028Z",
+  "generated_at": "2026-12-22T02:40:46.739425Z",
   "scores": {
     "argentina": {
       "label": "Argentina",
-      "score": 69.0,
+      "score": 71.2,
       "confidence": 1.0
     },
     "vist": {
       "label": "VIST",
-      "score": 75.8,
+      "score": 76.3,
       "confidence": 1.0
     },
     "cepu": {
       "label": "CEPU",
-      "score": 63.0,
+      "score": 63.5,
       "confidence": 1.0
     },
     "pam": {
       "label": "PAM",
-      "score": 73.0,
+      "score": 73.5,
       "confidence": 1.0
     },
     "tgs": {
       "label": "TGS",
-      "score": 79.0,
+      "score": 79.5,
       "confidence": 1.0
     }
   },
   "today": [
+    {
+      "title": "Milei approval / 2027",
+      "detail": "Approval Tracker: Argentina's President Javier Milei - AS/COA",
+      "signal": "neutral"
+    },
+    {
+      "title": "BCRA reserves",
+      "detail": "Official BCRA international reserves.",
+      "signal": "positive"
+    },
+    {
+      "title": "Vaca Muerta oil",
+      "detail": "Vista Energy wins Argentina’s tax breaks for $5.8 billion Vaca Muerta project - Mining.com",
+      "signal": "positive"
+    },
     {
       "title": "Big Money",
       "detail": "Shale Oil Now Makes Up 72% of Argentina's Crude Output, Data Shows - Crude Oil Prices Today | OilPrice.com",
@@ -54,10 +69,10 @@
         "url": "https://news.google.com/"
       },
       "latest_event": {
-        "title": "Milei’s approval rating falls to 35%, says poll - Buenos Aires Times",
-        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNZmF1TlZKbnJvU3FtZFZxWURnU0JtMXRTQjN2eFR6eUZrNy1pZkZiUlhRV2dGcmFHR19vd2p1YTM4bVVwSWhCWHFOWUtPQU9EUThVa095VWNtUnk1RDdodEp2SVlaSmhEeDF4MFd5cTZOTnpuUVdSOGZpSkFIVDczd0x6X3FESE52SEZ3cVZOWC1XZ9IBlwFBVV95cUxOUjVxckk1Z3RHOGdsTGlEYTRpV3NRR0V2ekp2SHd6bDRQXzJldDBNU21XUko0c0ViY2hHWGotODNpQjFLbUpsalFyQlpsRE9jeU5XcjBiaTdpVGpfb3Y1MTNpWEFVbkZNbkZIb0xEUVp1U2xIbGI2cndmT043b2NoM29BZVJZcGd4dmcxRFJpSThRUHRic3cw?oc=5",
-        "published": "2026-12-10",
-        "source": "Buenos Aires Times",
+        "title": "Approval Tracker: Argentina's President Javier Milei - AS/COA",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPOHlOVVVsRGtXU3R4YnhOSnFFblBrZkg4MlNYVHpLTkRrZ0ZlWHdRRnFEZ1hpeGlBemN4VnREMDJMMXE4a1lRNmxGN3lpME5vNnBuYnc5SG1pRFB2SHJXMEJJVFFUSDQwbjl3QmRtWmZWOVFJQUlCby1tVG5FRnFEMjBJbEJEQzN5M3c?oc=5",
+        "published": "2026-12-18",
+        "source": "AS/COA",
         "topic": "politics",
         "entities": []
       }
@@ -92,13 +107,13 @@
       "id": "international_reserves",
       "theme": "MACRO · 15%",
       "label": "BCRA reserves",
-      "value": 50.25,
+      "value": 51.58,
       "unit": "USD bn",
-      "period": "2026-12-16",
-      "previous": 50.58,
-      "change": -0.65,
+      "period": "2026-12-17",
+      "previous": 50.6,
+      "change": 1.92,
       "change_unit": "% ~30d",
-      "thesis_signal": "neutral",
+      "thesis_signal": "positive",
       "status": "fresh",
       "detail": "Official BCRA international reserves.",
       "source": {
@@ -106,7 +121,6 @@
         "url": "https://api.bcra.gob.ar/estadisticas/v4.0/Monetarias/1"
       },
       "series": [
-        50.6,
         50.16,
         48.56,
         50.44,
@@ -135,7 +149,8 @@
         49.69,
         49.73,
         50.13,
-        50.25
+        50.25,
+        51.58
       ]
     },
     {
@@ -181,10 +196,10 @@
         "url": "https://www.argentina.gob.ar/noticias/la-produccion-de-petroleo-registro-otro-mes-de-crecimiento-en-julio"
       },
       "latest_event": {
-        "title": "Vaca Muerta Natural Gas Could Fuel $10B AI Data Center Buildout - Natural Gas Intelligence",
-        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPbXpSSTRVZTZjaGlTU2pzRWlVMm4tQndYOGU1OXJNRnN1VUxRcFBZNjFVQXlhdTFxbU9kbDZ1N3lJa2gyUjFEeGpPUnE5bF95R2RRSVpReGpQTXZweXg5eUE2NEItRGNIWjZhZnkzc3RndG9rZTZPbVd0X3M3VWpDVDl1cU01MUczSE91d0YzZ09sT0NCaElGbm82UUY?oc=5",
-        "published": "2026-12-15",
-        "source": "Natural Gas Intelligence",
+        "title": "Vista Energy wins Argentina’s tax breaks for $5.8 billion Vaca Muerta project - Mining.com",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNb19ubFljb2tfNi1ackNxSE11TXBVbzIwd1FyUzh1ZkE2c3l5Q1FCakhqYTR3eHZsN3dYcHlEOHQ0dGZzc1RTQVhuQ2hVX2x0VzI1M1ZvN2hvOW83Qm5ITy0ySFZSUkJhc3FzcGcwRFJ3bm9qZVNEd1RFWndfR0NITUtBZFlQTFo5ZjlqQjRfYnJlZlZOY3E0UTgtWk9HaDBT?oc=5",
+        "published": "2026-12-21",
+        "source": "Mining.com",
         "topic": "vaca_muerta_oil",
         "entities": []
       }
@@ -243,6 +258,26 @@
   ],
   "news": [
     {
+      "title": "Vista Energy wins Argentina’s tax breaks for $5.8 billion Vaca Muerta project - Mining.com",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNb19ubFljb2tfNi1ackNxSE11TXBVbzIwd1FyUzh1ZkE2c3l5Q1FCakhqYTR3eHZsN3dYcHlEOHQ0dGZzc1RTQVhuQ2hVX2x0VzI1M1ZvN2hvOW83Qm5ITy0ySFZSUkJhc3FzcGcwRFJ3bm9qZVNEd1RFWndfR0NITUtBZFlQTFo5ZjlqQjRfYnJlZlZOY3E0UTgtWk9HaDBT?oc=5",
+      "published": "2026-12-21",
+      "source": "Mining.com",
+      "topic": "company_news",
+      "entities": [
+        "VIST"
+      ]
+    },
+    {
+      "title": "Argentina Approves Vista Energy's $5.8 Billion Investment Plan For Vaca Muerta - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNSFdsMXo3d2pya3otYTV0RlJYaElac1pQQnpha3UwSERfWmE2T0lLbXcxb2JZS1ZId2tiZF8wOUJobksyZUt0VlJTSEY0QldjSk9CUktXQnk0OWZMdnZHQzVCWmRSNWc0X3Bmb0FGSnYtb0tqLVVtX3pweXNzUG9hOFc0VVFrMHQ2bEg3NUxKWEp6M281RXcwWUtRTXAxdnUyTXo5S3ZiQkhtSFZhU2pPYXBERHV0YU5YR2xTZFR6WjFXTktnWnhQSU5JYU95QWctMkxPWFFNdFVBMEdqM3dNcw?oc=5",
+      "published": "2026-12-21",
+      "source": "TradingView",
+      "topic": "company_news",
+      "entities": [
+        "VIST"
+      ]
+    },
+    {
       "title": "Pampa Energía: 3 Key Takeaways for Long-Term Investors - Nasdaq",
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOQ0gwYVRwbGxaODlWZ1p2Ny10T2tWT1BHZi1pSHBCUENNSnZtOVIyV1B6U1BTTlBBaHRVVG94c0ExNGVaX05mMUI2bHpDdmpJNTEzYmpkdTl2MlV0MXJtYlZUWkl0Q3pxY0xYM1QyU3JSSXB5a2wwUENlZThFc1dYbDU0cmpKZEE4?oc=5",
       "published": "2026-12-19",
@@ -293,10 +328,10 @@
       ]
     },
     {
-      "title": "Can PAM Sustain Its Power Margin Gains Under Argentina's New Rules? - TradingView",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQT2VtMWI5OGlVTGtOb01CT1lXOUxMd1g4aXlQX1RscU9XdjE0ZGFpT2VKZXg1R2hPX3BxcDdMcGM3cnlSbXVhOHZMdVFOWTNNMlAxZGFFcVpzUXV2X1NVc0RNdmFXYnF1RHpaaUNmbm1Ld2pUOEhhSDZHenc4ZHlna0VXYTBnbmNfS0pwYW9pM3VGOGdsVlpyWkh1LWFIaHM4dEhnRUFCblNWVnFUTzh1M1NKVGd4aFptbUFZbm41Zw?oc=5",
+      "title": "Can PAM Sustain Its Power Margin Gains Under Argentina's New Rules? - Nasdaq",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPLXdvbFhfSG5JMXpyN1VrUlRXY2dFa0ExcTY4V1p2VVJRSWdkQ1EzTDV1WjFMa2ZxSlFya3ZXVU55LV8yYlpKOFdyQnZyMzJGV1d5QklOZmtQdjVNcU1BX0gwX0daRm5xeVRNWmdOTXg3SjNoTC1TNERBbEVTVnA2NUdOb0NoeDNyUmpzM2hfSWl1ZEFsNGhsSzBxRnd5UQ?oc=5",
       "published": "2026-12-10",
-      "source": "TradingView",
+      "source": "Nasdaq",
       "topic": "company_news",
       "entities": [
         "CEPU"
@@ -310,26 +345,6 @@
       "topic": "company_news",
       "entities": [
         "TGS"
-      ]
-    },
-    {
-      "title": "Vista Energy studies Argentina methanol projects to tap Vaca Muerta gas - TradingView",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPSVkzbWhzZzN0WHlBYmJzbkJBREZob2FIaUhRdlAweFNic0JRdFd6ZnVTS3NMR0lDZlFRUjVLRUFjLW0xY2w5cWpRc2VKX2E3dzliYjMzWTkzZU1zcGdQNUJZWm9rTnN6eFlKdDBSN3IxR2x3bll3TEdha2lYWUZxcjVKQ3drWnV6YWtQZWVJMUxGZHZZYmxlWjB3OUNuY2QxeWhSeVpHQU50RGoxMjZlR1ZvRl9seFVMeDVzX3liU0tzSnJoMTlXTllFSGJzbWNPZW9fYl9PUXQ?oc=5",
-      "published": "2026-12-08",
-      "source": "TradingView",
-      "topic": "company_news",
-      "entities": [
-        "VIST"
-      ]
-    },
-    {
-      "title": "Emvolon and Vista Energy's VX Ventures Sign Agreement to Explore Gas-to-Methanol Projects in Argentina - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNNm5vcUNOX0pQcGNVSWVqYUw2NHlBTTBpZkhlQjBrMk9FM0ZLcjdrY3F2alpUdHktcnNQZUtTcDJKV0pXV0lQSzctLXh6Y09xYURMcTVEYnlxWWNhWXpJSV9jTmxmd2MwYkNOVkYzZ3F5ZTN6Mzl6VUkzcGNKVGk0Y1JIX3YzdTFMbW1GRENsQ2o4Tkpj?oc=5",
-      "published": "2026-12-08",
-      "source": "Yahoo Finance",
-      "topic": "company_news",
-      "entities": [
-        "VIST"
       ]
     },
     {
@@ -369,10 +384,10 @@
       "entities": []
     },
     {
-      "title": "Hamm’s Continental to buy 50% of Mercuria Argentina oil firm - Buenos Aires Times",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQU2JrMXB5Zmt5NWExc1N4dzB0bS1jQmFjVlZMT3Z6ZzJLNlhvSng3UmhmNVFCT2lGcFpLQVh4V09KVnh6eUxCWkVBWEoyaVJFR0tGZ3YyTkhwMDdoQVhfeF9SWTlMbThjVFYzR0g2RkplTUZLa0ptcXk1MFpjTjd5endrREpjOGFIRk0tSmJqYzhrSlV4bTI3V2RzZTc5dHp2ME03VEwzTdIBrAFBVV95cUxORWxSTmN6bVdVMWhBaWJNaGU2X0Vub3hTX0pPX3gxS05YV2hVdDFMQnVTQzVBTmhMbGpiY3pyZWwwcm5ZZDF0QUdyWnVsWHRpZlA5Z3NrNndLZkpoVGhHeFpuZ2J6d0NfdU1HQkVhTmp4OFZZVDlQdEw0WmFtaFFJOFJPTFZUaFZvMjhkWkZ0Wkd2VVVFT1FSNXdiX0RxVWlBYTllODRvajJqTTV0?oc=5",
+      "title": "Continental to Buy 50 Pct of Mercuria Argentina Oil Firm - Rigzone",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPQzVsSlhGNEJBZ2ZSanlxbHIwVDR6dEJqdEhJam1zMDBSdWRIQ2xQWGNqcV90VWszTFlSbF9udHVlUWxXWnFvZVdnSlpwYVFRVm1yVnRnTWFRSm1KaTliNk05WndVQVA2WWVuZk1TMTVpb3k0TnpMRDd2UGVqLXJYLXdmQlVmY0xuVEZjMkNjU2JBVnRsQk5EaktDNzRKbGcwR1QyZkQxSGlwUVJqM3k0blRCWEhVWmNlakE?oc=5",
       "published": "2026-08-20",
-      "source": "Buenos Aires Times",
+      "source": "Rigzone",
       "topic": "big_money",
       "entities": [
         "Mercuria"
@@ -422,18 +437,18 @@
     },
     {
       "name": "Fiscal balance",
-      "ok": true,
-      "note": ""
+      "ok": false,
+      "note": "HTTP Error 502: Bad Gateway"
     },
     {
       "name": "Vaca Muerta oil",
       "ok": false,
-      "note": "No parsable official Vaca Muerta article: Vaca Muerta oil rate not found"
+      "note": "No parsable official Vaca Muerta article: HTTP Error 502: Bad Gateway"
     },
     {
       "name": "RIGI",
-      "ok": true,
-      "note": ""
+      "ok": false,
+      "note": "The read operation timed out"
     },
     {
       "name": "CAMMESA demand",
