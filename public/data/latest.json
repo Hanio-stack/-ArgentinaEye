@@ -1,7 +1,7 @@
 {
   "version": 3,
   "mode": "auto",
-  "generated_at": "2026-12-22T02:40:46.739425Z",
+  "generated_at": "2026-12-23T01:23:08.183656Z",
   "scores": {
     "argentina": {
       "label": "Argentina",
@@ -31,18 +31,8 @@
   },
   "today": [
     {
-      "title": "Milei approval / 2027",
-      "detail": "Approval Tracker: Argentina's President Javier Milei - AS/COA",
-      "signal": "neutral"
-    },
-    {
       "title": "BCRA reserves",
       "detail": "Official BCRA international reserves.",
-      "signal": "positive"
-    },
-    {
-      "title": "Vaca Muerta oil",
-      "detail": "Vista Energy wins Argentina’s tax breaks for $5.8 billion Vaca Muerta project - Mining.com",
       "signal": "positive"
     },
     {
@@ -107,11 +97,11 @@
       "id": "international_reserves",
       "theme": "MACRO · 15%",
       "label": "BCRA reserves",
-      "value": 51.58,
+      "value": 51.83,
       "unit": "USD bn",
-      "period": "2026-12-17",
-      "previous": 50.6,
-      "change": 1.92,
+      "period": "2026-12-18",
+      "previous": 50.16,
+      "change": 3.33,
       "change_unit": "% ~30d",
       "thesis_signal": "positive",
       "status": "fresh",
@@ -121,7 +111,6 @@
         "url": "https://api.bcra.gob.ar/estadisticas/v4.0/Monetarias/1"
       },
       "series": [
-        50.16,
         48.56,
         50.44,
         50.3,
@@ -150,7 +139,8 @@
         49.73,
         50.13,
         50.25,
-        51.58
+        51.58,
+        51.83
       ]
     },
     {
@@ -359,7 +349,7 @@
     },
     {
       "title": "Argentina: ENReGE authorized access to the transport capacity of three battery projects totaling 264 MW in the AMBA - Energía Estratégica",
-      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPT1Q0elNwNDVReGtYYTlmNFFJdDJSNGtFMVY1MDdmd1F1LVQtY1RYcGtJY0lOcVdubnUzSElmY0FIeUJCTXQ2MVFWZ2Q2LUd4WUdrUzNPT1NQcURRVEZIQ3lIZDRZS2FCSUtXN1V2dUh4Z25JMWUxcWNRYTFGZ0ZaYTRlX0xQRy0ya3BmVjNKQ0FKWUhYTUVoR2doWHp6YU94R0hpX193UlJXcDJYOUdKdVZiUkJFUDJiYVF5T3dULVFEWFcxN1RhdjF2NWVoYkwwbHdhQXdmMDUzQklqeHVrWEpEQlFodVhRU09GSjZQaGxtNEluVlE?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPWnJGcDBzZWRFWXBZbGdfRnF2clpBV3BTYW5QNUQ4ZUl4bE8xM00zeENubmtrelZRUXowUVR2Yi05Q0EwbGJTeFdpTENyTHhvSjNfOFRiUUpUTGxZaUVIY182ZW8yM0RLWkdSQWhsa1RReEtKdUF2YlBfa1BJWF9yZmQ2ZGlETTByWkJ6Y2xUOVZyYXlPbGhUWmNfSXViUjNfbG85cDdXdXNvX3lGeXNabmZ2Z2xvd1BxUU9Ma21kcWdlRnRVVldKTmpmV2ljM2dJaGpXWVRrY0RLQ25HalFfaUt3c2wwejViTFVPX0FnTm9EMkJaY3U5MDdQOHFCSlVZSjlrU19DQ0hKeUNjc3Rj?oc=5",
       "published": "2026-11-24",
       "source": "Energía Estratégica",
       "topic": "company_news",
@@ -437,18 +427,18 @@
     },
     {
       "name": "Fiscal balance",
-      "ok": false,
-      "note": "HTTP Error 502: Bad Gateway"
+      "ok": true,
+      "note": ""
     },
     {
       "name": "Vaca Muerta oil",
       "ok": false,
-      "note": "No parsable official Vaca Muerta article: HTTP Error 502: Bad Gateway"
+      "note": "No parsable official Vaca Muerta article: Vaca Muerta oil rate not found"
     },
     {
       "name": "RIGI",
-      "ok": false,
-      "note": "The read operation timed out"
+      "ok": true,
+      "note": ""
     },
     {
       "name": "CAMMESA demand",
@@ -467,8 +457,8 @@
     },
     {
       "name": "News: vaca_muerta_oil",
-      "ok": true,
-      "note": "6 items"
+      "ok": false,
+      "note": "HTTP Error 429: Too Many Requests"
     },
     {
       "name": "News: rigi_investment",
