@@ -1,31 +1,31 @@
 {
   "version": 3,
   "mode": "auto",
-  "generated_at": "2026-12-23T01:23:08.183656Z",
+  "generated_at": "2026-12-24T01:27:42.376591Z",
   "scores": {
     "argentina": {
       "label": "Argentina",
-      "score": 71.2,
+      "score": 73.5,
       "confidence": 1.0
     },
     "vist": {
       "label": "VIST",
-      "score": 76.3,
+      "score": 76.9,
       "confidence": 1.0
     },
     "cepu": {
       "label": "CEPU",
-      "score": 63.5,
+      "score": 64.0,
       "confidence": 1.0
     },
     "pam": {
       "label": "PAM",
-      "score": 73.5,
+      "score": 74.1,
       "confidence": 1.0
     },
     "tgs": {
       "label": "TGS",
-      "score": 79.5,
+      "score": 80.0,
       "confidence": 1.0
     }
   },
@@ -33,6 +33,11 @@
     {
       "title": "BCRA reserves",
       "detail": "Official BCRA international reserves.",
+      "signal": "positive"
+    },
+    {
+      "title": "Vaca Muerta oil",
+      "detail": "YPF plans 600 additional Vaca Muerta wells for Argentina LNG expansion - Oil & Gas Journal",
       "signal": "positive"
     },
     {
@@ -97,11 +102,11 @@
       "id": "international_reserves",
       "theme": "MACRO · 15%",
       "label": "BCRA reserves",
-      "value": 51.83,
+      "value": 52.13,
       "unit": "USD bn",
-      "period": "2026-12-18",
-      "previous": 50.16,
-      "change": 3.33,
+      "period": "2026-12-21",
+      "previous": 48.56,
+      "change": 7.34,
       "change_unit": "% ~30d",
       "thesis_signal": "positive",
       "status": "fresh",
@@ -111,7 +116,6 @@
         "url": "https://api.bcra.gob.ar/estadisticas/v4.0/Monetarias/1"
       },
       "series": [
-        48.56,
         50.44,
         50.3,
         50.44,
@@ -140,7 +144,8 @@
         50.13,
         50.25,
         51.58,
-        51.83
+        51.83,
+        52.13
       ]
     },
     {
@@ -186,10 +191,10 @@
         "url": "https://www.argentina.gob.ar/noticias/la-produccion-de-petroleo-registro-otro-mes-de-crecimiento-en-julio"
       },
       "latest_event": {
-        "title": "Vista Energy wins Argentina’s tax breaks for $5.8 billion Vaca Muerta project - Mining.com",
-        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNb19ubFljb2tfNi1ackNxSE11TXBVbzIwd1FyUzh1ZkE2c3l5Q1FCakhqYTR3eHZsN3dYcHlEOHQ0dGZzc1RTQVhuQ2hVX2x0VzI1M1ZvN2hvOW83Qm5ITy0ySFZSUkJhc3FzcGcwRFJ3bm9qZVNEd1RFWndfR0NITUtBZFlQTFo5ZjlqQjRfYnJlZlZOY3E0UTgtWk9HaDBT?oc=5",
-        "published": "2026-12-21",
-        "source": "Mining.com",
+        "title": "YPF plans 600 additional Vaca Muerta wells for Argentina LNG expansion - Oil & Gas Journal",
+        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNWXJmSl9taFdSTWx3VWZkVGlkZ2p5U3FOTXBWQ2dxRGJ0SWNYOEJMWTVTU0NCYVdJSVdnbjdhMFJoSFFrX1MyLThTSFBYXzJhWERkLUtoby0zSXBYZ1BvWkxHbDhnZ2MzVkQ4anpJcHdVR0RIaTZubE50TW9CUjhkOE5zal84bDJZM2tLM2xySkdEa1NFWnd0dTk5Ty1ISkU2ZF9EeVpEalFkeEFRYmhZczFKMUVjeWM0b3ZvQXN0eGFKWWNxLWpJeGJvSG5idw?oc=5",
+        "published": "2026-12-23",
+        "source": "Oil & Gas Journal",
         "topic": "vaca_muerta_oil",
         "entities": []
       }
@@ -248,6 +253,36 @@
   ],
   "news": [
     {
+      "title": "Argentina greenlights $6 billion Vaca Muerta shale project - Upstream Online",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNWmRhVUZEeVJiM2dSWVFyOThCM0hEdXZJY05OZ2h2ZWh4V01xRjF1Q1JEc0o0TWtyTkt5d29ydGtpV1IyRERMYTBlNHZxVFhTUEhOQnZTb3VpVzRYSVQ3YnRyelVtVkZ3LUI2TTVpejhPT21sdjMtU2hKN1ZSMEQ5MHFnQVZkSHlNcDhFVVVUXzJWeVFvVVkydmRRdGtRX0o5X3A5R1AxcUNVZw?oc=5",
+      "published": "2026-12-23",
+      "source": "Upstream Online",
+      "topic": "company_news",
+      "entities": [
+        "VIST"
+      ]
+    },
+    {
+      "title": "Pampa Energía: Cheap Even With Argentina's Risk Premium - Seeking Alpha",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQUDJnUDFJdW02RGVkVlpFMm5pMGRlRnJtbkVHNlYtd2JjOGhKUktPZXJMTFA5WFpPdl9meVRiaTRsOHBzMG5OdmE5NmxWU0xjbTNtSjhEZTZBa19peklrY05MN0JibGNlZW1qNk9wZlRMQmcxQTRBNlZSVnFwSnRRTlROTWVpdzd4S1RqRWJSejFicVBNWF9kRw?oc=5",
+      "published": "2026-12-23",
+      "source": "Seeking Alpha",
+      "topic": "company_news",
+      "entities": [
+        "PAM"
+      ]
+    },
+    {
+      "title": "Central Puerto SA (CEPU): A Smart Investment or a Value Trap? An In-Depth Exploration - GuruFocus",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQaF9fRzdzNTRhWUNlbFJ0dHd2TXBxNzRUSElWdXdVcU9CdlhxOURwZU5idTBOcmZXMm5NMGQtVldyUkFaYnBab3BualkxYWdqSWt6bkpTUnRLQy1jV2ltRkM3QkdHQ2RVeXVidjVjd0xZVm56M1d3cTJsamhaNHc2NG41VXowWUg3elB0QjVoLWxGNjJMZUNmTDNBb2UzWG42N21UWU9la2lyYkIzWUdINVBoN20tRy1Cem1Z?oc=5",
+      "published": "2026-12-23",
+      "source": "GuruFocus",
+      "topic": "company_news",
+      "entities": [
+        "CEPU"
+      ]
+    },
+    {
       "title": "Vista Energy wins Argentina’s tax breaks for $5.8 billion Vaca Muerta project - Mining.com",
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNb19ubFljb2tfNi1ackNxSE11TXBVbzIwd1FyUzh1ZkE2c3l5Q1FCakhqYTR3eHZsN3dYcHlEOHQ0dGZzc1RTQVhuQ2hVX2x0VzI1M1ZvN2hvOW83Qm5ITy0ySFZSUkJhc3FzcGcwRFJ3bm9qZVNEd1RFWndfR0NITUtBZFlQTFo5ZjlqQjRfYnJlZlZOY3E0UTgtWk9HaDBT?oc=5",
       "published": "2026-12-21",
@@ -288,16 +323,6 @@
       ]
     },
     {
-      "title": "Trump Backs Milei With Up to $3.5 Billion for Vaca Muerta AI Campus as Argentina Works the G20 - Latin Times",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNTktYdmNKWTZ6Z1NVQldjTXp0em9CTFdjV3dfdU45MTdOOE1Nb1AxWnlpdHFVMGlya1paWEhTYzFLMGh2WThyeEM5XzIzZ2RKWm1MRWpDcGFIQmtjM3BHMTZLUEMwWmRLamVMSE9mWXozVXRkQ1kzSU1iNlo0MFczVDZB?oc=5",
-      "published": "2026-12-15",
-      "source": "Latin Times",
-      "topic": "company_news",
-      "entities": [
-        "PAM"
-      ]
-    },
-    {
       "title": "Neuquén opens bidding for 10 Vaca Muerta dry gas blocks - Oil & Gas Journal",
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQZ2lmc1A3WUlRYXBKZGxBZ0FxQ1liaDRCVmJRNS1Ydm9hbEZzVk5Lbk44M1JTMzBQb2kyUG5KbjhTNXROLWRNN2V5aDk2RmZMY3pfZXlWdlFld0RqZ1R1RVVKeEd5bzNVRU1fUnJoQWRTMTl6R2NicFJPME90dGFYT2lmSmRPLS1kYzNBRV9qLW9DNm1WR3J5cFEzZkhsTk8zeVpEZFVpdlJtQQ?oc=5",
       "published": "2026-12-15",
@@ -305,16 +330,6 @@
       "topic": "company_news",
       "entities": [
         "TGS"
-      ]
-    },
-    {
-      "title": "Inside the Vaca Muerta oil boom: the companies, owners and billions at stake - Buenos Aires Times",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPdjZzRm9mNG95REJySHR6QjhLNkI3ZnRzRjhIcGNET1RiNklhcmVEOThCQzdQQmdLb2tGSlc2MW1ob00wWk9lc3o2dkprNVA5MDBxSXNGVlllRHd2bU5STlNEV3hKamJhd0RjMVlRNHVXUjVOSHQzZDVIUjBZLUNydGZqcVB2SHFmTnNKeWlXb3BvM21BQ3ZjeDlYbDRBN2pUWG0wc1J3STNYT1NRZm5BR3dMd1M0d2pXUDJ6S01DNWlWZ9IBxwFBVV95cUxPVXVyVHl1dFFhdDRyNVRHX183VjRPcVFsYU80RzdRcGNsYnp6TnZOQ3pHNmpnMVpCMHBaU1NiQkhrRENUOXRZOEluTHFKODA1M0V5TGNmSUxmMVVoVFhhTldVLVVBM1ZjclE1eWMtbXNFZlQ1TGNPcDhpeFEtTTc2NEc2emFabGdXWFBfdmNURmFHdzgwamN2XzZZaDI5clZXM2lFU1pGdzU2VE41UmRSaW1IeWZzVXhpOElzME9aYl9abzZkcUFF?oc=5",
-      "published": "2026-12-12",
-      "source": "Buenos Aires Times",
-      "topic": "company_news",
-      "entities": [
-        "VIST"
       ]
     },
     {
@@ -342,16 +357,6 @@
       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNUkVsRDhMVUVQWUdKSzJLU0tFS0VzS25jWDFTRG9sTEZlUlV4WVdFMFczZHFEYVlOMlRfbXRBbUR5OHpZWmNNblZxd2o2Q0hiOERRT09YN1JjTW52bm51clltUjQ5ZElLUlRlVmQ5X1FFaUEyTlczWVNMdWxuNlNHOWhMcGx4ZzdSLTNLTjFPeXJrdw?oc=5",
       "published": "2026-11-26",
       "source": "BNamericas",
-      "topic": "company_news",
-      "entities": [
-        "CEPU"
-      ]
-    },
-    {
-      "title": "Argentina: ENReGE authorized access to the transport capacity of three battery projects totaling 264 MW in the AMBA - Energía Estratégica",
-      "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPWnJGcDBzZWRFWXBZbGdfRnF2clpBV3BTYW5QNUQ4ZUl4bE8xM00zeENubmtrelZRUXowUVR2Yi05Q0EwbGJTeFdpTENyTHhvSjNfOFRiUUpUTGxZaUVIY182ZW8yM0RLWkdSQWhsa1RReEtKdUF2YlBfa1BJWF9yZmQ2ZGlETTByWkJ6Y2xUOVZyYXlPbGhUWmNfSXViUjNfbG85cDdXdXNvX3lGeXNabmZ2Z2xvd1BxUU9Ma21kcWdlRnRVVldKTmpmV2ljM2dJaGpXWVRrY0RLQ25HalFfaUt3c2wwejViTFVPX0FnTm9EMkJaY3U5MDdQOHFCSlVZSjlrU19DQ0hKeUNjc3Rj?oc=5",
-      "published": "2026-11-24",
-      "source": "Energía Estratégica",
       "topic": "company_news",
       "entities": [
         "CEPU"
@@ -457,8 +462,8 @@
     },
     {
       "name": "News: vaca_muerta_oil",
-      "ok": false,
-      "note": "HTTP Error 429: Too Many Requests"
+      "ok": true,
+      "note": "6 items"
     },
     {
       "name": "News: rigi_investment",
