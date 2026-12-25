@@ -1,31 +1,31 @@
 {
   "version": 3,
   "mode": "auto",
-  "generated_at": "2026-12-24T01:27:42.376591Z",
+  "generated_at": "2026-12-25T01:18:38.035659Z",
   "scores": {
     "argentina": {
       "label": "Argentina",
-      "score": 73.5,
+      "score": 71.2,
       "confidence": 1.0
     },
     "vist": {
       "label": "VIST",
-      "score": 76.9,
+      "score": 76.3,
       "confidence": 1.0
     },
     "cepu": {
       "label": "CEPU",
-      "score": 64.0,
+      "score": 63.5,
       "confidence": 1.0
     },
     "pam": {
       "label": "PAM",
-      "score": 74.1,
+      "score": 73.5,
       "confidence": 1.0
     },
     "tgs": {
       "label": "TGS",
-      "score": 80.0,
+      "score": 79.5,
       "confidence": 1.0
     }
   },
@@ -36,8 +36,8 @@
       "signal": "positive"
     },
     {
-      "title": "Vaca Muerta oil",
-      "detail": "YPF plans 600 additional Vaca Muerta wells for Argentina LNG expansion - Oil & Gas Journal",
+      "title": "RIGI approved investment",
+      "detail": "Argentina passes 'Super Rigi' incentives bill for AI data centre investment - Telecompaper",
       "signal": "positive"
     },
     {
@@ -102,11 +102,11 @@
       "id": "international_reserves",
       "theme": "MACRO · 15%",
       "label": "BCRA reserves",
-      "value": 52.13,
+      "value": 52.12,
       "unit": "USD bn",
-      "period": "2026-12-21",
-      "previous": 48.56,
-      "change": 7.34,
+      "period": "2026-12-22",
+      "previous": 50.44,
+      "change": 3.32,
       "change_unit": "% ~30d",
       "thesis_signal": "positive",
       "status": "fresh",
@@ -116,7 +116,6 @@
         "url": "https://api.bcra.gob.ar/estadisticas/v4.0/Monetarias/1"
       },
       "series": [
-        50.44,
         50.3,
         50.44,
         49.59,
@@ -145,7 +144,8 @@
         50.25,
         51.58,
         51.83,
-        52.13
+        52.13,
+        52.12
       ]
     },
     {
@@ -217,10 +217,10 @@
       },
       "project_count": 16,
       "latest_event": {
-        "title": "Argentina's Senate approves amended Super RIGI incentive regime for investments over US$1bn - BNamericas",
-        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPN3I3T21OblVhNHRoLWVoc2I0c29hMUpmcFg0Q245cE1vZ3dBZTFfY2xQdTc0Y0VEek56Wll5MmZoLXVYeGk5V1lrWFBYTGZ3T0FVYlgwTmRQM0JlY2FaSlBlSkVHTHFuX1h5YnFkUl9PSmZDTGV0NnlkRFpuOTN6a1dIenY5TW9zWkhfSEFTbHBOVHR4ZjRxdmlORWJCWG9OWHJzVWdmMXcxMVZOT3VVaGNUendacDY0bGtQd2drUW9idw?oc=5",
-        "published": "2026-12-18",
-        "source": "BNamericas",
+        "title": "Argentina passes 'Super Rigi' incentives bill for AI data centre investment - Telecompaper",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOZzRuTFRaSndNMVJ3U0J6cnhWVVd0OHhLTm9PbC1zcWxDN3dhODhVb1h1eVFaMGYtOGUzVVVjeXh6N1dmNzRLWFc3WjVfTDhjRFhfbEE1ZEhGREpSd0VJZmVyNVdYOU9xenFLUEdDTml3ZGt4WldEVmNKLU9FY3ZldEZZbFgwd0FDR2Z5bVpjUnFtSjY4SnJBSFY4NWo4bXNyZFVQZGtZT0JsR21TQ1lJRzlhSmU1R3M?oc=5",
+        "published": "2026-12-24",
+        "source": "Telecompaper",
         "topic": "rigi_investment",
         "entities": []
       }
@@ -263,6 +263,16 @@
       ]
     },
     {
+      "title": "Vista Energy wins approval for $5.8B Vaca Muerta shale project (VIST:NYSE) - Seeking Alpha",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNenhDUFFnaS1qMjBWaVJlSG05UEJfUnl3c0NQQW1jSzB5TEFCYklMRFQ2UXl2NlN0aXpORkQtUlcxdXZraWRuVlVhV1BLR0d3Ulh5SUtXbTVESF93NWJEUkFLSmFVSGFFaEh4T29lVHRCd3VnSmMzTXpxdUxWcTJQRXhaeFdVRHVPQmt0a3BJZk81SGU0Z0gyUzM2OV94dVRX?oc=5",
+      "published": "2026-12-23",
+      "source": "Seeking Alpha",
+      "topic": "company_news",
+      "entities": [
+        "VIST"
+      ]
+    },
+    {
       "title": "Pampa Energía: Cheap Even With Argentina's Risk Premium - Seeking Alpha",
       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQUDJnUDFJdW02RGVkVlpFMm5pMGRlRnJtbkVHNlYtd2JjOGhKUktPZXJMTFA5WFpPdl9meVRiaTRsOHBzMG5OdmE5NmxWU0xjbTNtSjhEZTZBa19peklrY05MN0JibGNlZW1qNk9wZlRMQmcxQTRBNlZSVnFwSnRRTlROTWVpdzd4S1RqRWJSejFicVBNWF9kRw?oc=5",
       "published": "2026-12-23",
@@ -273,30 +283,10 @@
       ]
     },
     {
-      "title": "Central Puerto SA (CEPU): A Smart Investment or a Value Trap? An In-Depth Exploration - GuruFocus",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQaF9fRzdzNTRhWUNlbFJ0dHd2TXBxNzRUSElWdXdVcU9CdlhxOURwZU5idTBOcmZXMm5NMGQtVldyUkFaYnBab3BualkxYWdqSWt6bkpTUnRLQy1jV2ltRkM3QkdHQ2RVeXVidjVjd0xZVm56M1d3cTJsamhaNHc2NG41VXowWUg3elB0QjVoLWxGNjJMZUNmTDNBb2UzWG42N21UWU9la2lyYkIzWUdINVBoN20tRy1Cem1Z?oc=5",
-      "published": "2026-12-23",
-      "source": "GuruFocus",
-      "topic": "company_news",
-      "entities": [
-        "CEPU"
-      ]
-    },
-    {
       "title": "Vista Energy wins Argentina’s tax breaks for $5.8 billion Vaca Muerta project - Mining.com",
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNb19ubFljb2tfNi1ackNxSE11TXBVbzIwd1FyUzh1ZkE2c3l5Q1FCakhqYTR3eHZsN3dYcHlEOHQ0dGZzc1RTQVhuQ2hVX2x0VzI1M1ZvN2hvOW83Qm5ITy0ySFZSUkJhc3FzcGcwRFJ3bm9qZVNEd1RFWndfR0NITUtBZFlQTFo5ZjlqQjRfYnJlZlZOY3E0UTgtWk9HaDBT?oc=5",
       "published": "2026-12-21",
       "source": "Mining.com",
-      "topic": "company_news",
-      "entities": [
-        "VIST"
-      ]
-    },
-    {
-      "title": "Argentina Approves Vista Energy's $5.8 Billion Investment Plan For Vaca Muerta - TradingView",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNSFdsMXo3d2pya3otYTV0RlJYaElac1pQQnpha3UwSERfWmE2T0lLbXcxb2JZS1ZId2tiZF8wOUJobksyZUt0VlJTSEY0QldjSk9CUktXQnk0OWZMdnZHQzVCWmRSNWc0X3Bmb0FGSnYtb0tqLVVtX3pweXNzUG9hOFc0VVFrMHQ2bEg3NUxKWEp6M281RXcwWUtRTXAxdnUyTXo5S3ZiQkhtSFZhU2pPYXBERHV0YU5YR2xTZFR6WjFXTktnWnhQSU5JYU95QWctMkxPWFFNdFVBMEdqM3dNcw?oc=5",
-      "published": "2026-12-21",
-      "source": "TradingView",
       "topic": "company_news",
       "entities": [
         "VIST"
@@ -313,10 +303,30 @@
       ]
     },
     {
+      "title": "Companies Speed Up Their Entry Into Argentina's Wholesale Power Market: 706 New Agents So Far in 2026, 19.9% More Than in 2025 - Shale24",
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPYnlOT0pBUklZSzBVZTNoQzE0TlZhMGM0VDZ3WlBCWEp4LTE0VThMTjlFVWtQMV9vRnlqMHp5TUhrRW45TURrRmhTejQ5VE5WdFdlbC1mY1VKSWw3dzJqb050OEJMamNpSUhGcV9UTkN1amdveFd6NHNrSlNvdmh1WDRjOVlfM3lDd2xYLW5KcktqUTJSV0drLUJhX1RCR1ZQbG90WmJKNGx3RnV1TnlXRU1XaG5EWmdjb054c0ltN0tFSFg2dHZIVk5VMlVBWnprX3p2VWx3MlBveWJfNy1lcy1pdGhmVU04UGdyVFlrQl96QdIB9wFBVV95cUxOdy1PbEFNNkRZZjQtSnBKZ0dISHpuREJZeEZsS0RRczBFM3FwblUzTUNUT2YtM0JOOUh6RTFINk83QkZBSmc2VjZDUzk1MXBncmc3UnZXWDVhU1B4SlZaM2hHV0h4bWlMSThRRXdtTjI4OTlJSHkwRlRhbE9MUU9XTnczUjRHTldqV01xTkF4WUZUMHJzbGJLVW4tN00tOF9TZEtoTW9tdkNHYmlxTW1kZzAxVnR3SGsxWnEyalFCVURuSzFoeDJQYV9OaDhtUkxLc0N1NWlJX1Nta2lDUFhnREtUaDRjU2tUbkVQTmJRd080aEdCTkpR?oc=5",
+      "published": "2026-12-18",
+      "source": "Shale24",
+      "topic": "company_news",
+      "entities": [
+        "CEPU"
+      ]
+    },
+    {
       "title": "Pampa Builds Its Data Center Entry Around Loma La Lata: 780 MW Next to Vaca Muerta Gas and a Company of Its Own to Run Them - Shale24",
       "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPNU5qM2FhcEJYMV9QdGdyTWNwdHRyMkR4dlVJUVUtUEgyZzNWQWpHWEFtQk5MclJVNFpNcWVyeS1hWlVDLUZVdXZpOGU2NUxHVWdPNEdGcXRpM2dXcjMtLXR5NVBBM3Y3M2ZtU1VtN2tKdzZWWkpXSU9uNkJwVnNQTGVGQ2N5bnU3cGRQRWRQZGxBRDU4eENqSl9lcFNFMUROZDB5dC01RWdubHk3S3ZNdUlyU0w5VTZkX0p6OE5pWThjemcycUJNdEdqem12c1h5SzlESktENmdhZ3oydlJJcXpPSFdORjMtUHNwatIB8gFBVV95cUxQSVVwQmVrUExKcG9UY3hQX2NJWjRvZm1EQjQ4V3NXODFuQ3JMQ1FzUENIcnBCanpYanI4dEVYSVE4RTRPbEhOQVh0VGc5QUo4RE9pUk9QY0xoeHZjanBQcHJTb3J4N3dFVFdzVjBBVDZibUltZ0huaUpodTZmOE5qODRScGxSMk1DVTZ0MFdjQldtMG9MclMtOVB0cy1WYVV5bjZnRVd4bzhvb3FwVnZXakNCcjlTdTVRU0FnWXVPSWY0dUJWYVlvMGlEd0N0NUV0cm53bmFuYXN6TG8yMl9xcVFfUDZrdS1jNmdBNFk2SWpOZw?oc=5",
       "published": "2026-12-17",
       "source": "Shale24",
+      "topic": "company_news",
+      "entities": [
+        "TGS"
+      ]
+    },
+    {
+      "title": "Trump Backs Milei With Up to $3.5 Billion for Vaca Muerta AI Campus as Argentina Works the G20 - Latin Times",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNTktYdmNKWTZ6Z1NVQldjTXp0em9CTFdjV3dfdU45MTdOOE1Nb1AxWnlpdHFVMGlya1paWEhTYzFLMGh2WThyeEM5XzIzZ2RKWm1MRWpDcGFIQmtjM3BHMTZLUEMwWmRLamVMSE9mWXozVXRkQ1kzSU1iNlo0MFczVDZB?oc=5",
+      "published": "2026-12-15",
+      "source": "Latin Times",
       "topic": "company_news",
       "entities": [
         "PAM"
