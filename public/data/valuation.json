@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T01:18:39.658628Z",
+  "generated_at": "2026-12-26T01:11:11.940252Z",
   "source": "StockAnalysis / S&P Global Market Intelligence",
   "source_note": "価格・倍率は市場や決算で変わります。取得失敗時は直前の値を残し、stale表示にします。",
   "stocks": {
@@ -53,10 +53,10 @@
       "price": 29.67,
       "market_cap_b": 3.94,
       "enterprise_value_b": 3.75,
-      "pe": 12.23,
+      "pe": 12.2,
       "forward_pe": 11.77,
       "ev_ebitda": 5.75,
-      "p_fcf": 212.96,
+      "p_fcf": 212.52,
       "debt_ebitda": 2.01,
       "change_52w": -22.49,
       "status": "fresh",

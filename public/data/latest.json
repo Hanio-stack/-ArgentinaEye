@@ -1,7 +1,7 @@
 {
   "version": 3,
   "mode": "auto",
-  "generated_at": "2026-12-25T01:18:38.035659Z",
+  "generated_at": "2026-12-26T01:10:39.135974Z",
   "scores": {
     "argentina": {
       "label": "Argentina",
@@ -31,18 +31,18 @@
   },
   "today": [
     {
-      "title": "BCRA reserves",
-      "detail": "Official BCRA international reserves.",
+      "title": "Primary fiscal balance",
+      "detail": "Official SPN primary balance: ARS 2,025,404 million.",
       "signal": "positive"
     },
     {
       "title": "RIGI approved investment",
-      "detail": "Argentina passes 'Super Rigi' incentives bill for AI data centre investment - Telecompaper",
+      "detail": "16 approved RIGI projects; official committed investment total.",
       "signal": "positive"
     },
     {
-      "title": "Big Money",
-      "detail": "Shale Oil Now Makes Up 72% of Argentina's Crude Output, Data Shows - Crude Oil Prices Today | OilPrice.com",
+      "title": "Power demand / reform",
+      "detail": "CAMMESA monthly system report published for 2026-11; live MW endpoint unavailable this run.",
       "signal": "neutral"
     }
   ],
@@ -163,14 +163,6 @@
       "source": {
         "name": "Ministerio de Economía · Política Fiscal",
         "url": "https://www.argentina.gob.ar/economia/politicafiscal"
-      },
-      "latest_event": {
-        "title": "Three years on, Milei's economic model under scrutiny - Buenos Aires Times",
-        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQSHFRaVI1T296cVc3cjlQWExtaHQ1ZENHd3k5RVNCeTczRWNkaWhfZ0hXcjdSLXFNRXotOF9rbUUwTjFRWExYM0thYm5XT2JRSG9QRXVPYnMxMUdmYV9xa0ZEbGlJel9JZklvWTJTd21XOWJHOUE0OWI1Z0pFMmtFdGZQNVpvaC1ibzVvb3Y2YkNRY292LTlNUmFEYm1jd9IBowFBVV95cUxNOG95eGM1XzRvV2k1NmU4MHU2MkxHTmRfb2pXbTZOa0ktQW1rc2UwNllINlRQdUJsTlRDLXB3b0h3WmRYZFVBQkhCeWM0YkZDNlZfQ1VVT1A0elpNYTF6MDRpUWhvT1dHU0pOdXRBQ0tSWTZLbVZ3SFBMc2ticW5Rb1RfaDlwRGhmNzJpZm9Jb3VmSDBpWVZWS3p0WjdIUE9WTE5B?oc=5",
-        "published": "2026-12-10",
-        "source": "Buenos Aires Times",
-        "topic": "fiscal_balance",
-        "entities": []
       }
     },
     {
@@ -215,15 +207,7 @@
         "name": "Ministerio de Economía · RIGI",
         "url": "https://www.argentina.gob.ar/noticias/el-ministerio-de-economia-lanzo-una-web-oficial-con-la-informacion-de-los-proyectos-del"
       },
-      "project_count": 16,
-      "latest_event": {
-        "title": "Argentina passes 'Super Rigi' incentives bill for AI data centre investment - Telecompaper",
-        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOZzRuTFRaSndNMVJ3U0J6cnhWVVd0OHhLTm9PbC1zcWxDN3dhODhVb1h1eVFaMGYtOGUzVVVjeXh6N1dmNzRLWFc3WjVfTDhjRFhfbEE1ZEhGREpSd0VJZmVyNVdYOU9xenFLUEdDTml3ZGt4WldEVmNKLU9FY3ZldEZZbFgwd0FDR2Z5bVpjUnFtSjY4SnJBSFY4NWo4bXNyZFVQZGtZT0JsR21TQ1lJRzlhSmU1R3M?oc=5",
-        "published": "2026-12-24",
-        "source": "Telecompaper",
-        "topic": "rigi_investment",
-        "entities": []
-      }
+      "project_count": 16
     },
     {
       "id": "electricity",
@@ -240,14 +224,6 @@
       "source": {
         "name": "CAMMESA monthly report",
         "url": "https://cammesaweb.cammesa.com/informe-sintesis-mensual/"
-      },
-      "latest_event": {
-        "title": "YPF Luz, Power Generation Company in Argentina, Files for NYSE IPO - TradingView",
-        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxON25EcDhYOHM4ZkFzenpmSkVLXzF6aTRJQW1Xd2FvNWxBXzlPTFVVMDhoMkhUWmxRM0ZZR0M3SEhmd3JnRXBkc0lsLUNaLVdmaU9URzZoeFpiRVoyeVl0RzFVcUJpS0wtY01jM2hjOEU3MkRNZllMekh0SUVYSDdtODN6VXRuR0dTNlJURTlaU3BfdVZocUxuTXhWWmJ2UjhjMF96UjVQVkE4aV9JYU1xNURBMmlfMjhxS3dDbktLOFhNM1k4?oc=5",
-        "published": "2026-07-13",
-        "source": "TradingView",
-        "topic": "electricity",
-        "entities": []
       }
     }
   ],
@@ -462,53 +438,53 @@
     },
     {
       "name": "News: politics",
-      "ok": true,
-      "note": "6 items"
+      "ok": false,
+      "note": "HTTP Error 503: Service Unavailable"
     },
     {
       "name": "News: fiscal_balance",
-      "ok": true,
-      "note": "6 items"
+      "ok": false,
+      "note": "HTTP Error 503: Service Unavailable"
     },
     {
       "name": "News: vaca_muerta_oil",
-      "ok": true,
-      "note": "6 items"
+      "ok": false,
+      "note": "HTTP Error 503: Service Unavailable"
     },
     {
       "name": "News: rigi_investment",
-      "ok": true,
-      "note": "6 items"
+      "ok": false,
+      "note": "HTTP Error 503: Service Unavailable"
     },
     {
       "name": "News: electricity",
-      "ok": true,
-      "note": "6 items"
+      "ok": false,
+      "note": "HTTP Error 503: Service Unavailable"
     },
     {
       "name": "News: big_money",
-      "ok": true,
-      "note": "6 items"
+      "ok": false,
+      "note": "HTTP Error 503: Service Unavailable"
     },
     {
       "name": "Stock news: VIST",
-      "ok": true,
-      "note": "3 items"
+      "ok": false,
+      "note": "HTTP Error 503: Service Unavailable"
     },
     {
       "name": "Stock news: PAM",
-      "ok": true,
-      "note": "3 items"
+      "ok": false,
+      "note": "HTTP Error 503: Service Unavailable"
     },
     {
       "name": "Stock news: CEPU",
-      "ok": true,
-      "note": "3 items"
+      "ok": false,
+      "note": "HTTP Error 503: Service Unavailable"
     },
     {
       "name": "Stock news: TGS",
-      "ok": true,
-      "note": "3 items"
+      "ok": false,
+      "note": "HTTP Error 503: Service Unavailable"
     }
   ],
   "stock_watch": [
