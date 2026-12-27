@@ -1,7 +1,7 @@
 {
   "version": 3,
   "mode": "auto",
-  "generated_at": "2026-12-26T01:10:39.135974Z",
+  "generated_at": "2026-12-27T00:44:50.411320Z",
   "scores": {
     "argentina": {
       "label": "Argentina",
@@ -32,17 +32,22 @@
   "today": [
     {
       "title": "Primary fiscal balance",
-      "detail": "Official SPN primary balance: ARS 2,025,404 million.",
+      "detail": "Three years on, Milei's economic model under scrutiny - Buenos Aires Times",
       "signal": "positive"
     },
     {
       "title": "RIGI approved investment",
-      "detail": "16 approved RIGI projects; official committed investment total.",
+      "detail": "Argentina's Senate approves amended Super RIGI incentive regime for investments over US$1bn - BNamericas",
       "signal": "positive"
     },
     {
       "title": "Power demand / reform",
-      "detail": "CAMMESA monthly system report published for 2026-11; live MW endpoint unavailable this run.",
+      "detail": "YPF Luz, Power Generation Company in Argentina, Files for NYSE IPO - TradingView",
+      "signal": "neutral"
+    },
+    {
+      "title": "Big Money",
+      "detail": "Shale Oil Now Makes Up 72% of Argentina's Crude Output, Data Shows - Crude Oil Prices Today | OilPrice.com",
       "signal": "neutral"
     }
   ],
@@ -163,6 +168,14 @@
       "source": {
         "name": "Ministerio de Economía · Política Fiscal",
         "url": "https://www.argentina.gob.ar/economia/politicafiscal"
+      },
+      "latest_event": {
+        "title": "Three years on, Milei's economic model under scrutiny - Buenos Aires Times",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQSHFRaVI1T296cVc3cjlQWExtaHQ1ZENHd3k5RVNCeTczRWNkaWhfZ0hXcjdSLXFNRXotOF9rbUUwTjFRWExYM0thYm5XT2JRSG9QRXVPYnMxMUdmYV9xa0ZEbGlJel9JZklvWTJTd21XOWJHOUE0OWI1Z0pFMmtFdGZQNVpvaC1ibzVvb3Y2YkNRY292LTlNUmFEYm1jd9IBowFBVV95cUxNOG95eGM1XzRvV2k1NmU4MHU2MkxHTmRfb2pXbTZOa0ktQW1rc2UwNllINlRQdUJsTlRDLXB3b0h3WmRYZFVBQkhCeWM0YkZDNlZfQ1VVT1A0elpNYTF6MDRpUWhvT1dHU0pOdXRBQ0tSWTZLbVZ3SFBMc2ticW5Rb1RfaDlwRGhmNzJpZm9Jb3VmSDBpWVZWS3p0WjdIUE9WTE5B?oc=5",
+        "published": "2026-12-10",
+        "source": "Buenos Aires Times",
+        "topic": "fiscal_balance",
+        "entities": []
       }
     },
     {
@@ -207,7 +220,15 @@
         "name": "Ministerio de Economía · RIGI",
         "url": "https://www.argentina.gob.ar/noticias/el-ministerio-de-economia-lanzo-una-web-oficial-con-la-informacion-de-los-proyectos-del"
       },
-      "project_count": 16
+      "project_count": 16,
+      "latest_event": {
+        "title": "Argentina's Senate approves amended Super RIGI incentive regime for investments over US$1bn - BNamericas",
+        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPN3I3T21OblVhNHRoLWVoc2I0c29hMUpmcFg0Q245cE1vZ3dBZTFfY2xQdTc0Y0VEek56Wll5MmZoLXVYeGk5V1lrWFBYTGZ3T0FVYlgwTmRQM0JlY2FaSlBlSkVHTHFuX1h5YnFkUl9PSmZDTGV0NnlkRFpuOTN6a1dIenY5TW9zWkhfSEFTbHBOVHR4ZjRxdmlORWJCWG9OWHJzVWdmMXcxMVZOT3VVaGNUendacDY0bGtQd2drUW9idw?oc=5",
+        "published": "2026-12-18",
+        "source": "BNamericas",
+        "topic": "rigi_investment",
+        "entities": []
+      }
     },
     {
       "id": "electricity",
@@ -224,6 +245,14 @@
       "source": {
         "name": "CAMMESA monthly report",
         "url": "https://cammesaweb.cammesa.com/informe-sintesis-mensual/"
+      },
+      "latest_event": {
+        "title": "YPF Luz, Power Generation Company in Argentina, Files for NYSE IPO - TradingView",
+        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxON25EcDhYOHM4ZkFzenpmSkVLXzF6aTRJQW1Xd2FvNWxBXzlPTFVVMDhoMkhUWmxRM0ZZR0M3SEhmd3JnRXBkc0lsLUNaLVdmaU9URzZoeFpiRVoyeVl0RzFVcUJpS0wtY01jM2hjOEU3MkRNZllMekh0SUVYSDdtODN6VXRuR0dTNlJURTlaU3BfdVZocUxuTXhWWmJ2UjhjMF96UjVQVkE4aV9JYU1xNURBMmlfMjhxS3dDbktLOFhNM1k4?oc=5",
+        "published": "2026-07-13",
+        "source": "TradingView",
+        "topic": "electricity",
+        "entities": []
       }
     }
   ],
@@ -233,16 +262,6 @@
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNWmRhVUZEeVJiM2dSWVFyOThCM0hEdXZJY05OZ2h2ZWh4V01xRjF1Q1JEc0o0TWtyTkt5d29ydGtpV1IyRERMYTBlNHZxVFhTUEhOQnZTb3VpVzRYSVQ3YnRyelVtVkZ3LUI2TTVpejhPT21sdjMtU2hKN1ZSMEQ5MHFnQVZkSHlNcDhFVVVUXzJWeVFvVVkydmRRdGtRX0o5X3A5R1AxcUNVZw?oc=5",
       "published": "2026-12-23",
       "source": "Upstream Online",
-      "topic": "company_news",
-      "entities": [
-        "VIST"
-      ]
-    },
-    {
-      "title": "Vista Energy wins approval for $5.8B Vaca Muerta shale project (VIST:NYSE) - Seeking Alpha",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNenhDUFFnaS1qMjBWaVJlSG05UEJfUnl3c0NQQW1jSzB5TEFCYklMRFQ2UXl2NlN0aXpORkQtUlcxdXZraWRuVlVhV1BLR0d3Ulh5SUtXbTVESF93NWJEUkFLSmFVSGFFaEh4T29lVHRCd3VnSmMzTXpxdUxWcTJQRXhaeFdVRHVPQmt0a3BJZk81SGU0Z0gyUzM2OV94dVRX?oc=5",
-      "published": "2026-12-23",
-      "source": "Seeking Alpha",
       "topic": "company_news",
       "entities": [
         "VIST"
@@ -259,6 +278,16 @@
       ]
     },
     {
+      "title": "Central Puerto SA (CEPU): A Smart Investment or a Value Trap? An In-Depth Exploration - GuruFocus",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQaF9fRzdzNTRhWUNlbFJ0dHd2TXBxNzRUSElWdXdVcU9CdlhxOURwZU5idTBOcmZXMm5NMGQtVldyUkFaYnBab3BualkxYWdqSWt6bkpTUnRLQy1jV2ltRkM3QkdHQ2RVeXVidjVjd0xZVm56M1d3cTJsamhaNHc2NG41VXowWUg3elB0QjVoLWxGNjJMZUNmTDNBb2UzWG42N21UWU9la2lyYkIzWUdINVBoN20tRy1Cem1Z?oc=5",
+      "published": "2026-12-23",
+      "source": "GuruFocus",
+      "topic": "company_news",
+      "entities": [
+        "CEPU"
+      ]
+    },
+    {
       "title": "Vista Energy wins Argentina’s tax breaks for $5.8 billion Vaca Muerta project - Mining.com",
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNb19ubFljb2tfNi1ackNxSE11TXBVbzIwd1FyUzh1ZkE2c3l5Q1FCakhqYTR3eHZsN3dYcHlEOHQ0dGZzc1RTQVhuQ2hVX2x0VzI1M1ZvN2hvOW83Qm5ITy0ySFZSUkJhc3FzcGcwRFJ3bm9qZVNEd1RFWndfR0NITUtBZFlQTFo5ZjlqQjRfYnJlZlZOY3E0UTgtWk9HaDBT?oc=5",
       "published": "2026-12-21",
@@ -269,23 +298,13 @@
       ]
     },
     {
-      "title": "Pampa Energía: 3 Key Takeaways for Long-Term Investors - Nasdaq",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOQ0gwYVRwbGxaODlWZ1p2Ny10T2tWT1BHZi1pSHBCUENNSnZtOVIyV1B6U1BTTlBBaHRVVG94c0ExNGVaX05mMUI2bHpDdmpJNTEzYmpkdTl2MlV0MXJtYlZUWkl0Q3pxY0xYM1QyU3JSSXB5a2wwUENlZThFc1dYbDU0cmpKZEE4?oc=5",
-      "published": "2026-12-19",
-      "source": "Nasdaq",
+      "title": "Vista Energy Secures Tax Breaks for Massive Vaca Muerta Project - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPaVBQbXJGT0k0ZlV3Y3llSkFvd1RXdFRQNEZYZW9CbV9jYnY4dThrY0J2WF8xV0JWQ1BHZDVnVGo0S2tBS25TamdyZmZlRmVoSFd0SzVFbFpTenBWT3l3ZTRqNk1iSVdqd05sTjNiUjIxYVlnZnFCcm9mc01JMURMeVM2S21WTVkwWkpYZDROc2ZUQQ?oc=5",
+      "published": "2026-12-21",
+      "source": "Yahoo Finance",
       "topic": "company_news",
       "entities": [
-        "PAM"
-      ]
-    },
-    {
-      "title": "Companies Speed Up Their Entry Into Argentina's Wholesale Power Market: 706 New Agents So Far in 2026, 19.9% More Than in 2025 - Shale24",
-      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPYnlOT0pBUklZSzBVZTNoQzE0TlZhMGM0VDZ3WlBCWEp4LTE0VThMTjlFVWtQMV9vRnlqMHp5TUhrRW45TURrRmhTejQ5VE5WdFdlbC1mY1VKSWw3dzJqb050OEJMamNpSUhGcV9UTkN1amdveFd6NHNrSlNvdmh1WDRjOVlfM3lDd2xYLW5KcktqUTJSV0drLUJhX1RCR1ZQbG90WmJKNGx3RnV1TnlXRU1XaG5EWmdjb054c0ltN0tFSFg2dHZIVk5VMlVBWnprX3p2VWx3MlBveWJfNy1lcy1pdGhmVU04UGdyVFlrQl96QdIB9wFBVV95cUxOdy1PbEFNNkRZZjQtSnBKZ0dISHpuREJZeEZsS0RRczBFM3FwblUzTUNUT2YtM0JOOUh6RTFINk83QkZBSmc2VjZDUzk1MXBncmc3UnZXWDVhU1B4SlZaM2hHV0h4bWlMSThRRXdtTjI4OTlJSHkwRlRhbE9MUU9XTnczUjRHTldqV01xTkF4WUZUMHJzbGJLVW4tN00tOF9TZEtoTW9tdkNHYmlxTW1kZzAxVnR3SGsxWnEyalFCVURuSzFoeDJQYV9OaDhtUkxLc0N1NWlJX1Nta2lDUFhnREtUaDRjU2tUbkVQTmJRd080aEdCTkpR?oc=5",
-      "published": "2026-12-18",
-      "source": "Shale24",
-      "topic": "company_news",
-      "entities": [
-        "CEPU"
+        "VIST"
       ]
     },
     {
@@ -295,7 +314,7 @@
       "source": "Shale24",
       "topic": "company_news",
       "entities": [
-        "TGS"
+        "PAM"
       ]
     },
     {
@@ -319,6 +338,16 @@
       ]
     },
     {
+      "title": "Argentina seeks buyers for Enarsa power plant stakes - BNamericas",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPRzlRNGtGVjBMM1Z1c1phQWw1Qm12bjZBOWhmRFZfa3JwR2FLbjJrN2N2M015VlNJd0wyQ3RPNXdmSHlxQ2JBbUxoSzBPUjRqR0YtWGhyQXFXUnR5TVZOX0dCLUpiRlJwQnRTSno2Y2twbEh0ekhaX3l1VXlvUVlqMVVBWjJTb296V1BCbE9UYm04eFZPdHc?oc=5",
+      "published": "2026-12-12",
+      "source": "BNamericas",
+      "topic": "company_news",
+      "entities": [
+        "CEPU"
+      ]
+    },
+    {
       "title": "Can PAM Sustain Its Power Margin Gains Under Argentina's New Rules? - Nasdaq",
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPLXdvbFhfSG5JMXpyN1VrUlRXY2dFa0ExcTY4V1p2VVJRSWdkQ1EzTDV1WjFMa2ZxSlFya3ZXVU55LV8yYlpKOFdyQnZyMzJGV1d5QklOZmtQdjVNcU1BX0gwX0daRm5xeVRNWmdOTXg3SjNoTC1TNERBbEVTVnA2NUdOb0NoeDNyUmpzM2hfSWl1ZEFsNGhsSzBxRnd5UQ?oc=5",
       "published": "2026-12-10",
@@ -336,16 +365,6 @@
       "topic": "company_news",
       "entities": [
         "TGS"
-      ]
-    },
-    {
-      "title": "Argentina's power sector: Things to monitor in 2027 - BNamericas",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNUkVsRDhMVUVQWUdKSzJLU0tFS0VzS25jWDFTRG9sTEZlUlV4WVdFMFczZHFEYVlOMlRfbXRBbUR5OHpZWmNNblZxd2o2Q0hiOERRT09YN1JjTW52bm51clltUjQ5ZElLUlRlVmQ5X1FFaUEyTlczWVNMdWxuNlNHOWhMcGx4ZzdSLTNLTjFPeXJrdw?oc=5",
-      "published": "2026-11-26",
-      "source": "BNamericas",
-      "topic": "company_news",
-      "entities": [
-        "CEPU"
       ]
     },
     {
@@ -438,53 +457,53 @@
     },
     {
       "name": "News: politics",
-      "ok": false,
-      "note": "HTTP Error 503: Service Unavailable"
+      "ok": true,
+      "note": "6 items"
     },
     {
       "name": "News: fiscal_balance",
-      "ok": false,
-      "note": "HTTP Error 503: Service Unavailable"
+      "ok": true,
+      "note": "6 items"
     },
     {
       "name": "News: vaca_muerta_oil",
-      "ok": false,
-      "note": "HTTP Error 503: Service Unavailable"
+      "ok": true,
+      "note": "6 items"
     },
     {
       "name": "News: rigi_investment",
-      "ok": false,
-      "note": "HTTP Error 503: Service Unavailable"
+      "ok": true,
+      "note": "6 items"
     },
     {
       "name": "News: electricity",
-      "ok": false,
-      "note": "HTTP Error 503: Service Unavailable"
+      "ok": true,
+      "note": "6 items"
     },
     {
       "name": "News: big_money",
-      "ok": false,
-      "note": "HTTP Error 503: Service Unavailable"
+      "ok": true,
+      "note": "6 items"
     },
     {
       "name": "Stock news: VIST",
-      "ok": false,
-      "note": "HTTP Error 503: Service Unavailable"
+      "ok": true,
+      "note": "3 items"
     },
     {
       "name": "Stock news: PAM",
-      "ok": false,
-      "note": "HTTP Error 503: Service Unavailable"
+      "ok": true,
+      "note": "3 items"
     },
     {
       "name": "Stock news: CEPU",
-      "ok": false,
-      "note": "HTTP Error 503: Service Unavailable"
+      "ok": true,
+      "note": "3 items"
     },
     {
       "name": "Stock news: TGS",
-      "ok": false,
-      "note": "HTTP Error 503: Service Unavailable"
+      "ok": true,
+      "note": "3 items"
     }
   ],
   "stock_watch": [
