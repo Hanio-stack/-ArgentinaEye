@@ -1,7 +1,7 @@
 {
   "version": 3,
   "mode": "auto",
-  "generated_at": "2026-12-27T00:44:50.411320Z",
+  "generated_at": "2026-12-28T01:03:59.198295Z",
   "scores": {
     "argentina": {
       "label": "Argentina",
@@ -30,21 +30,6 @@
     }
   },
   "today": [
-    {
-      "title": "Primary fiscal balance",
-      "detail": "Three years on, Milei's economic model under scrutiny - Buenos Aires Times",
-      "signal": "positive"
-    },
-    {
-      "title": "RIGI approved investment",
-      "detail": "Argentina's Senate approves amended Super RIGI incentive regime for investments over US$1bn - BNamericas",
-      "signal": "positive"
-    },
-    {
-      "title": "Power demand / reform",
-      "detail": "YPF Luz, Power Generation Company in Argentina, Files for NYSE IPO - TradingView",
-      "signal": "neutral"
-    },
     {
       "title": "Big Money",
       "detail": "Shale Oil Now Makes Up 72% of Argentina's Crude Output, Data Shows - Crude Oil Prices Today | OilPrice.com",
@@ -258,10 +243,40 @@
   ],
   "news": [
     {
+      "title": "Central Puerto S.A. (CEPU) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE56bkZwYW5COTh6YzM4anB2dWwyZDdaSENqNE9XX3pHbmlFNXFhQUhnZThUelhRNGZ5eUZmdmk0VUx2a2pTeTRBU0t4ZjFidks0Unc?oc=5",
+      "published": "2026-12-24",
+      "source": "Yahoo! Finance Canada",
+      "topic": "company_news",
+      "entities": [
+        "CEPU"
+      ]
+    },
+    {
+      "title": "Transportadora de Gas del Sur S.A. (TGS) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBCMlFrSmpMWFRXTWZHUU5jTkx5X2lXTzRNYXluLUlNSU03cW9sdkhlNXRBM0pQYkVxdjczSG55dm5OYWxvQ0lLZGhJMFpjcFJt?oc=5",
+      "published": "2026-12-24",
+      "source": "Yahoo! Finance Canada",
+      "topic": "company_news",
+      "entities": [
+        "TGS"
+      ]
+    },
+    {
       "title": "Argentina greenlights $6 billion Vaca Muerta shale project - Upstream Online",
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNWmRhVUZEeVJiM2dSWVFyOThCM0hEdXZJY05OZ2h2ZWh4V01xRjF1Q1JEc0o0TWtyTkt5d29ydGtpV1IyRERMYTBlNHZxVFhTUEhOQnZTb3VpVzRYSVQ3YnRyelVtVkZ3LUI2TTVpejhPT21sdjMtU2hKN1ZSMEQ5MHFnQVZkSHlNcDhFVVVUXzJWeVFvVVkydmRRdGtRX0o5X3A5R1AxcUNVZw?oc=5",
       "published": "2026-12-23",
       "source": "Upstream Online",
+      "topic": "company_news",
+      "entities": [
+        "VIST"
+      ]
+    },
+    {
+      "title": "Vista Energy wins approval for $5.8B Vaca Muerta shale project (VIST:NYSE) - Seeking Alpha",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNenhDUFFnaS1qMjBWaVJlSG05UEJfUnl3c0NQQW1jSzB5TEFCYklMRFQ2UXl2NlN0aXpORkQtUlcxdXZraWRuVlVhV1BLR0d3Ulh5SUtXbTVESF93NWJEUkFLSmFVSGFFaEh4T29lVHRCd3VnSmMzTXpxdUxWcTJQRXhaeFdVRHVPQmt0a3BJZk81SGU0Z0gyUzM2OV94dVRX?oc=5",
+      "published": "2026-12-23",
+      "source": "Seeking Alpha",
       "topic": "company_news",
       "entities": [
         "VIST"
@@ -298,16 +313,6 @@
       ]
     },
     {
-      "title": "Vista Energy Secures Tax Breaks for Massive Vaca Muerta Project - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPaVBQbXJGT0k0ZlV3Y3llSkFvd1RXdFRQNEZYZW9CbV9jYnY4dThrY0J2WF8xV0JWQ1BHZDVnVGo0S2tBS25TamdyZmZlRmVoSFd0SzVFbFpTenBWT3l3ZTRqNk1iSVdqd05sTjNiUjIxYVlnZnFCcm9mc01JMURMeVM2S21WTVkwWkpYZDROc2ZUQQ?oc=5",
-      "published": "2026-12-21",
-      "source": "Yahoo Finance",
-      "topic": "company_news",
-      "entities": [
-        "VIST"
-      ]
-    },
-    {
       "title": "Pampa Builds Its Data Center Entry Around Loma La Lata: 780 MW Next to Vaca Muerta Gas and a Company of Its Own to Run Them - Shale24",
       "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPNU5qM2FhcEJYMV9QdGdyTWNwdHRyMkR4dlVJUVUtUEgyZzNWQWpHWEFtQk5MclJVNFpNcWVyeS1hWlVDLUZVdXZpOGU2NUxHVWdPNEdGcXRpM2dXcjMtLXR5NVBBM3Y3M2ZtU1VtN2tKdzZWWkpXSU9uNkJwVnNQTGVGQ2N5bnU3cGRQRWRQZGxBRDU4eENqSl9lcFNFMUROZDB5dC01RWdubHk3S3ZNdUlyU0w5VTZkX0p6OE5pWThjemcycUJNdEdqem12c1h5SzlESktENmdhZ3oydlJJcXpPSFdORjMtUHNwatIB8gFBVV95cUxQSVVwQmVrUExKcG9UY3hQX2NJWjRvZm1EQjQ4V3NXODFuQ3JMQ1FzUENIcnBCanpYanI4dEVYSVE4RTRPbEhOQVh0VGc5QUo4RE9pUk9QY0xoeHZjanBQcHJTb3J4N3dFVFdzVjBBVDZibUltZ0huaUpodTZmOE5qODRScGxSMk1DVTZ0MFdjQldtMG9MclMtOVB0cy1WYVV5bjZnRVd4bzhvb3FwVnZXakNCcjlTdTVRU0FnWXVPSWY0dUJWYVlvMGlEd0N0NUV0cm53bmFuYXN6TG8yMl9xcVFfUDZrdS1jNmdBNFk2SWpOZw?oc=5",
       "published": "2026-12-17",
@@ -338,16 +343,6 @@
       ]
     },
     {
-      "title": "Argentina seeks buyers for Enarsa power plant stakes - BNamericas",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPRzlRNGtGVjBMM1Z1c1phQWw1Qm12bjZBOWhmRFZfa3JwR2FLbjJrN2N2M015VlNJd0wyQ3RPNXdmSHlxQ2JBbUxoSzBPUjRqR0YtWGhyQXFXUnR5TVZOX0dCLUpiRlJwQnRTSno2Y2twbEh0ekhaX3l1VXlvUVlqMVVBWjJTb296V1BCbE9UYm04eFZPdHc?oc=5",
-      "published": "2026-12-12",
-      "source": "BNamericas",
-      "topic": "company_news",
-      "entities": [
-        "CEPU"
-      ]
-    },
-    {
       "title": "Can PAM Sustain Its Power Margin Gains Under Argentina's New Rules? - Nasdaq",
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPLXdvbFhfSG5JMXpyN1VrUlRXY2dFa0ExcTY4V1p2VVJRSWdkQ1EzTDV1WjFMa2ZxSlFya3ZXVU55LV8yYlpKOFdyQnZyMzJGV1d5QklOZmtQdjVNcU1BX0gwX0daRm5xeVRNWmdOTXg3SjNoTC1TNERBbEVTVnA2NUdOb0NoeDNyUmpzM2hfSWl1ZEFsNGhsSzBxRnd5UQ?oc=5",
       "published": "2026-12-10",
@@ -355,16 +350,6 @@
       "topic": "company_news",
       "entities": [
         "CEPU"
-      ]
-    },
-    {
-      "title": "Transportadora de Gas: 3 Key Takeaways for Long-Term Investors - Nasdaq",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQTUJETlZrR0pFNlFudjMxdFlRRmtGSWRZbkZ5MXpDTHI4OEZ2UFdHZ050aEpyZklUZmRQT3lsMkFhN19VQ01fNnFoc0NHUmQ3WXAzWmNQLVN1WlZnaUxlZEROQ0ZCQUJIZm4tUGpSRE9fTkhWWUZqVFNkU2ZUbHdncXFHcXFwdlZ3Rk94RjBmdUp5MlU?oc=5",
-      "published": "2026-12-09",
-      "source": "Nasdaq",
-      "topic": "company_news",
-      "entities": [
-        "TGS"
       ]
     },
     {
