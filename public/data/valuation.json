@@ -1,66 +1,66 @@
 {
-  "generated_at": "2026-12-28T01:04:01.496267Z",
+  "generated_at": "2026-12-29T03:42:17.544796Z",
   "source": "StockAnalysis / S&P Global Market Intelligence",
   "source_note": "価格・倍率は市場や決算で変わります。取得失敗時は直前の値を残し、stale表示にします。",
   "stocks": {
     "vist": {
       "label": "VIST",
       "price": 77.03,
-      "market_cap_b": 5.75,
-      "enterprise_value_b": 8.59,
-      "pe": 8.0,
-      "forward_pe": 5.26,
-      "ev_ebitda": 3.38,
-      "p_fcf": 8.52,
+      "market_cap_b": 5.85,
+      "enterprise_value_b": 8.69,
+      "pe": 8.05,
+      "forward_pe": 5.36,
+      "ev_ebitda": 3.42,
+      "p_fcf": 8.68,
       "debt_ebitda": 1.46,
-      "change_52w": 10.1,
+      "change_52w": 9.99,
       "status": "fresh",
-      "as_of": "2026-12-24",
+      "as_of": "2026-12-28",
       "source_url": "https://stockanalysis.com/stocks/vist/statistics/"
     },
     "pam": {
       "label": "PAM",
       "price": 86.42,
-      "market_cap_b": 4.22,
-      "enterprise_value_b": 5.87,
-      "pe": 6.2,
-      "forward_pe": 8.86,
-      "ev_ebitda": 6.06,
+      "market_cap_b": 4.07,
+      "enterprise_value_b": 5.72,
+      "pe": 6.07,
+      "forward_pe": 8.54,
+      "ev_ebitda": 5.9,
       "p_fcf": null,
       "debt_ebitda": 2.83,
-      "change_52w": -18.4,
+      "change_52w": -20.4,
       "status": "fresh",
-      "as_of": "2026-12-24",
+      "as_of": "2026-12-28",
       "source_url": "https://stockanalysis.com/stocks/pam/statistics/"
     },
     "cepu": {
       "label": "CEPU",
       "price": 14.32,
-      "market_cap_b": 2.0,
-      "enterprise_value_b": 2.4,
+      "market_cap_b": 1.97,
+      "enterprise_value_b": 2.37,
       "pe": 6.4,
       "forward_pe": 6.65,
-      "ev_ebitda": 4.52,
-      "p_fcf": 8.81,
+      "ev_ebitda": 4.46,
+      "p_fcf": 8.68,
       "debt_ebitda": 1.29,
-      "change_52w": -29.92,
+      "change_52w": -29.44,
       "status": "fresh",
-      "as_of": "2026-12-24",
+      "as_of": "2026-12-28",
       "source_url": "https://stockanalysis.com/stocks/cepu/statistics/"
     },
     "tgs": {
       "label": "TGS",
       "price": 29.67,
-      "market_cap_b": 3.94,
-      "enterprise_value_b": 3.75,
-      "pe": 12.24,
-      "forward_pe": 11.77,
-      "ev_ebitda": 5.75,
-      "p_fcf": 213.13,
+      "market_cap_b": 3.83,
+      "enterprise_value_b": 3.64,
+      "pe": 12.07,
+      "forward_pe": 11.45,
+      "ev_ebitda": 5.59,
+      "p_fcf": 207.02,
       "debt_ebitda": 2.01,
-      "change_52w": -22.49,
+      "change_52w": -23.1,
       "status": "fresh",
-      "as_of": "2026-12-24",
+      "as_of": "2026-12-28",
       "source_url": "https://stockanalysis.com/stocks/tgs/statistics/"
     }
   },
@@ -145,22 +145,22 @@
         "ebitda_b": 2.4,
         "multiple": 4.0,
         "net_debt_b": 2.0,
-        "target_price": 101.81,
-        "upside_pct": 32.2
+        "target_price": 100.07,
+        "upside_pct": 29.9
       },
       "base": {
         "ebitda_b": 2.8,
         "multiple": 5.0,
         "net_debt_b": 1.5,
-        "target_price": 167.46,
-        "upside_pct": 117.4
+        "target_price": 164.59,
+        "upside_pct": 113.7
       },
       "bull": {
         "ebitda_b": 3.2,
         "multiple": 6.0,
         "net_debt_b": 1.0,
-        "target_price": 243.82,
-        "upside_pct": 216.5
+        "target_price": 239.65,
+        "upside_pct": 211.1
       }
     },
     "pam": {
@@ -169,22 +169,22 @@
         "ebitda_b": 1.0,
         "multiple": 5.0,
         "net_debt_b": 1.8,
-        "target_price": 65.53,
-        "upside_pct": -24.2
+        "target_price": 67.95,
+        "upside_pct": -21.4
       },
       "base": {
         "ebitda_b": 1.25,
         "multiple": 6.0,
         "net_debt_b": 1.3,
-        "target_price": 126.97,
-        "upside_pct": 46.9
+        "target_price": 131.65,
+        "upside_pct": 52.3
       },
       "bull": {
         "ebitda_b": 1.5,
         "multiple": 7.0,
         "net_debt_b": 0.8,
-        "target_price": 198.64,
-        "upside_pct": 129.9
+        "target_price": 205.96,
+        "upside_pct": 138.3
       }
     },
     "cepu": {
@@ -193,22 +193,22 @@
         "ebitda_b": 0.45,
         "multiple": 4.5,
         "net_debt_b": 0.7,
-        "target_price": 9.49,
-        "upside_pct": -33.8
+        "target_price": 9.63,
+        "upside_pct": -32.7
       },
       "base": {
         "ebitda_b": 0.6,
         "multiple": 5.5,
         "net_debt_b": 0.5,
-        "target_price": 20.05,
-        "upside_pct": 40.0
+        "target_price": 20.35,
+        "upside_pct": 42.1
       },
       "bull": {
         "ebitda_b": 0.75,
         "multiple": 6.5,
         "net_debt_b": 0.3,
-        "target_price": 32.76,
-        "upside_pct": 128.7
+        "target_price": 33.26,
+        "upside_pct": 132.2
       }
     },
     "tgs": {
@@ -217,22 +217,22 @@
         "ebitda_b": 0.65,
         "multiple": 5.0,
         "net_debt_b": 0.3,
-        "target_price": 22.21,
-        "upside_pct": -25.1
+        "target_price": 22.85,
+        "upside_pct": -23.0
       },
       "base": {
         "ebitda_b": 0.85,
         "multiple": 6.0,
         "net_debt_b": 0.0,
-        "target_price": 38.41,
-        "upside_pct": 29.4
+        "target_price": 39.51,
+        "upside_pct": 33.2
       },
       "bull": {
         "ebitda_b": 1.05,
         "multiple": 7.0,
         "net_debt_b": 0.0,
-        "target_price": 55.35,
-        "upside_pct": 86.5
+        "target_price": 56.94,
+        "upside_pct": 91.9
       }
     }
   },

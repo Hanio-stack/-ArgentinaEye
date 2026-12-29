@@ -1,7 +1,7 @@
 {
   "version": 3,
   "mode": "auto",
-  "generated_at": "2026-12-28T01:03:59.198295Z",
+  "generated_at": "2026-12-29T03:42:15.745654Z",
   "scores": {
     "argentina": {
       "label": "Argentina",
@@ -30,6 +30,16 @@
     }
   },
   "today": [
+    {
+      "title": "BCRA reserves",
+      "detail": "Official BCRA international reserves.",
+      "signal": "positive"
+    },
+    {
+      "title": "Power demand / reform",
+      "detail": "Argentina's energy storage growth engines - BNamericas",
+      "signal": "neutral"
+    },
     {
       "title": "Big Money",
       "detail": "Shale Oil Now Makes Up 72% of Argentina's Crude Output, Data Shows - Crude Oil Prices Today | OilPrice.com",
@@ -92,11 +102,11 @@
       "id": "international_reserves",
       "theme": "MACRO · 15%",
       "label": "BCRA reserves",
-      "value": 52.12,
+      "value": 52.68,
       "unit": "USD bn",
-      "period": "2026-12-22",
-      "previous": 50.44,
-      "change": 3.32,
+      "period": "2026-12-23",
+      "previous": 50.3,
+      "change": 4.73,
       "change_unit": "% ~30d",
       "thesis_signal": "positive",
       "status": "fresh",
@@ -106,7 +116,6 @@
         "url": "https://api.bcra.gob.ar/estadisticas/v4.0/Monetarias/1"
       },
       "series": [
-        50.3,
         50.44,
         49.59,
         49.34,
@@ -135,7 +144,8 @@
         51.58,
         51.83,
         52.13,
-        52.12
+        52.12,
+        52.68
       ]
     },
     {
@@ -232,10 +242,10 @@
         "url": "https://cammesaweb.cammesa.com/informe-sintesis-mensual/"
       },
       "latest_event": {
-        "title": "YPF Luz, Power Generation Company in Argentina, Files for NYSE IPO - TradingView",
-        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxON25EcDhYOHM4ZkFzenpmSkVLXzF6aTRJQW1Xd2FvNWxBXzlPTFVVMDhoMkhUWmxRM0ZZR0M3SEhmd3JnRXBkc0lsLUNaLVdmaU9URzZoeFpiRVoyeVl0RzFVcUJpS0wtY01jM2hjOEU3MkRNZllMekh0SUVYSDdtODN6VXRuR0dTNlJURTlaU3BfdVZocUxuTXhWWmJ2UjhjMF96UjVQVkE4aV9JYU1xNURBMmlfMjhxS3dDbktLOFhNM1k4?oc=5",
-        "published": "2026-07-13",
-        "source": "TradingView",
+        "title": "Argentina's energy storage growth engines - BNamericas",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNNTRUT0ZNcnZ6cEQtd3M0S1NKb0Rubi0ybkhFSVRweVJLZ0xKX2dWTTNUYnowZ3B6VklydTM5RXRLdFhWcjZVLTdpbjZoN1J1ck5PWUYzcmNnZFB2SF8wa2hUWGhzbUQxb1VCQjNrcWpJaW9hNDI1MG1ndTVIcXgxUkRWbm9TQQ?oc=5",
+        "published": "2026-05-25",
+        "source": "BNamericas",
         "topic": "electricity",
         "entities": []
       }
@@ -250,16 +260,6 @@
       "topic": "company_news",
       "entities": [
         "CEPU"
-      ]
-    },
-    {
-      "title": "Transportadora de Gas del Sur S.A. (TGS) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBCMlFrSmpMWFRXTWZHUU5jTkx5X2lXTzRNYXluLUlNSU03cW9sdkhlNXRBM0pQYkVxdjczSG55dm5OYWxvQ0lLZGhJMFpjcFJt?oc=5",
-      "published": "2026-12-24",
-      "source": "Yahoo! Finance Canada",
-      "topic": "company_news",
-      "entities": [
-        "TGS"
       ]
     },
     {
@@ -313,13 +313,23 @@
       ]
     },
     {
+      "title": "Pampa Energía: 3 Key Takeaways for Long-Term Investors - Nasdaq",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOQ0gwYVRwbGxaODlWZ1p2Ny10T2tWT1BHZi1pSHBCUENNSnZtOVIyV1B6U1BTTlBBaHRVVG94c0ExNGVaX05mMUI2bHpDdmpJNTEzYmpkdTl2MlV0MXJtYlZUWkl0Q3pxY0xYM1QyU3JSSXB5a2wwUENlZThFc1dYbDU0cmpKZEE4?oc=5",
+      "published": "2026-12-18",
+      "source": "Nasdaq",
+      "topic": "company_news",
+      "entities": [
+        "PAM"
+      ]
+    },
+    {
       "title": "Pampa Builds Its Data Center Entry Around Loma La Lata: 780 MW Next to Vaca Muerta Gas and a Company of Its Own to Run Them - Shale24",
       "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPNU5qM2FhcEJYMV9QdGdyTWNwdHRyMkR4dlVJUVUtUEgyZzNWQWpHWEFtQk5MclJVNFpNcWVyeS1hWlVDLUZVdXZpOGU2NUxHVWdPNEdGcXRpM2dXcjMtLXR5NVBBM3Y3M2ZtU1VtN2tKdzZWWkpXSU9uNkJwVnNQTGVGQ2N5bnU3cGRQRWRQZGxBRDU4eENqSl9lcFNFMUROZDB5dC01RWdubHk3S3ZNdUlyU0w5VTZkX0p6OE5pWThjemcycUJNdEdqem12c1h5SzlESktENmdhZ3oydlJJcXpPSFdORjMtUHNwatIB8gFBVV95cUxQSVVwQmVrUExKcG9UY3hQX2NJWjRvZm1EQjQ4V3NXODFuQ3JMQ1FzUENIcnBCanpYanI4dEVYSVE4RTRPbEhOQVh0VGc5QUo4RE9pUk9QY0xoeHZjanBQcHJTb3J4N3dFVFdzVjBBVDZibUltZ0huaUpodTZmOE5qODRScGxSMk1DVTZ0MFdjQldtMG9MclMtOVB0cy1WYVV5bjZnRVd4bzhvb3FwVnZXakNCcjlTdTVRU0FnWXVPSWY0dUJWYVlvMGlEd0N0NUV0cm53bmFuYXN6TG8yMl9xcVFfUDZrdS1jNmdBNFk2SWpOZw?oc=5",
       "published": "2026-12-17",
       "source": "Shale24",
       "topic": "company_news",
       "entities": [
-        "PAM"
+        "TGS"
       ]
     },
     {
@@ -333,10 +343,10 @@
       ]
     },
     {
-      "title": "Neuquén opens bidding for 10 Vaca Muerta dry gas blocks - Oil & Gas Journal",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQZ2lmc1A3WUlRYXBKZGxBZ0FxQ1liaDRCVmJRNS1Ydm9hbEZzVk5Lbk44M1JTMzBQb2kyUG5KbjhTNXROLWRNN2V5aDk2RmZMY3pfZXlWdlFld0RqZ1R1RVVKeEd5bzNVRU1fUnJoQWRTMTl6R2NicFJPME90dGFYT2lmSmRPLS1kYzNBRV9qLW9DNm1WR3J5cFEzZkhsTk8zeVpEZFVpdlJtQQ?oc=5",
-      "published": "2026-12-15",
-      "source": "Oil & Gas Journal",
+      "title": "Argentina’s Battered Stocks Get Second Look From Investors - Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNdlBwdENzSG56S1dqQm1UOGFjTDZwVXFsNUtFRkJwbzg0dmFzZE1jNzd0SFM2Nk92emphbERVb01oOTd0ZS1ac3hPTWM2Y3ozY2dFclgxbFVfVThKLTloQTVJMlNTS1F5aXZCVklaYllmNUcxU3RiLXloRVpCY1Q3SVRadGh1ZFVmS2ZUeTlNeEoxbXJFVDc3VF9yaDltTXoxY05RZE9JR214amIyNnR3Y1RB?oc=5",
+      "published": "2026-12-11",
+      "source": "Bloomberg.com",
       "topic": "company_news",
       "entities": [
         "TGS"
@@ -350,6 +360,16 @@
       "topic": "company_news",
       "entities": [
         "CEPU"
+      ]
+    },
+    {
+      "title": "Transportadora de Gas: 3 Key Takeaways for Long-Term Investors - Nasdaq",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQTUJETlZrR0pFNlFudjMxdFlRRmtGSWRZbkZ5MXpDTHI4OEZ2UFdHZ050aEpyZklUZmRQT3lsMkFhN19VQ01fNnFoc0NHUmQ3WXAzWmNQLVN1WlZnaUxlZEROQ0ZCQUJIZm4tUGpSRE9fTkhWWUZqVFNkU2ZUbHdncXFHcXFwdlZ3Rk94RjBmdUp5MlU?oc=5",
+      "published": "2026-12-09",
+      "source": "Nasdaq",
+      "topic": "company_news",
+      "entities": [
+        "TGS"
       ]
     },
     {
