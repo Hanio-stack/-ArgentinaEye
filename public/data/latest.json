@@ -1,31 +1,31 @@
 {
   "version": 3,
   "mode": "auto",
-  "generated_at": "2026-12-29T03:42:15.745654Z",
+  "generated_at": "2026-12-30T01:52:22.119869Z",
   "scores": {
     "argentina": {
       "label": "Argentina",
-      "score": 71.2,
+      "score": 73.5,
       "confidence": 1.0
     },
     "vist": {
       "label": "VIST",
-      "score": 76.3,
+      "score": 76.9,
       "confidence": 1.0
     },
     "cepu": {
       "label": "CEPU",
-      "score": 63.5,
+      "score": 64.0,
       "confidence": 1.0
     },
     "pam": {
       "label": "PAM",
-      "score": 73.5,
+      "score": 74.1,
       "confidence": 1.0
     },
     "tgs": {
       "label": "TGS",
-      "score": 79.5,
+      "score": 80.0,
       "confidence": 1.0
     }
   },
@@ -36,13 +36,18 @@
       "signal": "positive"
     },
     {
+      "title": "RIGI approved investment",
+      "detail": "Argentina's Super RIGI returns to the Chamber of Deputies: what it means for mining and its suppliers - BNamericas",
+      "signal": "positive"
+    },
+    {
       "title": "Power demand / reform",
-      "detail": "Argentina's energy storage growth engines - BNamericas",
+      "detail": "Argentina's power reform: State of play, outlook for 2027 - BNamericas",
       "signal": "neutral"
     },
     {
       "title": "Big Money",
-      "detail": "Shale Oil Now Makes Up 72% of Argentina's Crude Output, Data Shows - Crude Oil Prices Today | OilPrice.com",
+      "detail": "US billionaires are piling millions into Argentina's Shale boom, here’s what is driving it - The Economic Times",
       "signal": "neutral"
     }
   ],
@@ -102,11 +107,11 @@
       "id": "international_reserves",
       "theme": "MACRO · 15%",
       "label": "BCRA reserves",
-      "value": 52.68,
+      "value": 52.98,
       "unit": "USD bn",
-      "period": "2026-12-23",
-      "previous": 50.3,
-      "change": 4.73,
+      "period": "2026-12-24",
+      "previous": 50.44,
+      "change": 5.04,
       "change_unit": "% ~30d",
       "thesis_signal": "positive",
       "status": "fresh",
@@ -116,7 +121,6 @@
         "url": "https://api.bcra.gob.ar/estadisticas/v4.0/Monetarias/1"
       },
       "series": [
-        50.44,
         49.59,
         49.34,
         49.07,
@@ -145,7 +149,8 @@
         51.83,
         52.13,
         52.12,
-        52.68
+        52.68,
+        52.98
       ]
     },
     {
@@ -217,8 +222,8 @@
       },
       "project_count": 16,
       "latest_event": {
-        "title": "Argentina's Senate approves amended Super RIGI incentive regime for investments over US$1bn - BNamericas",
-        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPN3I3T21OblVhNHRoLWVoc2I0c29hMUpmcFg0Q245cE1vZ3dBZTFfY2xQdTc0Y0VEek56Wll5MmZoLXVYeGk5V1lrWFBYTGZ3T0FVYlgwTmRQM0JlY2FaSlBlSkVHTHFuX1h5YnFkUl9PSmZDTGV0NnlkRFpuOTN6a1dIenY5TW9zWkhfSEFTbHBOVHR4ZjRxdmlORWJCWG9OWHJzVWdmMXcxMVZOT3VVaGNUendacDY0bGtQd2drUW9idw?oc=5",
+        "title": "Argentina's Super RIGI returns to the Chamber of Deputies: what it means for mining and its suppliers - BNamericas",
+        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNNnB4dkx2SWtuak9BUi1ZdDZoMTVwOUw2RXp2cGM1WFNnV0ppSS1zZ3U0SEI4Z2ppeEZOLXdmeEU2OFRJQVY2MlBWZ2hjX216bjFBQ1A2ay1YamtNeUlPUk1RTTRwNVpkOGhBTElZNjBlMXM2TDNUZzhhT29vTjlLT05xNTd1SmZxb2VmVVBVbENGcFgzbTJxd1ZCUVhOT3Y3WGExdFVDdVZJM1FIS2xOQjNZZHkwSVU4S0Z6bmUtQXdXaG1BdXpBX1k5eXFvMjBIZDJPVA?oc=5",
         "published": "2026-12-18",
         "source": "BNamericas",
         "topic": "rigi_investment",
@@ -242,9 +247,9 @@
         "url": "https://cammesaweb.cammesa.com/informe-sintesis-mensual/"
       },
       "latest_event": {
-        "title": "Argentina's energy storage growth engines - BNamericas",
-        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNNTRUT0ZNcnZ6cEQtd3M0S1NKb0Rubi0ybkhFSVRweVJLZ0xKX2dWTTNUYnowZ3B6VklydTM5RXRLdFhWcjZVLTdpbjZoN1J1ck5PWUYzcmNnZFB2SF8wa2hUWGhzbUQxb1VCQjNrcWpJaW9hNDI1MG1ndTVIcXgxUkRWbm9TQQ?oc=5",
-        "published": "2026-05-25",
+        "title": "Argentina's power reform: State of play, outlook for 2027 - BNamericas",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNbVJyLW1yYWM1VmZPRDZKQk9KTEYxYU8wMUNIYlItUUJEVVdjNGxfcnktclNaeV9XZTg4SUc3MVhUZ29UaVlVWUwyNjFqQkFFQXZyM3NNQVE3U0I2OUZIc2xnNVRPbnlqSGYtU2lveERLcmZweE1DREpZbm1OdG9VSnU0Mmt0dzBFaVNpYWVNRVhTVHN2S21hZWw4Yw?oc=5",
+        "published": "2026-10-28",
         "source": "BNamericas",
         "topic": "electricity",
         "entities": []
@@ -293,16 +298,6 @@
       ]
     },
     {
-      "title": "Central Puerto SA (CEPU): A Smart Investment or a Value Trap? An In-Depth Exploration - GuruFocus",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQaF9fRzdzNTRhWUNlbFJ0dHd2TXBxNzRUSElWdXdVcU9CdlhxOURwZU5idTBOcmZXMm5NMGQtVldyUkFaYnBab3BualkxYWdqSWt6bkpTUnRLQy1jV2ltRkM3QkdHQ2RVeXVidjVjd0xZVm56M1d3cTJsamhaNHc2NG41VXowWUg3elB0QjVoLWxGNjJMZUNmTDNBb2UzWG42N21UWU9la2lyYkIzWUdINVBoN20tRy1Cem1Z?oc=5",
-      "published": "2026-12-23",
-      "source": "GuruFocus",
-      "topic": "company_news",
-      "entities": [
-        "CEPU"
-      ]
-    },
-    {
       "title": "Vista Energy wins Argentina’s tax breaks for $5.8 billion Vaca Muerta project - Mining.com",
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNb19ubFljb2tfNi1ackNxSE11TXBVbzIwd1FyUzh1ZkE2c3l5Q1FCakhqYTR3eHZsN3dYcHlEOHQ0dGZzc1RTQVhuQ2hVX2x0VzI1M1ZvN2hvOW83Qm5ITy0ySFZSUkJhc3FzcGcwRFJ3bm9qZVNEd1RFWndfR0NITUtBZFlQTFo5ZjlqQjRfYnJlZlZOY3E0UTgtWk9HaDBT?oc=5",
       "published": "2026-12-21",
@@ -323,13 +318,13 @@
       ]
     },
     {
-      "title": "Pampa Builds Its Data Center Entry Around Loma La Lata: 780 MW Next to Vaca Muerta Gas and a Company of Its Own to Run Them - Shale24",
-      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPNU5qM2FhcEJYMV9QdGdyTWNwdHRyMkR4dlVJUVUtUEgyZzNWQWpHWEFtQk5MclJVNFpNcWVyeS1hWlVDLUZVdXZpOGU2NUxHVWdPNEdGcXRpM2dXcjMtLXR5NVBBM3Y3M2ZtU1VtN2tKdzZWWkpXSU9uNkJwVnNQTGVGQ2N5bnU3cGRQRWRQZGxBRDU4eENqSl9lcFNFMUROZDB5dC01RWdubHk3S3ZNdUlyU0w5VTZkX0p6OE5pWThjemcycUJNdEdqem12c1h5SzlESktENmdhZ3oydlJJcXpPSFdORjMtUHNwatIB8gFBVV95cUxQSVVwQmVrUExKcG9UY3hQX2NJWjRvZm1EQjQ4V3NXODFuQ3JMQ1FzUENIcnBCanpYanI4dEVYSVE4RTRPbEhOQVh0VGc5QUo4RE9pUk9QY0xoeHZjanBQcHJTb3J4N3dFVFdzVjBBVDZibUltZ0huaUpodTZmOE5qODRScGxSMk1DVTZ0MFdjQldtMG9MclMtOVB0cy1WYVV5bjZnRVd4bzhvb3FwVnZXakNCcjlTdTVRU0FnWXVPSWY0dUJWYVlvMGlEd0N0NUV0cm53bmFuYXN6TG8yMl9xcVFfUDZrdS1jNmdBNFk2SWpOZw?oc=5",
-      "published": "2026-12-17",
+      "title": "Companies Speed Up Their Entry Into Argentina's Wholesale Power Market: 706 New Agents So Far in 2026, 19.9% More Than in 2025 - Shale24",
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPYnlOT0pBUklZSzBVZTNoQzE0TlZhMGM0VDZ3WlBCWEp4LTE0VThMTjlFVWtQMV9vRnlqMHp5TUhrRW45TURrRmhTejQ5VE5WdFdlbC1mY1VKSWw3dzJqb050OEJMamNpSUhGcV9UTkN1amdveFd6NHNrSlNvdmh1WDRjOVlfM3lDd2xYLW5KcktqUTJSV0drLUJhX1RCR1ZQbG90WmJKNGx3RnV1TnlXRU1XaG5EWmdjb054c0ltN0tFSFg2dHZIVk5VMlVBWnprX3p2VWx3MlBveWJfNy1lcy1pdGhmVU04UGdyVFlrQl96QdIB9wFBVV95cUxOdy1PbEFNNkRZZjQtSnBKZ0dISHpuREJZeEZsS0RRczBFM3FwblUzTUNUT2YtM0JOOUh6RTFINk83QkZBSmc2VjZDUzk1MXBncmc3UnZXWDVhU1B4SlZaM2hHV0h4bWlMSThRRXdtTjI4OTlJSHkwRlRhbE9MUU9XTnczUjRHTldqV01xTkF4WUZUMHJzbGJLVW4tN00tOF9TZEtoTW9tdkNHYmlxTW1kZzAxVnR3SGsxWnEyalFCVURuSzFoeDJQYV9OaDhtUkxLc0N1NWlJX1Nta2lDUFhnREtUaDRjU2tUbkVQTmJRd080aEdCTkpR?oc=5",
+      "published": "2026-12-18",
       "source": "Shale24",
       "topic": "company_news",
       "entities": [
-        "TGS"
+        "CEPU"
       ]
     },
     {
@@ -343,16 +338,6 @@
       ]
     },
     {
-      "title": "Argentina’s Battered Stocks Get Second Look From Investors - Bloomberg.com",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNdlBwdENzSG56S1dqQm1UOGFjTDZwVXFsNUtFRkJwbzg0dmFzZE1jNzd0SFM2Nk92emphbERVb01oOTd0ZS1ac3hPTWM2Y3ozY2dFclgxbFVfVThKLTloQTVJMlNTS1F5aXZCVklaYllmNUcxU3RiLXloRVpCY1Q3SVRadGh1ZFVmS2ZUeTlNeEoxbXJFVDc3VF9yaDltTXoxY05RZE9JR214amIyNnR3Y1RB?oc=5",
-      "published": "2026-12-11",
-      "source": "Bloomberg.com",
-      "topic": "company_news",
-      "entities": [
-        "TGS"
-      ]
-    },
-    {
       "title": "Can PAM Sustain Its Power Margin Gains Under Argentina's New Rules? - Nasdaq",
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPLXdvbFhfSG5JMXpyN1VrUlRXY2dFa0ExcTY4V1p2VVJRSWdkQ1EzTDV1WjFMa2ZxSlFya3ZXVU55LV8yYlpKOFdyQnZyMzJGV1d5QklOZmtQdjVNcU1BX0gwX0daRm5xeVRNWmdOTXg3SjNoTC1TNERBbEVTVnA2NUdOb0NoeDNyUmpzM2hfSWl1ZEFsNGhsSzBxRnd5UQ?oc=5",
       "published": "2026-12-10",
@@ -363,28 +348,18 @@
       ]
     },
     {
-      "title": "Transportadora de Gas: 3 Key Takeaways for Long-Term Investors - Nasdaq",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQTUJETlZrR0pFNlFudjMxdFlRRmtGSWRZbkZ5MXpDTHI4OEZ2UFdHZ050aEpyZklUZmRQT3lsMkFhN19VQ01fNnFoc0NHUmQ3WXAzWmNQLVN1WlZnaUxlZEROQ0ZCQUJIZm4tUGpSRE9fTkhWWUZqVFNkU2ZUbHdncXFHcXFwdlZ3Rk94RjBmdUp5MlU?oc=5",
-      "published": "2026-12-09",
-      "source": "Nasdaq",
-      "topic": "company_news",
-      "entities": [
-        "TGS"
-      ]
-    },
-    {
-      "title": "Shale Oil Now Makes Up 72% of Argentina's Crude Output, Data Shows - Crude Oil Prices Today | OilPrice.com",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPRWFtb2NsWXYxdTNnNXRZdG1wYzJ4dnV4VnJEZWVnX3BMcVN1bGtTNHVUSHNqRC1Wb0djWEp1MHlTaW1JZVJtMGpRNU9iQzM4c2IzZzRHUFlvWTlyTUgwTmttNExLUGtNZEdCS3IyQXNqMWwwdDRGajktSXhnRF9OZUpFNzJLTkc3UGJBR0ZFU2RCdzRzVnFDNzRLVVlpRDZQeGVMQkVrUGhvd9IBrwFBVV95cUxPeHNkUWx4eWdMREluckh4d0JZRnVJNmxNR1lDY3VLYTE2UEd1T1VaNTd6NUJHMW9qVU1kWlR3ZEJ1bkNhUHZDOE9fem9RZ294ZjRtSzhNeDlvVEh2QkZIOFBRS3dIWkpDbUtaOVZsUmctOEhWUUJOOEtFbUM2VDR1S2UzZGk2SS1sblJTanFxbWFzWnhSRmRkVUtlREg2ZDVLNUc4WHBEenJoRlBFSENN?oc=5",
-      "published": "2026-09-16",
-      "source": "Crude Oil Prices Today | OilPrice.com",
+      "title": "US billionaires are piling millions into Argentina's Shale boom, here’s what is driving it - The Economic Times",
+      "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQbTBCWVczZ2htWi1UNXhzdndESkdnVU9RMlJVaHAwVkhIZnhDem9obmU3U0p5NlI0WTVkMXU4akRjQ2MxWTFSbEN2eVdnVlF6QVR1TGtTaE1yZGpSZ0lqOTVaZzBabUtWd1h4bmlYRVlkS0Yzc0Y0Vm1rRDlfem5pZ29uUzJsZGRoa2R2U3pOSjRUM0JwM0hCLVFmR0NxYll1R0FpdWpkNk5fNzR3ZXFnMGNKT2FKT3lSMFhHSWFNN0s0UVdLMmxOR0dhekFMZ1hEQi1pb1kyLW5BdHByUWRzRFNsVWxmZkt2NUMxY2pJdWowWjlLSDlKZ0hycXJLUFZ6eHFYQtIBigJBVV95cUxQUFdTcUZsRzRWaDFYeU83UE43NzhmcjJhVjlmSFQ4djIxRDQ1WkRIanhNMzRnanhpUUZHWXJueTlfR1paVGFKeml0WTBqZW01eFRXY1VnTktMemFySGhLZDQ1RDBWNmxvRloxbEdyR25RU3hIXzgwbzV0d3lrSi1MWjBmY3VGZWdjSEVQRDZfbTJsRlNmQVFRZHpUYTQ0YnlKOUE5cFB0UDQyUmJvNEZJZHc1NDk2NGxqcm9VSU5wZklPYXRnNE1iOThKNTZ0azVzaDZUanBOZGlYanY0Sml4VjBVc0F1aGRITlV4ZG9vSzBoVzZ0TUNRbjY5RS0xUk4tNjdIcDZRYUhzdw?oc=5",
+      "published": "2026-08-24",
+      "source": "The Economic Times",
       "topic": "big_money",
       "entities": []
     },
     {
-      "title": "U.S. Billionaires Are Piling Into Argentina’s Vaca Muerta Shale - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPUDZreFF5Nm5GNjNSV1puQ3VwY3pNWFlLNEQ1NFdZQlpTTVB4elVlY3k0ei1LZ1FSVnN6RTRGcEYwb2xKSHNzdFZGVjBFbzltbjlyUWdNeFFRZWt1NmMtT1p6ODZWMHQzVE9VR3RTZnAzMUYyeHYzTU5pYi10UjB1RkUxaTM1YjFFU1cwbjJNb1UwR3JWR0NVYw?oc=5",
+      "title": "U.S. Billionaires Are Piling Into Argentina's Vaca Muerta Shale - Crude Oil Prices Today | OilPrice.com",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPOHdTSmxMMmlleEc4UXB0WWh2bHlhcnM1X2JlYVlBd0l5TlFPMWdUT0gwUlZWazR6TEM2dDVJNFpyUE5SZWVWUGtmUUFmbFYwdWwtY09CdG8yY3NrTWh1RURMV3BGSmEwNlJlcWViSDhCX1lQQWY1cC13SFF2R2V0NEstcUczN1l2Y0oyLVdXWnFsWW85SVJaRVZVMUdtMVc10gGmAUFVX3lxTE1NblZzUGhTdVN4VVBiVWM3SGVhTVNnRGE1VkQ1QkRVSENwdXh6QS1tM3hqeU9OeWY4aXFwLVpzcEh5MTR4dERZSTJoMjBfM2M1UGF1RlhscXY2MzVRVjFYTUo4bjd2Sy1fT05qc29fWW5HcklzLW9wcDU2RnJ3Q19DRjJ0Z1hnaFlCLUtwYjV1R2V0ektWUjZYVWRGT0tSR2syeTN5Nmc?oc=5",
       "published": "2026-08-21",
-      "source": "Yahoo Finance",
+      "source": "Crude Oil Prices Today | OilPrice.com",
       "topic": "big_money",
       "entities": []
     },
@@ -507,8 +482,8 @@
     },
     {
       "name": "Stock news: TGS",
-      "ok": true,
-      "note": "3 items"
+      "ok": false,
+      "note": "HTTP Error 429: Too Many Requests"
     }
   ],
   "stock_watch": [
