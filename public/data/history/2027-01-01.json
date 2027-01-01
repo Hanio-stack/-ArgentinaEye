@@ -1,0 +1,394 @@
+{
+  "version": 2,
+  "mode": "auto",
+  "generated_at": "2027-01-01T01:54:31.646615Z",
+  "scores": {
+    "argentina": {
+      "label": "Argentina",
+      "score": 73.5,
+      "confidence": 1.0
+    },
+    "vist": {
+      "label": "VIST",
+      "score": 76.9,
+      "confidence": 1.0
+    },
+    "cepu": {
+      "label": "CEPU",
+      "score": 64.0,
+      "confidence": 1.0
+    }
+  },
+  "today": [
+    {
+      "title": "RIGI approved investment",
+      "detail": "Fonplata approves US$250mn loan to bolster Argentina's large-investment regime - BNamericas",
+      "signal": "positive"
+    },
+    {
+      "title": "Power demand / reform",
+      "detail": "Argentina's power reform: State of play, outlook for 2027 - BNamericas",
+      "signal": "neutral"
+    },
+    {
+      "title": "Big Money",
+      "detail": "US billionaires are piling millions into Argentina's Shale boom, here’s what is driving it - The Economic Times",
+      "signal": "neutral"
+    }
+  ],
+  "metrics": [
+    {
+      "id": "milei_approval",
+      "theme": "POLITICS · 20%",
+      "label": "Milei approval / 2027",
+      "value": null,
+      "unit": "%",
+      "period": null,
+      "previous": null,
+      "change": null,
+      "thesis_signal": "neutral",
+      "status": "unavailable",
+      "detail": "Polling is monitored as news until a stable machine-readable poll source is calibrated.",
+      "source": {
+        "name": "Polling/news monitor",
+        "url": "https://news.google.com/"
+      },
+      "latest_event": {
+        "title": "Approval Tracker: Argentina's President Javier Milei - AS/COA",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPOHlOVVVsRGtXU3R4YnhOSnFFblBrZkg4MlNYVHpLTkRrZ0ZlWHdRRnFEZ1hpeGlBemN4VnREMDJMMXE4a1lRNmxGN3lpME5vNnBuYnc5SG1pRFB2SHJXMEJJVFFUSDQwbjl3QmRtWmZWOVFJQUlCby1tVG5FRnFEMjBJbEJEQzN5M3c?oc=5",
+        "published": "2026-12-18",
+        "source": "AS/COA",
+        "topic": "politics",
+        "entities": []
+      }
+    },
+    {
+      "id": "inflation_monthly",
+      "theme": "MACRO · 15%",
+      "label": "Inflation",
+      "value": 2.17,
+      "unit": "% m/m",
+      "period": "2026-10",
+      "previous": 1.93,
+      "change": 0.24,
+      "change_unit": "pp",
+      "thesis_signal": "neutral",
+      "status": "fresh",
+      "detail": "Official national monthly CPI variation.",
+      "source": {
+        "name": "INDEC / Datos Argentina",
+        "url": "https://apis.datos.gob.ar/series/api/series?ids=145.3_INGNACUAL_DICI_M_38&last=13"
+      },
+      "series": [
+        2.15,
+        1.89,
+        2.11,
+        1.66,
+        1.93,
+        2.17
+      ]
+    },
+    {
+      "id": "international_reserves",
+      "theme": "MACRO · 15%",
+      "label": "BCRA reserves",
+      "value": 52.77,
+      "unit": "USD bn",
+      "period": "2026-12-28",
+      "previous": 49.59,
+      "change": 6.41,
+      "change_unit": "% ~30d",
+      "thesis_signal": "positive",
+      "status": "fresh",
+      "detail": "Official BCRA international reserves.",
+      "source": {
+        "name": "BCRA Statistics API",
+        "url": "https://api.bcra.gob.ar/estadisticas/v4.0/Monetarias/1"
+      },
+      "series": [
+        49.34,
+        49.07,
+        49.6,
+        49.47,
+        49.74,
+        49.55,
+        49.44,
+        49.37,
+        48.82,
+        48.75,
+        48.73,
+        48.71,
+        47.43,
+        49.37,
+        48.8,
+        49.17,
+        49.26,
+        49.32,
+        49.6,
+        49.69,
+        49.73,
+        50.13,
+        50.25,
+        51.58,
+        51.83,
+        52.13,
+        52.12,
+        52.68,
+        52.98,
+        52.77
+      ]
+    },
+    {
+      "id": "fiscal_balance",
+      "theme": "MACRO · 15%",
+      "label": "Primary fiscal balance",
+      "value": 2.025,
+      "unit": "ARS tn",
+      "period": "2026-11",
+      "previous": null,
+      "change": null,
+      "thesis_signal": "positive",
+      "status": "fresh",
+      "detail": "Official SPN primary balance: ARS 2,025,404 million.",
+      "source": {
+        "name": "Ministerio de Economía · Política Fiscal",
+        "url": "https://www.argentina.gob.ar/economia/politicafiscal"
+      },
+      "latest_event": {
+        "title": "Three years on, Milei's economic model under scrutiny - Buenos Aires Times",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQSHFRaVI1T296cVc3cjlQWExtaHQ1ZENHd3k5RVNCeTczRWNkaWhfZ0hXcjdSLXFNRXotOF9rbUUwTjFRWExYM0thYm5XT2JRSG9QRXVPYnMxMUdmYV9xa0ZEbGlJel9JZklvWTJTd21XOWJHOUE0OWI1Z0pFMmtFdGZQNVpvaC1ibzVvb3Y2YkNRY292LTlNUmFEYm1jd9IBowFBVV95cUxNOG95eGM1XzRvV2k1NmU4MHU2MkxHTmRfb2pXbTZOa0ktQW1rc2UwNllINlRQdUJsTlRDLXB3b0h3WmRYZFVBQkhCeWM0YkZDNlZfQ1VVT1A0elpNYTF6MDRpUWhvT1dHU0pOdXRBQ0tSWTZLbVZ3SFBMc2ticW5Rb1RfaDlwRGhmNzJpZm9Jb3VmSDBpWVZWS3p0WjdIUE9WTE5B?oc=5",
+        "published": "2026-12-10",
+        "source": "Buenos Aires Times",
+        "topic": "fiscal_balance",
+        "entities": []
+      }
+    },
+    {
+      "id": "vaca_muerta_oil",
+      "theme": "VIST · 10%",
+      "label": "Vaca Muerta oil",
+      "value": 643.1,
+      "unit": "k bpd",
+      "period": "2026-07",
+      "previous": null,
+      "change": 26.4,
+      "change_kind": "yoy_pct",
+      "thesis_signal": "positive",
+      "status": "fresh",
+      "detail": "Official Vaca Muerta oil production rate.",
+      "source": {
+        "name": "Secretaría de Energía",
+        "url": "https://www.argentina.gob.ar/noticias/la-produccion-de-petroleo-registro-otro-mes-de-crecimiento-en-julio"
+      },
+      "latest_event": {
+        "title": "Vaca Muerta 2026: YPF and Pluspetrol Won the Oil Race With Two Blocks That Delivered Almost Half the Growth - Shale24",
+        "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPS1pOdmlYQ2xOZGg2VFFmRzNyVlBtdjdrWnZaLUg5NUpPSVhzeXV6MG4wMDJYSDAwY2tCbEdqTW53ck5rYWVkZkZzZ1VrN1QtLVVSWDVJWGo3Tm5UUmV1TUprU3l6MHl4NHBwbEhnbEx1bzZhREJWcjR5aHNzUmpfSmtjTFN3SU1Zcm9XMjM4Y2wyR24td1lvRVZXUWc2TTNnc2h2eExQUy1GVTB1aDk1R1oxZUZIS1dfNWhERnVJS2ZVeUVwYzdJeXNTT2ZWMnFIZkFQWjBTMG5KRFFjd05Wb25wdzV6Z9IB6wFBVV95cUxNZjl0NENFZ3dGNnphTkloUEoyWlRuUWNYMUNNcDBjODVadThjazZZREdUcG1FS01mWUpzVDFSWEtUWllUNGgweDlZclJKdzJTZ2F1NGpWS1h1YUdkZmo0cVJnY0IxWGdobWFjVHRXTEh1Q2ZrMDlob0RKVWo4bllnV1BXdGFDY19YQ2R1NW1iRnJIaGlzUVk2bVltQWVGZTc3YTFCckEwVVR4aS1Mb3AzRlpkLV9jUFNLR3BtV1B0MjNaa2c0Q0pJM2hQQmlqVUpJeXBxOFlIQ1hXVzUwOXgwYXVRVVl5X0V1LU1J?oc=5",
+        "published": "2026-12-30",
+        "source": "Shale24",
+        "topic": "vaca_muerta_oil",
+        "entities": []
+      }
+    },
+    {
+      "id": "rigi_investment",
+      "theme": "CAPITAL · 10%",
+      "label": "RIGI approved investment",
+      "value": 29.892,
+      "unit": "USD bn",
+      "period": "2026-11",
+      "previous": null,
+      "change": null,
+      "thesis_signal": "positive",
+      "status": "fresh",
+      "detail": "16 approved RIGI projects; official committed investment total.",
+      "source": {
+        "name": "Ministerio de Economía · RIGI",
+        "url": "https://www.argentina.gob.ar/noticias/el-ministerio-de-economia-lanzo-una-web-oficial-con-la-informacion-de-los-proyectos-del"
+      },
+      "project_count": 16,
+      "latest_event": {
+        "title": "Fonplata approves US$250mn loan to bolster Argentina's large-investment regime - BNamericas",
+        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPb3RCQ2VjeGpLcGFXUlE3a2tkbmV5ZklNQ0xKWEkxbzZfMG5TQmw5OVI5NWdNWTk0WFpwbng0LUVsdUlHNjAwb3R0NnJ4MkVYbUMzSXpKd1hvbnppWEV6TFRiU3JzLWd5SExZS1M2UlpiTUU0N2tyQ1lObkpVVmlubjQtZGs1VnBvakRKNmNXSzRFbGlHNi1UWDh6YWU0NUdkbmJnOXpTbWV0TFI1WjZuVA?oc=5",
+        "published": "2026-12-28",
+        "source": "BNamericas",
+        "topic": "rigi_investment",
+        "entities": []
+      }
+    },
+    {
+      "id": "electricity",
+      "theme": "CEPU · 10%",
+      "label": "Power demand / reform",
+      "value": null,
+      "unit": null,
+      "period": "2026-11",
+      "previous": null,
+      "change": null,
+      "thesis_signal": "neutral",
+      "status": "fresh",
+      "detail": "CAMMESA monthly system report published for 2026-11; live MW endpoint unavailable this run.",
+      "source": {
+        "name": "CAMMESA monthly report",
+        "url": "https://cammesaweb.cammesa.com/informe-sintesis-mensual/"
+      },
+      "latest_event": {
+        "title": "Argentina's power reform: State of play, outlook for 2027 - BNamericas",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNbVJyLW1yYWM1VmZPRDZKQk9KTEYxYU8wMUNIYlItUUJEVVdjNGxfcnktclNaeV9XZTg4SUc3MVhUZ29UaVlVWUwyNjFqQkFFQXZyM3NNQVE3U0I2OUZIc2xnNVRPbnlqSGYtU2lveERLcmZweE1DREpZbm1OdG9VSnU0Mmt0dzBFaVNpYWVNRVhTVHN2S21hZWw4Yw?oc=5",
+        "published": "2026-10-28",
+        "source": "BNamericas",
+        "topic": "electricity",
+        "entities": []
+      }
+    }
+  ],
+  "news": [
+    {
+      "title": "US billionaires are piling millions into Argentina's Shale boom, here’s what is driving it - The Economic Times",
+      "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQbTBCWVczZ2htWi1UNXhzdndESkdnVU9RMlJVaHAwVkhIZnhDem9obmU3U0p5NlI0WTVkMXU4akRjQ2MxWTFSbEN2eVdnVlF6QVR1TGtTaE1yZGpSZ0lqOTVaZzBabUtWd1h4bmlYRVlkS0Yzc0Y0Vm1rRDlfem5pZ29uUzJsZGRoa2R2U3pOSjRUM0JwM0hCLVFmR0NxYll1R0FpdWpkNk5fNzR3ZXFnMGNKT2FKT3lSMFhHSWFNN0s0UVdLMmxOR0dhekFMZ1hEQi1pb1kyLW5BdHByUWRzRFNsVWxmZkt2NUMxY2pJdWowWjlLSDlKZ0hycXJLUFZ6eHFYQtIBigJBVV95cUxQUFdTcUZsRzRWaDFYeU83UE43NzhmcjJhVjlmSFQ4djIxRDQ1WkRIanhNMzRnanhpUUZHWXJueTlfR1paVGFKeml0WTBqZW01eFRXY1VnTktMemFySGhLZDQ1RDBWNmxvRloxbEdyR25RU3hIXzgwbzV0d3lrSi1MWjBmY3VGZWdjSEVQRDZfbTJsRlNmQVFRZHpUYTQ0YnlKOUE5cFB0UDQyUmJvNEZJZHc1NDk2NGxqcm9VSU5wZklPYXRnNE1iOThKNTZ0azVzaDZUanBOZGlYanY0Sml4VjBVc0F1aGRITlV4ZG9vSzBoVzZ0TUNRbjY5RS0xUk4tNjdIcDZRYUhzdw?oc=5",
+      "published": "2026-08-24",
+      "source": "The Economic Times",
+      "topic": "big_money",
+      "entities": []
+    },
+    {
+      "title": "U.S. Billionaires Are Piling Into Argentina's Vaca Muerta Shale - Crude Oil Prices Today | OilPrice.com",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPOHdTSmxMMmlleEc4UXB0WWh2bHlhcnM1X2JlYVlBd0l5TlFPMWdUT0gwUlZWazR6TEM2dDVJNFpyUE5SZWVWUGtmUUFmbFYwdWwtY09CdG8yY3NrTWh1RURMV3BGSmEwNlJlcWViSDhCX1lQQWY1cC13SFF2R2V0NEstcUczN1l2Y0oyLVdXWnFsWW85SVJaRVZVMUdtMVc10gGmAUFVX3lxTE1NblZzUGhTdVN4VVBiVWM3SGVhTVNnRGE1VkQ1QkRVSENwdXh6QS1tM3hqeU9OeWY4aXFwLVpzcEh5MTR4dERZSTJoMjBfM2M1UGF1RlhscXY2MzVRVjFYTUo4bjd2Sy1fT05qc29fWW5HcklzLW9wcDU2RnJ3Q19DRjJ0Z1hnaFlCLUtwYjV1R2V0ektWUjZYVWRGT0tSR2syeTN5Nmc?oc=5",
+      "published": "2026-08-21",
+      "source": "Crude Oil Prices Today | OilPrice.com",
+      "topic": "big_money",
+      "entities": []
+    },
+    {
+      "title": "Continental to Buy 50 Pct of Mercuria Argentina Oil Firm - Rigzone",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPQzVsSlhGNEJBZ2ZSanlxbHIwVDR6dEJqdEhJam1zMDBSdWRIQ2xQWGNqcV90VWszTFlSbF9udHVlUWxXWnFvZVdnSlpwYVFRVm1yVnRnTWFRSm1KaTliNk05WndVQVA2WWVuZk1TMTVpb3k0TnpMRDd2UGVqLXJYLXdmQlVmY0xuVEZjMkNjU2JBVnRsQk5EaktDNzRKbGcwR1QyZkQxSGlwUVJqM3k0blRCWEhVWmNlakE?oc=5",
+      "published": "2026-08-20",
+      "source": "Rigzone",
+      "topic": "big_money",
+      "entities": [
+        "Mercuria"
+      ]
+    },
+    {
+      "title": "Harold Hamm launches multibillion-dollar plan to drill Argentine shale - Financial Times",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQU3M3blVUenNmcURyRHhiaC1rN3M0a0c2TER1NzN0MkhqTENXX3F6Nmx3ZG1LeDd5dEFDX3hXeGhEcnRydlZpbDhkMU5ndzhwbVl1eWJKUHdEd3daUmhHVlRkb0tLeHViTXlqbjNfTWlqWG50MlYySVZURmwzVDBYcF9aSU0?oc=5",
+      "published": "2026-08-20",
+      "source": "Financial Times",
+      "topic": "big_money",
+      "entities": [
+        "Hamm"
+      ]
+    },
+    {
+      "title": "Tech Titan Peter Thiel Bets on Argentina’s Vaca Muerta Shale - Natural Gas Intelligence",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOQ0NmZGxwc2twN2UxcE1pdUpJMTZqYTV2WEJ1TDAxMjg0NXpna01HbzlTbU5xeFgxaFBEUHcybjBsTkxxS2YyR3pTLWFoR2hKWXYyY2NpRExaN294Z0Q1RW5NTDhZSDB5MVFvaUhlZVQ2Q0J5QzV6UWVPYUZRanl2UXNDWE5lSjA0Z0FOS28xZkEtNFJjcGZLdw?oc=5",
+      "published": "2026-08-18",
+      "source": "Natural Gas Intelligence",
+      "topic": "big_money",
+      "entities": [
+        "Thiel"
+      ]
+    },
+    {
+      "title": "Billionaire Peter Thiel wanders into Vaca Muerta after buying stake in Argentina operator - Upstream Online",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQT2E1czI4NlhWZVVmWEhXelVBYURTajdUbURuOGt1anhlUE5oLVo1eTQ3OXhlV3ZGYVJsc2tqcFgxUWdDbEFsdEFlM3NTOEVUbEZXcnVMalREMVJrMWRtNVY4enR2enZfTnV3a1VQa21tdGNpWVppcEpQTEJpelo4bG5FclJaLTJadU1qOUUwMzJxdF91QXk4eDMwT0FmZWdkWGhFVm11eUo1V25TcDFVVjVSc0RtNnppV1dFOVB1MFJCZ1R0TnNEMEJ2X2FJNThOTHAxbA?oc=5",
+      "published": "2026-08-17",
+      "source": "Upstream Online",
+      "topic": "big_money",
+      "entities": [
+        "Thiel"
+      ]
+    }
+  ],
+  "source_health": [
+    {
+      "name": "INDEC inflation",
+      "ok": true,
+      "note": ""
+    },
+    {
+      "name": "BCRA reserves",
+      "ok": true,
+      "note": ""
+    },
+    {
+      "name": "Fiscal balance",
+      "ok": true,
+      "note": ""
+    },
+    {
+      "name": "Vaca Muerta oil",
+      "ok": false,
+      "note": "No parsable official Vaca Muerta article: Vaca Muerta oil rate not found"
+    },
+    {
+      "name": "RIGI",
+      "ok": true,
+      "note": ""
+    },
+    {
+      "name": "CAMMESA demand",
+      "ok": true,
+      "note": ""
+    },
+    {
+      "name": "News: politics",
+      "ok": true,
+      "note": "6 items"
+    },
+    {
+      "name": "News: fiscal_balance",
+      "ok": true,
+      "note": "6 items"
+    },
+    {
+      "name": "News: vaca_muerta_oil",
+      "ok": true,
+      "note": "6 items"
+    },
+    {
+      "name": "News: rigi_investment",
+      "ok": true,
+      "note": "6 items"
+    },
+    {
+      "name": "News: electricity",
+      "ok": true,
+      "note": "6 items"
+    },
+    {
+      "name": "News: big_money",
+      "ok": true,
+      "note": "6 items"
+    }
+  ],
+  "stock_watch": [
+    {
+      "label": "VIST",
+      "role": "掘る｜Vaca Muertaの原油・ガス生産",
+      "beginner": "Vaca Muertaから石油・ガスを低コストで生産して売る会社。4社の中では『資源を掘る』成長に最も直接的に賭ける銘柄です。",
+      "helps": "生産量の増加、輸出インフラ整備、原油価格の上昇、RIGI投資の進展",
+      "hurts": "原油安、生産計画の未達、設備投資や借金の増えすぎ、政策の逆戻り"
+    },
+    {
+      "label": "PAM",
+      "role": "総合｜掘る＋発電＋インフラ",
+      "beginner": "Pampa Energía。石油・ガス生産、発電、送電・ガス輸送会社への出資などを持つ総合エネルギー企業。『アルゼンチンのエネルギー成長を広く持つ』イメージです。",
+      "helps": "Vaca Muerta増産、RIGI大型投資、電力需要増、エネルギー市場の正常化",
+      "hurts": "大型投資の失敗、借金増加、電力・ガス規制の逆戻り、国内景気悪化"
+    },
+    {
+      "label": "CEPU",
+      "role": "作る｜発電・電力市場",
+      "beginner": "Central Puerto。主に電気を作って売る会社。アルゼンチンの電力料金・市場制度が正常化するほど事業環境が改善しやすい銘柄です。",
+      "helps": "電力料金の正常化、需要増、発電設備の稼働改善、産業投資の増加",
+      "hurts": "価格統制、CAMMESAの支払い問題、規制変更、電力需要の低迷"
+    },
+    {
+      "label": "TGS",
+      "role": "運ぶ｜ガス輸送・処理インフラ",
+      "beginner": "Transportadora de Gas del Sur。天然ガスをパイプラインで運び、処理する会社。『誰が掘って勝つか』より、Vaca Muerta全体の流通量が増えることに賭ける銘柄です。",
+      "helps": "Vaca Muertaのガス増産、パイプライン増強、NGL・輸出設備の稼働",
+      "hurts": "輸送料金規制、インフラ計画の遅延、ガス生産停滞、政策の逆戻り"
+    }
+  ]
+}

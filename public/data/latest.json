@@ -1,7 +1,7 @@
 {
   "version": 3,
   "mode": "auto",
-  "generated_at": "2026-12-31T01:42:30.200911Z",
+  "generated_at": "2027-01-01T01:54:31.646615Z",
   "scores": {
     "argentina": {
       "label": "Argentina",
@@ -31,18 +31,13 @@
   },
   "today": [
     {
-      "title": "BCRA reserves",
-      "detail": "Official BCRA international reserves.",
-      "signal": "positive"
-    },
-    {
-      "title": "Vaca Muerta oil",
-      "detail": "Vaca Muerta 2026: YPF and Pluspetrol Won the Oil Race With Two Blocks That Delivered Almost Half the Growth - Shale24",
+      "title": "RIGI approved investment",
+      "detail": "Fonplata approves US$250mn loan to bolster Argentina's large-investment regime - BNamericas",
       "signal": "positive"
     },
     {
       "title": "Power demand / reform",
-      "detail": "Argentina's latest power market rule changes – key pillars and what happens now - BNamericas",
+      "detail": "Argentina's power reform: State of play, outlook for 2027 - BNamericas",
       "signal": "neutral"
     },
     {
@@ -222,9 +217,9 @@
       },
       "project_count": 16,
       "latest_event": {
-        "title": "Argentina's Super RIGI returns to the Chamber of Deputies: what it means for mining and its suppliers - BNamericas",
-        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNNnB4dkx2SWtuak9BUi1ZdDZoMTVwOUw2RXp2cGM1WFNnV0ppSS1zZ3U0SEI4Z2ppeEZOLXdmeEU2OFRJQVY2MlBWZ2hjX216bjFBQ1A2ay1YamtNeUlPUk1RTTRwNVpkOGhBTElZNjBlMXM2TDNUZzhhT29vTjlLT05xNTd1SmZxb2VmVVBVbENGcFgzbTJxd1ZCUVhOT3Y3WGExdFVDdVZJM1FIS2xOQjNZZHkwSVU4S0Z6bmUtQXdXaG1BdXpBX1k5eXFvMjBIZDJPVA?oc=5",
-        "published": "2026-12-18",
+        "title": "Fonplata approves US$250mn loan to bolster Argentina's large-investment regime - BNamericas",
+        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPb3RCQ2VjeGpLcGFXUlE3a2tkbmV5ZklNQ0xKWEkxbzZfMG5TQmw5OVI5NWdNWTk0WFpwbng0LUVsdUlHNjAwb3R0NnJ4MkVYbUMzSXpKd1hvbnppWEV6TFRiU3JzLWd5SExZS1M2UlpiTUU0N2tyQ1lObkpVVmlubjQtZGs1VnBvakRKNmNXSzRFbGlHNi1UWDh6YWU0NUdkbmJnOXpTbWV0TFI1WjZuVA?oc=5",
+        "published": "2026-12-28",
         "source": "BNamericas",
         "topic": "rigi_investment",
         "entities": []
@@ -247,9 +242,9 @@
         "url": "https://cammesaweb.cammesa.com/informe-sintesis-mensual/"
       },
       "latest_event": {
-        "title": "Argentina's latest power market rule changes – key pillars and what happens now - BNamericas",
-        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNLUZhb0tpd1JTTDZzMWVzME1YTllNb3ExbTlDcDJJcHNpMWI4dFVVaDVkRHJqOTB1RUpnblJWUGRULTRnRnd2NkpmSi1fc2VyaTdwZks3NlBaMThqV3lkdXlORFFENW1HWW9mbjgxdmNMSlc1ekNWdFgwamo1Qkl6MmxBakVuaEZJOEtobWk2V2Zad0NUXzVMZlJDSlVvdnZIeWhyQ1ZBdm1NQ3Jla3NuMzE3VkYxLUZDX0E?oc=5",
-        "published": "2025-07-17",
+        "title": "Argentina's power reform: State of play, outlook for 2027 - BNamericas",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNbVJyLW1yYWM1VmZPRDZKQk9KTEYxYU8wMUNIYlItUUJEVVdjNGxfcnktclNaeV9XZTg4SUc3MVhUZ29UaVlVWUwyNjFqQkFFQXZyM3NNQVE3U0I2OUZIc2xnNVRPbnlqSGYtU2lveERLcmZweE1DREpZbm1OdG9VSnU0Mmt0dzBFaVNpYWVNRVhTVHN2S21hZWw4Yw?oc=5",
+        "published": "2026-10-28",
         "source": "BNamericas",
         "topic": "electricity",
         "entities": []
@@ -258,8 +253,18 @@
   ],
   "news": [
     {
-      "title": "TGS: SEC Form 6-K filed by Transportadora de Gas del Sur SA TGS - Quantisnow",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPUVBsSjRtbVBBRU50azA3REFtb2FBdE80ZGdQdDN0VUFMOU9OUDEzd3lEeHNMVlpCZzE5RW94WjU4ank0QVJ5bU1LUlNZNHNTUmYxdV9iNHVVMjhTYmIzMUJfMnBiUEhTZVJWQTdDSVRhbkxOMEYwT09BdHk1SnUyQjQ3RlcxbloydVNSZGl5dVZGZHlV?oc=5",
+      "title": "TGS lands $1.1B loan for Vaca Muerta gas megaproject - Dealroom",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxORlQzTFlhWXVxQmlyMnpmQ2lXaXoxalZWS1hrUmRwcUs3enpfWlB5MndsamdVTW1OUEdqU0xiUTVRRlR5Ry02NmVlYktPLTZWVFF0cGZveEJIZHFVYmZTZlBITUx4SGFJYXM3QkYwcEx0bV9fZklaZ3E4OTZEUVN5MzNHdFZyeE9sMnd1Z0Nn?oc=5",
+      "published": "2026-12-31",
+      "source": "Dealroom",
+      "topic": "company_news",
+      "entities": [
+        "TGS"
+      ]
+    },
+    {
+      "title": "TGS: TGS unit MGS secures US$1.1B syndicated loan for NGLs project - Quantisnow",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNaGp4ZGM1RmFEcVJWN25EMEhacGk0YmVDLUJfc010VngwUmN6VVZibmhfYUREbURYcHhUMG1hNEZaN1p6OERpRUh1bXNzYUxZZlREUmI3bnVwNURQM05IM19RdzRrTEthRl9HNnB6U1lvd0dqN2ZFNFZXMjVia3REZ0dlR001ZzctYnBWZ1NDeXNnNVRXTHpiekln?oc=5",
       "published": "2026-12-30",
       "source": "Quantisnow",
       "topic": "company_news",
@@ -278,16 +283,6 @@
       ]
     },
     {
-      "title": "Vista Energy wins approval for $5.8B Vaca Muerta shale project (VIST:NYSE) - Seeking Alpha",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNenhDUFFnaS1qMjBWaVJlSG05UEJfUnl3c0NQQW1jSzB5TEFCYklMRFQ2UXl2NlN0aXpORkQtUlcxdXZraWRuVlVhV1BLR0d3Ulh5SUtXbTVESF93NWJEUkFLSmFVSGFFaEh4T29lVHRCd3VnSmMzTXpxdUxWcTJQRXhaeFdVRHVPQmt0a3BJZk81SGU0Z0gyUzM2OV94dVRX?oc=5",
-      "published": "2026-12-23",
-      "source": "Seeking Alpha",
-      "topic": "company_news",
-      "entities": [
-        "VIST"
-      ]
-    },
-    {
       "title": "Pampa Energía: Cheap Even With Argentina's Risk Premium - Seeking Alpha",
       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQUDJnUDFJdW02RGVkVlpFMm5pMGRlRnJtbkVHNlYtd2JjOGhKUktPZXJMTFA5WFpPdl9meVRiaTRsOHBzMG5OdmE5NmxWU0xjbTNtSjhEZTZBa19peklrY05MN0JibGNlZW1qNk9wZlRMQmcxQTRBNlZSVnFwSnRRTlROTWVpdzd4S1RqRWJSejFicVBNWF9kRw?oc=5",
       "published": "2026-12-23",
@@ -295,6 +290,16 @@
       "topic": "company_news",
       "entities": [
         "PAM"
+      ]
+    },
+    {
+      "title": "Vista Energy wins Argentina’s tax breaks for $5.8 billion Vaca Muerta project - Mining.com",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNb19ubFljb2tfNi1ackNxSE11TXBVbzIwd1FyUzh1ZkE2c3l5Q1FCakhqYTR3eHZsN3dYcHlEOHQ0dGZzc1RTQVhuQ2hVX2x0VzI1M1ZvN2hvOW83Qm5ITy0ySFZSUkJhc3FzcGcwRFJ3bm9qZVNEd1RFWndfR0NITUtBZFlQTFo5ZjlqQjRfYnJlZlZOY3E0UTgtWk9HaDBT?oc=5",
+      "published": "2026-12-21",
+      "source": "Mining.com",
+      "topic": "company_news",
+      "entities": [
+        "VIST"
       ]
     },
     {
@@ -328,16 +333,6 @@
       ]
     },
     {
-      "title": "Pampa Builds Its Data Center Entry Around Loma La Lata: 780 MW Next to Vaca Muerta Gas and a Company of Its Own to Run Them - Shale24",
-      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPNU5qM2FhcEJYMV9QdGdyTWNwdHRyMkR4dlVJUVUtUEgyZzNWQWpHWEFtQk5MclJVNFpNcWVyeS1hWlVDLUZVdXZpOGU2NUxHVWdPNEdGcXRpM2dXcjMtLXR5NVBBM3Y3M2ZtU1VtN2tKdzZWWkpXSU9uNkJwVnNQTGVGQ2N5bnU3cGRQRWRQZGxBRDU4eENqSl9lcFNFMUROZDB5dC01RWdubHk3S3ZNdUlyU0w5VTZkX0p6OE5pWThjemcycUJNdEdqem12c1h5SzlESktENmdhZ3oydlJJcXpPSFdORjMtUHNwatIB8gFBVV95cUxQSVVwQmVrUExKcG9UY3hQX2NJWjRvZm1EQjQ4V3NXODFuQ3JMQ1FzUENIcnBCanpYanI4dEVYSVE4RTRPbEhOQVh0VGc5QUo4RE9pUk9QY0xoeHZjanBQcHJTb3J4N3dFVFdzVjBBVDZibUltZ0huaUpodTZmOE5qODRScGxSMk1DVTZ0MFdjQldtMG9MclMtOVB0cy1WYVV5bjZnRVd4bzhvb3FwVnZXakNCcjlTdTVRU0FnWXVPSWY0dUJWYVlvMGlEd0N0NUV0cm53bmFuYXN6TG8yMl9xcVFfUDZrdS1jNmdBNFk2SWpOZw?oc=5",
-      "published": "2026-12-17",
-      "source": "Shale24",
-      "topic": "company_news",
-      "entities": [
-        "TGS"
-      ]
-    },
-    {
       "title": "Trump Backs Milei With Up to $3.5 Billion for Vaca Muerta AI Campus as Argentina Works the G20 - Latin Times",
       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNTktYdmNKWTZ6Z1NVQldjTXp0em9CTFdjV3dfdU45MTdOOE1Nb1AxWnlpdHFVMGlya1paWEhTYzFLMGh2WThyeEM5XzIzZ2RKWm1MRWpDcGFIQmtjM3BHMTZLUEMwWmRLamVMSE9mWXozVXRkQ1kzSU1iNlo0MFczVDZB?oc=5",
       "published": "2026-12-15",
@@ -358,20 +353,20 @@
       ]
     },
     {
-      "title": "Can PAM Sustain Its Power Margin Gains Under Argentina's New Rules? - Nasdaq",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPLXdvbFhfSG5JMXpyN1VrUlRXY2dFa0ExcTY4V1p2VVJRSWdkQ1EzTDV1WjFMa2ZxSlFya3ZXVU55LV8yYlpKOFdyQnZyMzJGV1d5QklOZmtQdjVNcU1BX0gwX0daRm5xeVRNWmdOTXg3SjNoTC1TNERBbEVTVnA2NUdOb0NoeDNyUmpzM2hfSWl1ZEFsNGhsSzBxRnd5UQ?oc=5",
-      "published": "2026-12-10",
-      "source": "Nasdaq",
+      "title": "Argentina seeks buyers for Enarsa power plant stakes - BNamericas",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPRzlRNGtGVjBMM1Z1c1phQWw1Qm12bjZBOWhmRFZfa3JwR2FLbjJrN2N2M015VlNJd0wyQ3RPNXdmSHlxQ2JBbUxoSzBPUjRqR0YtWGhyQXFXUnR5TVZOX0dCLUpiRlJwQnRTSno2Y2twbEh0ekhaX3l1VXlvUVlqMVVBWjJTb296V1BCbE9UYm04eFZPdHc?oc=5",
+      "published": "2026-12-12",
+      "source": "BNamericas",
       "topic": "company_news",
       "entities": [
         "CEPU"
       ]
     },
     {
-      "title": "Argentina's Neuquén launches Vaca Muerta round, targets gas - BNamericas",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOaXhMa3ZIa2QzUVFRTk5ZNWVTNlZJVEN2ZEpBM3FuMURmSXhNenVQaVlnN25oVm1XR1JnMXEyOUVFemVaQWpzZTFuS2I2UDhKRGdnOVA1QWJfU2xQN2xzWUlKU05MaTNfWUhMaWVYbFY4WWhjNFZOWFFjd0oySUxraVkzQ3pzbmcyeHZObm5vNzVrTjlnSEhv?oc=5",
-      "published": "2026-12-02",
-      "source": "BNamericas",
+      "title": "Can PAM Sustain Its Power Margin Gains Under Argentina's New Rules? - Nasdaq",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPLXdvbFhfSG5JMXpyN1VrUlRXY2dFa0ExcTY4V1p2VVJRSWdkQ1EzTDV1WjFMa2ZxSlFya3ZXVU55LV8yYlpKOFdyQnZyMzJGV1d5QklOZmtQdjVNcU1BX0gwX0daRm5xeVRNWmdOTXg3SjNoTC1TNERBbEVTVnA2NUdOb0NoeDNyUmpzM2hfSWl1ZEFsNGhsSzBxRnd5UQ?oc=5",
+      "published": "2026-12-10",
+      "source": "Nasdaq",
       "topic": "company_news",
       "entities": [
         "CEPU"
