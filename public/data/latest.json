@@ -1,7 +1,7 @@
 {
   "version": 3,
   "mode": "auto",
-  "generated_at": "2027-01-01T01:54:31.646615Z",
+  "generated_at": "2027-01-02T01:58:52.923943Z",
   "scores": {
     "argentina": {
       "label": "Argentina",
@@ -31,18 +31,13 @@
   },
   "today": [
     {
-      "title": "RIGI approved investment",
-      "detail": "Fonplata approves US$250mn loan to bolster Argentina's large-investment regime - BNamericas",
-      "signal": "positive"
-    },
-    {
       "title": "Power demand / reform",
-      "detail": "Argentina's power reform: State of play, outlook for 2027 - BNamericas",
+      "detail": "Argentina's energy storage growth engines - BNamericas",
       "signal": "neutral"
     },
     {
       "title": "Big Money",
-      "detail": "US billionaires are piling millions into Argentina's Shale boom, here’s what is driving it - The Economic Times",
+      "detail": "Government approves US$50-billion Argentina LNG export project - Buenos Aires Times",
       "signal": "neutral"
     }
   ],
@@ -242,9 +237,9 @@
         "url": "https://cammesaweb.cammesa.com/informe-sintesis-mensual/"
       },
       "latest_event": {
-        "title": "Argentina's power reform: State of play, outlook for 2027 - BNamericas",
-        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNbVJyLW1yYWM1VmZPRDZKQk9KTEYxYU8wMUNIYlItUUJEVVdjNGxfcnktclNaeV9XZTg4SUc3MVhUZ29UaVlVWUwyNjFqQkFFQXZyM3NNQVE3U0I2OUZIc2xnNVRPbnlqSGYtU2lveERLcmZweE1DREpZbm1OdG9VSnU0Mmt0dzBFaVNpYWVNRVhTVHN2S21hZWw4Yw?oc=5",
-        "published": "2026-10-28",
+        "title": "Argentina's energy storage growth engines - BNamericas",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNNTRUT0ZNcnZ6cEQtd3M0S1NKb0Rubi0ybkhFSVRweVJLZ0xKX2dWTTNUYnowZ3B6VklydTM5RXRLdFhWcjZVLTdpbjZoN1J1ck5PWUYzcmNnZFB2SF8wa2hUWGhzbUQxb1VCQjNrcWpJaW9hNDI1MG1ndTVIcXgxUkRWbm9TQQ?oc=5",
+        "published": "2026-05-25",
         "source": "BNamericas",
         "topic": "electricity",
         "entities": []
@@ -263,20 +258,10 @@
       ]
     },
     {
-      "title": "TGS: TGS unit MGS secures US$1.1B syndicated loan for NGLs project - Quantisnow",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNaGp4ZGM1RmFEcVJWN25EMEhacGk0YmVDLUJfc010VngwUmN6VVZibmhfYUREbURYcHhUMG1hNEZaN1p6OERpRUh1bXNzYUxZZlREUmI3bnVwNURQM05IM19RdzRrTEthRl9HNnB6U1lvd0dqN2ZFNFZXMjVia3REZ0dlR001ZzctYnBWZ1NDeXNnNVRXTHpiekln?oc=5",
-      "published": "2026-12-30",
-      "source": "Quantisnow",
-      "topic": "company_news",
-      "entities": [
-        "TGS"
-      ]
-    },
-    {
-      "title": "Argentina greenlights $6 billion Vaca Muerta shale project - Upstream Online",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNWmRhVUZEeVJiM2dSWVFyOThCM0hEdXZJY05OZ2h2ZWh4V01xRjF1Q1JEc0o0TWtyTkt5d29ydGtpV1IyRERMYTBlNHZxVFhTUEhOQnZTb3VpVzRYSVQ3YnRyelVtVkZ3LUI2TTVpejhPT21sdjMtU2hKN1ZSMEQ5MHFnQVZkSHlNcDhFVVVUXzJWeVFvVVkydmRRdGtRX0o5X3A5R1AxcUNVZw?oc=5",
+      "title": "Vista Energy wins approval for $5.8B Vaca Muerta shale project (VIST:NYSE) - Seeking Alpha",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNenhDUFFnaS1qMjBWaVJlSG05UEJfUnl3c0NQQW1jSzB5TEFCYklMRFQ2UXl2NlN0aXpORkQtUlcxdXZraWRuVlVhV1BLR0d3Ulh5SUtXbTVESF93NWJEUkFLSmFVSGFFaEh4T29lVHRCd3VnSmMzTXpxdUxWcTJQRXhaeFdVRHVPQmt0a3BJZk81SGU0Z0gyUzM2OV94dVRX?oc=5",
       "published": "2026-12-23",
-      "source": "Upstream Online",
+      "source": "Seeking Alpha",
       "topic": "company_news",
       "entities": [
         "VIST"
@@ -323,13 +308,13 @@
       ]
     },
     {
-      "title": "Companies Speed Up Their Entry Into Argentina's Wholesale Power Market: 706 New Agents So Far in 2026, 19.9% More Than in 2025 - Shale24",
-      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPYnlOT0pBUklZSzBVZTNoQzE0TlZhMGM0VDZ3WlBCWEp4LTE0VThMTjlFVWtQMV9vRnlqMHp5TUhrRW45TURrRmhTejQ5VE5WdFdlbC1mY1VKSWw3dzJqb050OEJMamNpSUhGcV9UTkN1amdveFd6NHNrSlNvdmh1WDRjOVlfM3lDd2xYLW5KcktqUTJSV0drLUJhX1RCR1ZQbG90WmJKNGx3RnV1TnlXRU1XaG5EWmdjb054c0ltN0tFSFg2dHZIVk5VMlVBWnprX3p2VWx3MlBveWJfNy1lcy1pdGhmVU04UGdyVFlrQl96QdIB9wFBVV95cUxOdy1PbEFNNkRZZjQtSnBKZ0dISHpuREJZeEZsS0RRczBFM3FwblUzTUNUT2YtM0JOOUh6RTFINk83QkZBSmc2VjZDUzk1MXBncmc3UnZXWDVhU1B4SlZaM2hHV0h4bWlMSThRRXdtTjI4OTlJSHkwRlRhbE9MUU9XTnczUjRHTldqV01xTkF4WUZUMHJzbGJLVW4tN00tOF9TZEtoTW9tdkNHYmlxTW1kZzAxVnR3SGsxWnEyalFCVURuSzFoeDJQYV9OaDhtUkxLc0N1NWlJX1Nta2lDUFhnREtUaDRjU2tUbkVQTmJRd080aEdCTkpR?oc=5",
-      "published": "2026-12-18",
+      "title": "Pampa Builds Its Data Center Entry Around Loma La Lata: 780 MW Next to Vaca Muerta Gas and a Company of Its Own to Run Them - Shale24",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPNU5qM2FhcEJYMV9QdGdyTWNwdHRyMkR4dlVJUVUtUEgyZzNWQWpHWEFtQk5MclJVNFpNcWVyeS1hWlVDLUZVdXZpOGU2NUxHVWdPNEdGcXRpM2dXcjMtLXR5NVBBM3Y3M2ZtU1VtN2tKdzZWWkpXSU9uNkJwVnNQTGVGQ2N5bnU3cGRQRWRQZGxBRDU4eENqSl9lcFNFMUROZDB5dC01RWdubHk3S3ZNdUlyU0w5VTZkX0p6OE5pWThjemcycUJNdEdqem12c1h5SzlESktENmdhZ3oydlJJcXpPSFdORjMtUHNwatIB8gFBVV95cUxQSVVwQmVrUExKcG9UY3hQX2NJWjRvZm1EQjQ4V3NXODFuQ3JMQ1FzUENIcnBCanpYanI4dEVYSVE4RTRPbEhOQVh0VGc5QUo4RE9pUk9QY0xoeHZjanBQcHJTb3J4N3dFVFdzVjBBVDZibUltZ0huaUpodTZmOE5qODRScGxSMk1DVTZ0MFdjQldtMG9MclMtOVB0cy1WYVV5bjZnRVd4bzhvb3FwVnZXakNCcjlTdTVRU0FnWXVPSWY0dUJWYVlvMGlEd0N0NUV0cm53bmFuYXN6TG8yMl9xcVFfUDZrdS1jNmdBNFk2SWpOZw?oc=5",
+      "published": "2026-12-17",
       "source": "Shale24",
       "topic": "company_news",
       "entities": [
-        "CEPU"
+        "TGS"
       ]
     },
     {
@@ -340,6 +325,16 @@
       "topic": "company_news",
       "entities": [
         "PAM"
+      ]
+    },
+    {
+      "title": "AES Argentina divests power plant interests - LatinFinance",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQd2NNSUpZUlY1aHFFOXBsQ1M0X0ljY0Z6WGRublNhcGVhSHZWREJ3SHNiOUxjYlVSUmdHQUlSTUVCN05SazJYc2hBcFVQelJRdERtRzZOcEJiVWYwN3h5SHgwM1IwYlhhSkNPeFBJRDB0RnU1LWhBY0RGSk4yLS1tS1BYbUdjMmExYTZHWmotNFRLR09CTG1r?oc=5",
+      "published": "2026-12-15",
+      "source": "LatinFinance",
+      "topic": "company_news",
+      "entities": [
+        "CEPU"
       ]
     },
     {
@@ -373,10 +368,10 @@
       ]
     },
     {
-      "title": "US billionaires are piling millions into Argentina's Shale boom, here’s what is driving it - The Economic Times",
-      "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQbTBCWVczZ2htWi1UNXhzdndESkdnVU9RMlJVaHAwVkhIZnhDem9obmU3U0p5NlI0WTVkMXU4akRjQ2MxWTFSbEN2eVdnVlF6QVR1TGtTaE1yZGpSZ0lqOTVaZzBabUtWd1h4bmlYRVlkS0Yzc0Y0Vm1rRDlfem5pZ29uUzJsZGRoa2R2U3pOSjRUM0JwM0hCLVFmR0NxYll1R0FpdWpkNk5fNzR3ZXFnMGNKT2FKT3lSMFhHSWFNN0s0UVdLMmxOR0dhekFMZ1hEQi1pb1kyLW5BdHByUWRzRFNsVWxmZkt2NUMxY2pJdWowWjlLSDlKZ0hycXJLUFZ6eHFYQtIBigJBVV95cUxQUFdTcUZsRzRWaDFYeU83UE43NzhmcjJhVjlmSFQ4djIxRDQ1WkRIanhNMzRnanhpUUZHWXJueTlfR1paVGFKeml0WTBqZW01eFRXY1VnTktMemFySGhLZDQ1RDBWNmxvRloxbEdyR25RU3hIXzgwbzV0d3lrSi1MWjBmY3VGZWdjSEVQRDZfbTJsRlNmQVFRZHpUYTQ0YnlKOUE5cFB0UDQyUmJvNEZJZHc1NDk2NGxqcm9VSU5wZklPYXRnNE1iOThKNTZ0azVzaDZUanBOZGlYanY0Sml4VjBVc0F1aGRITlV4ZG9vSzBoVzZ0TUNRbjY5RS0xUk4tNjdIcDZRYUhzdw?oc=5",
-      "published": "2026-08-24",
-      "source": "The Economic Times",
+      "title": "Government approves US$50-billion Argentina LNG export project - Buenos Aires Times",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZEMyR3JIT2JZNTFDQW5wNnJrZ3hDd21UbHJ6UFJNVFFQYTlWZXlSLWxNaGRSWHdERjVheE1VODNmOXQ4SE5MRGlVMXlWZjZyc2JaVVJJbHV6VTlkd1NiTXZ1TUJOZ3lqMDhWUDVlWjdIcE1DNTQ3U1VVbmhnaEVydVlXcXJ2Tnh6Wll4UC15WUJDUGNHcmtLYjNxdk9VamhQMkV4TFdhXzBnWUJBOF9ObXR5a9IBuAFBVV95cUxPTGo3Vm9kc09XeWFGQlVhTUtZRTFnaThxX0pjc2lqUGNxWFExQzlzcXEyV3Nwb0o0THFPbTNvaENsZGNzTUdNVnViVmhjc1FqbnBBM1RqZFBMeVE4d0w5Y2hldXU3YktTMHVtV1VQYU9DTkF0MjZZVHZhRGF6SUFtVVJRUWMyZHFleHItOWZMd1Q5RHRoTWhOODUwMmtPSlhkN3ctdTJMeHNGQ1FQMG9ITnRjTzBObGVF?oc=5",
+      "published": "2026-11-21",
+      "source": "Buenos Aires Times",
       "topic": "big_money",
       "entities": []
     },
